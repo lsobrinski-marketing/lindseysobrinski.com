@@ -1,46 +1,45 @@
 ---
 layout: post
+permalink: /blog/the-budget-mix-test-is-a-plan-c/
 title: "The budget mix test is a Plan C, not a verdict"
 seo_title: "The Budget Mix Test Is a Plan C, Not a Verdict"
 date: 2026-11-25 09:00:00 -0600
 category: paid-media
 author: eric-brinker
-published: false
+noindex: false
 hero: /assets/img/blog/eric-brinker-mix-test-vs-holdout.jpg
 image: /assets/img/blog/eric-brinker-mix-test-vs-holdout.jpg
 hero_title: "Big swing,|or noise"
-hero_motif: "nodes"
+hero_motif: nodes
 hero_alt: "A single large dial for one ad channel's budget turned hard to the right, and a whole-business sales line behind it lifting by the same proportion, while a second tiny dial barely moves and its line stays flat inside a band of daily noise."
 tags: [incrementality, holdout testing, mmm, attribution, lift test, guest]
 description: "Eric Brinker on the no-history lift test: why it only works on a big swing, where it breaks, and when a brand should graduate to a real holdout."
 faq:
   - q: What is a budget mix test in marketing measurement?
     a: >-
-      It is a lift test for a brand with no measurement history. You change one channel's share of
-      total spend hard, up or down, and watch whether total business results move with it. If a
-      channel is a large part of the budget, a big swing shows up on the bottom line even when much
-      of its true impact is untracked. Eric Brinker calls it a Plan C, useful when you cannot yet run
-      a clean holdout.
+      It is a lift test for a brand with no measurement history. You change one channel's share of total
+      spend hard, up or down, and watch whether total business results move with it. If a channel is a
+      large part of the budget, a big swing shows up on the bottom line even when much of its true impact
+      is untracked. Eric Brinker calls it a Plan C, useful when you cannot yet run a clean holdout.
   - q: Why does a budget mix test only work on a big swing?
     a: >-
-      Because your daily sales already move around on their own. To be sure a change in results came
-      from the budget move and not a random good day, the move has to clear that normal noise. That
-      threshold is the minimum detectable effect. Eric's rule of thumb is that a shift smaller than
-      about 20 percent of your whole paid budget is probably too small to read on total results.
+      Because your daily sales already move around on their own. To be sure a change in results came from
+      the budget move and not a random good day, the move has to clear that normal noise. That threshold
+      is the minimum detectable effect. Eric's rule of thumb is that a shift smaller than about 20 percent
+      of your whole paid budget is probably too small to read on total results.
   - q: When should a brand switch from a mix test to a real holdout?
     a: >-
-      When it has roughly 30 to 90 days of history, enough to pick comparison and holdout groups
-      whose sales correlate and whose daily volumes are similar. A holdout always finds savings:
-      either it proves a channel is not working and pausing it saves money, or it proves the channel
-      is incremental and worth funding.
+      When it has roughly 30 to 90 days of history, enough to pick comparison and holdout groups whose
+      sales correlate and whose daily volumes are similar. A holdout always finds savings: either it proves
+      a channel is not working and pausing it saves money, or it proves the channel is incremental and
+      worth funding.
   - q: Does AI search make incrementality tests less reliable?
     a: >-
-      Not on its own. A geo-holdout does not care whether the customer journey is tracked, so AI
-      research in the path does not break it. The real risk is test duration. If you misjudge the
-      consideration cycle and the test runs too short, it misses customers who buy later. Size the
-      window to the real buying cycle, not a calculator's default.
+      Not on its own. A geo-holdout does not care whether the customer journey is tracked, so AI research
+      in the path does not break it. The real risk is test duration. If you misjudge the consideration
+      cycle and the test runs too short, it misses customers who buy later. Size the window to the real
+      buying cycle, not a calculator's default.
 ---
-
 
 You do not need a year of clean data to learn whether a channel is working. If a large share of your sales shows up untracked, you can swing one channel's budget hard and watch what the whole business does. Eric Brinker ran that test for a game studio on its first day of paid spend, when 60 percent of the results came through with no tracking at all. The catch, and the reason this is a Plan C and not a verdict, is that the swing has to be big, roughly a fifth of your entire paid budget, or the signal drowns in the noise. Below is where the method breaks and when a brand should graduate to a real holdout, in Eric's own words.
 
