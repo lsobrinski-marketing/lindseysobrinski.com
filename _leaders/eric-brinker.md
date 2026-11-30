@@ -1,7 +1,7 @@
 ---
 layout: leader
 published: true
-noindex: true          # live for review, kept out of the index until Eric approves
+noindex: false         # live and indexable (Eric approved 2026-11-26)
 name: "Eric Brinker"
 slug: eric-brinker
 role: "Founder, Brinker Analytics"
@@ -20,7 +20,7 @@ article_url: /blog/the-budget-mix-test-is-a-plan-c/
 # Flip to true once the guest signs off. false = the spotlight CTA is a dead
 # link (conversation not public yet); true = the two buttons light up and the
 # post can leave noindex.
-approved: false
+approved: true
 # "More from the author" banner target. Point at his single best, on-topic piece
 # when he picks one; currently points at his site as a placeholder.
 top_article_url: https://brinkeranalytics.com?utm_source=lindseysobrinski&utm_medium=referral&utm_campaign=guest_qa&utm_content=article
