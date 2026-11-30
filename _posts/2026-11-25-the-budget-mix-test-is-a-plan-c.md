@@ -44,7 +44,7 @@ faq:
 
 You do not need a year of clean data to learn whether a channel is working. If a large share of your sales shows up untracked, you can swing one channel's budget hard and watch what the whole business does. Eric Brinker ran that test for a game studio on its first day of paid spend, when 60 percent of the results came through with no tracking at all. The catch, and the reason this is a Plan C and not a verdict, is that the swing has to be big, roughly a fifth of your entire paid budget, or the signal drowns in the noise. Below is where the method breaks and when a brand should graduate to a real holdout, in Eric's own words.
 
-Eric is the founder of [Brinker Analytics](https://brinkeranalytics.com) and has run more than 70 incrementality tests. He picked this topic himself, because it is the question he gets most after people try the mix-shift approach. I sent him eight questions. His answers are below, lightly edited and his own.
+Eric is the founder of [Brinker Analytics](https://brinkeranalytics.com?utm_source=lindseysobrinski&utm_medium=referral&utm_campaign=guest_qa&utm_content=article) and has run more than 70 incrementality tests. He picked this topic himself, because it is the question he gets most after people try the mix-shift approach. I sent him eight questions. His answers are below, lightly edited and his own.
 
 ## Stop calling them attributed conversions. Call them observed.
 

@@ -41,7 +41,7 @@ layout: default
       {%- if page.role %}<p class="ldr-role">{{ page.role }}</p>{%- endif %}
       <div class="ldr-links">
         {%- if page.linkedin %}<a href="{{ page.linkedin }}">LinkedIn &rarr;</a>{%- endif %}
-        {%- if page.website %}<a href="{{ page.website }}">{{ page.website | remove: "https://" | remove: "http://" | remove: "www." | split: "/" | first }} &rarr;</a>{%- endif %}
+        {%- if page.website %}<a href="{{ page.website_href | default: page.website }}">{{ page.website | remove: "https://" | remove: "http://" | remove: "www." | split: "/" | first }} &rarr;</a>{%- endif %}
         {%- if page.is_host %}<a href="/about/">Full background &rarr;</a> <a href="/fractional/">Work with me &rarr;</a>{%- endif %}
       </div>
     </div>

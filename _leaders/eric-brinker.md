@@ -10,6 +10,10 @@ headshot: /assets/img/leaders/eric-brinker.jpg
 image: /assets/img/leaders/eric-brinker.jpg   # social-share (og:image) = his own headshot, not the site default
 linkedin: https://www.linkedin.com/in/eric-brinker/
 website: https://brinkeranalytics.com
+# Outbound clickable link to his site carries Eric's referral tracking (requested
+# 2026-11-26). `website` above stays clean for schema Person.url and the displayed
+# domain; `same_as` stays clean too so the knowledge-graph identity is untracked.
+website_href: https://brinkeranalytics.com?utm_source=lindseysobrinski&utm_medium=referral&utm_campaign=guest_qa&utm_content=article
 # The guest post this contributor authored on the site. Powers the "Read the
 # article" button on the /leaders/ spotlight.
 article_url: /blog/the-budget-mix-test-is-a-plan-c/
@@ -19,7 +23,7 @@ article_url: /blog/the-budget-mix-test-is-a-plan-c/
 approved: false
 # "More from the author" banner target. Point at his single best, on-topic piece
 # when he picks one; currently points at his site as a placeholder.
-top_article_url: https://brinkeranalytics.com
+top_article_url: https://brinkeranalytics.com?utm_source=lindseysobrinski&utm_medium=referral&utm_campaign=guest_qa&utm_content=article
 top_article_title: "Brinker Analytics"
 featured: true
 joined: 2026-11-25
