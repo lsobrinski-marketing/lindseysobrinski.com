@@ -3,7 +3,7 @@ title: "Reactivation costs less than acquisition, but only if it is incremental"
 seo_title: "Reactivation vs acquisition cost"
 date: 2026-11-10 09:30:00 -0600
 category: lifecycle
-hero: /assets/img/blog/reactivation-vs-acquisition.png
+hero: /assets/img/blog/reactivation-vs-acquisition.svg
 image: /assets/img/blog/reactivation-vs-acquisition.png
 hero_title: "Cheaper,|only if real"
 hero_motif: bars

@@ -3,7 +3,7 @@ title: "What it takes for an AI assistant to actually name your brand"
 seo_title: "What it takes to get named in AI answers"
 date: 2026-11-11 09:00:00 -0600
 category: geo
-hero: /assets/img/blog/what-it-takes-to-get-named-in-ai-answers.png
+hero: /assets/img/blog/what-it-takes-to-get-named-in-ai-answers.svg
 image: /assets/img/blog/what-it-takes-to-get-named-in-ai-answers.png
 hero_title: "Cited is not|named"
 hero_motif: orbit

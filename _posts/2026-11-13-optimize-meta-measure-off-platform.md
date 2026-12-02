@@ -3,7 +3,7 @@ title: "Optimize inside Meta, measure off-platform"
 seo_title: "Optimize in Meta, measure off-platform"
 date: 2026-11-13 09:00:00 -0600
 category: paid-media
-hero: /assets/img/blog/optimize-meta-measure-off-platform.png
+hero: /assets/img/blog/optimize-meta-measure-off-platform.svg
 image: /assets/img/blog/optimize-meta-measure-off-platform.png
 hero_title: "Optimize in,|measure out"
 hero_motif: funnel

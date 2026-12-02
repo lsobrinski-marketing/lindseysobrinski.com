@@ -3,7 +3,7 @@ title: "CBO, ABO, or Advantage+: Meta budget control versus automation"
 seo_title: "CBO vs ABO vs Advantage+"
 date: 2026-11-12 09:00:00 -0600
 category: paid-media
-hero: /assets/img/blog/cbo-abo-or-advantage-plus.png
+hero: /assets/img/blog/cbo-abo-or-advantage-plus.svg
 image: /assets/img/blog/cbo-abo-or-advantage-plus.png
 hero_title: "Control or|automate"
 hero_motif: nodes
