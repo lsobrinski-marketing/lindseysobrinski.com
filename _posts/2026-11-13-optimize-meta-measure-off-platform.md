@@ -1,5 +1,4 @@
 ---
-featured: true
 title: "Optimize inside Meta, measure off-platform"
 seo_title: "Optimize in Meta, measure off-platform"
 date: 2026-11-13 09:00:00 -0600
