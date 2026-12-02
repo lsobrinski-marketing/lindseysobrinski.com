@@ -423,8 +423,10 @@
         <li><a href="/blog/geo-holdout-pilot-before-a-measurement-contract/">How to run a pilot geo-holdout test before committing to a measurement contract</a>, the pilot-versus-vendor decision.</li>
         <li><a href="/blog/how-to-run-a-geo-holdout-test/">How to run a geo holdout test without fooling yourself</a>, the step-by-step method.</li>
         <li><a href="/blog/geo-holdout-sizing-markets-and-duration/">How many markets and how long a geo-holdout needs</a>, sizing it so it can detect a real effect.</li>
+        <li><a href="/blog/which-incrementality-test-to-run/">Which incrementality test to run</a>, choosing geo-holdout against conversion lift, ghost ads, and MMM.</li>
         <li><a href="/blog/the-budget-mix-test-is-a-plan-c/">The budget mix test is a Plan C</a>, the no-geo-capability on-ramp, with Eric Brinker.</li>
       </ul>
+      <p class="muted" style="margin-top:12px">Part of the <a href="/paid-media/measurement/">marketing measurement and incrementality</a> hub.</p>
     </div>
   </section>
 
@@ -655,14 +657,16 @@
   "@graph":[
     {
       "@type":"SoftwareApplication",
+      "@id":"https://lindseysobrinski.com/geo-holdout-planner.html#app",
       "name":"Geo-Holdout Pilot Planner",
       "applicationCategory":"BusinessApplication",
       "operatingSystem":"Any",
       "url":"https://lindseysobrinski.com/geo-holdout-planner.html",
+      "isPartOf":{"@id":"https://lindseysobrinski.com/paid-media/measurement/#page"},
       "description":"Pick the right incrementality test for your setup across five methods, including the budget mix test (Plan C) when you cannot withhold spend by geography, then size a geo-holdout pilot: how many markets, how long, the smallest lift you can detect, the revenue at risk, and whether a budget swing is big enough to beat the noise.",
       "dateModified":"2026-12-02",
       "offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},
-      "author":{"@type":"Person","name":"Lindsey Sobrinski","url":"https://lindseysobrinski.com"}
+      "author":{"@type":"Person","@id":"https://lindseysobrinski.com/#person","name":"Lindsey Sobrinski","url":"https://lindseysobrinski.com/leaders/lindsey-sobrinski/"}
     },
     {
       "@type":"FAQPage",
@@ -674,6 +678,15 @@
         {"@type":"Question","name":"Geo-holdout, conversion lift, or MMM, which should I use?","acceptedAnswer":{"@type":"Answer","text":"Geo-holdout when you can separate spend by region and want a clean read without user tracking. Platform conversion lift when the question is one platform's value and you accept that the platform runs the test. MMM when you cannot turn anything off and have years of weekly data."}},
         {"@type":"Question","name":"What if I cannot withhold spend by geography at all?","acceptedAnswer":{"@type":"Answer","text":"Then the on-ramp below a geo-holdout is a budget mix test, the Plan C from Eric Brinker: swing one channel's budget hard and read what the whole business does, rather than trusting the tracking. It works only when the swinging channel is a large share of spend and most sales are untracked. Treat it as a directional read, and graduate to a real holdout once you have 30 to 90 days of history."}},
         {"@type":"Question","name":"How big does a budget mix test swing need to be?","acceptedAnswer":{"@type":"Answer","text":"Big enough to clear your normal daily noise. Eric Brinker's rule of thumb is that a move smaller than about 20 percent of your whole paid budget is probably too small to read on total results, and the noisier your daily sales, the larger the swing has to be. The reality check in the planner turns your spend, swing, and volatility into a plain-English verdict on whether the move would prove anything or just read a good day."}}
+      ]
+    },
+    {
+      "@type":"BreadcrumbList",
+      "itemListElement":[
+        {"@type":"ListItem","position":1,"name":"Home","item":"https://lindseysobrinski.com/"},
+        {"@type":"ListItem","position":2,"name":"Paid Media","item":"https://lindseysobrinski.com/paid-media/"},
+        {"@type":"ListItem","position":3,"name":"Measurement","item":"https://lindseysobrinski.com/paid-media/measurement/"},
+        {"@type":"ListItem","position":4,"name":"Geo-Holdout Pilot Planner","item":"https://lindseysobrinski.com/geo-holdout-planner.html"}
       ]
     }
   ]

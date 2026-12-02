@@ -2,6 +2,7 @@
 title: "How to run a geo holdout test without fooling yourself"
 seo_title: "How to run a geo holdout test (geo split testing)"
 date: 2026-07-25 09:00:00 -0500
+hub: /paid-media/measurement/
 last_modified_at: 2026-12-02
 category: paid-media
 hero: /assets/img/blog/how-to-run-a-geo-holdout-test.svg

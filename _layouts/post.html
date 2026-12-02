@@ -165,7 +165,8 @@ layout: default
   "description": {{ page.description | strip_newlines | strip | jsonify }},{% if page.image %}
   "image": "{{ site.url }}{{ page.image }}",{% endif %}
   "url": "{{ site.url }}{{ page.url }}",
-  "mainEntityOfPage": { "@type": "WebPage", "@id": "{{ site.url }}{{ page.url }}" },
+  "mainEntityOfPage": { "@type": "WebPage", "@id": "{{ site.url }}{{ page.url }}" },{% if page.hub %}
+  "isPartOf": { "@id": "{{ site.url }}{{ page.hub }}#page" },{% endif %}
   "datePublished": "{{ page.date | date_to_xmlschema }}",
   "dateModified": "{{ page.last_modified_at | default: page.date | date_to_xmlschema }}",
   "wordCount": {{ content | number_of_words }},

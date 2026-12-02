@@ -17,6 +17,30 @@ lede: >-
 audience: Growth, performance, and finance leaders who need paid media measured in numbers that hold up in a budget conversation.
 blog_categories: [paid-media]
 cta: Want a measurement design that tells you which line items are actually earning their keep?
+cluster:
+  heading: "Supporting guides in this cluster"
+  intro: "The geo-holdout cluster, in the order most teams need it: decide whether to run one at all, run it, size it, choose it against the alternatives, then plan it in the tool."
+  items:
+    - name: "Run a geo-holdout pilot before you sign a measurement vendor"
+      url: /blog/geo-holdout-pilot-before-a-measurement-contract/
+      node: "#post"
+      blurb: "One pilot tells you whether a channel is incremental, for a fraction of a yearly contract. Start here."
+    - name: "How to run a geo-holdout test without fooling yourself"
+      url: /blog/how-to-run-a-geo-holdout-test/
+      node: "#post"
+      blurb: "The practical method: matched markets, duration, split size, reading the lift, and the ways these tests quietly go wrong."
+    - name: "How many markets and how long a geo-holdout needs"
+      url: /blog/geo-holdout-sizing-markets-and-duration/
+      node: "#post"
+      blurb: "Market count and duration come from a power analysis against your minimum detectable effect, not a rule of thumb."
+    - name: "Which incrementality test to run: geo-holdout vs conversion lift vs ghost ads vs MMM"
+      url: /blog/which-incrementality-test-to-run/
+      node: "#post"
+      blurb: "The decision upstream of the whole cluster: which method fits your channel, your tracking, and what you can turn off."
+    - name: "Geo-Holdout Pilot Planner"
+      url: /geo-holdout-planner.html
+      node: "#app"
+      blurb: "The interactive tool: pick the right test, then size the pilot in markets, weeks, detectable lift, and revenue at risk."
 faq:
   - q: Why is platform-reported ROAS misleading?
     a: >-

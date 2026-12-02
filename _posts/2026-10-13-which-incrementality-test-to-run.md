@@ -2,6 +2,7 @@
 title: "Which incrementality test should you run? Geo holdout vs conversion lift vs ghost ads vs MMM"
 seo_title: "Which incrementality test should you run?"
 date: 2026-10-13 09:01:00 -0500
+hub: /paid-media/measurement/
 category: paid-media
 toc: false
 hero: /assets/img/blog/which-incrementality-test-to-run.svg
@@ -103,6 +104,8 @@ Start with the channel. If you cannot split it by user, which is most upper-funn
 No single method is the truth. Attribution is fast and conflicted. Platform lift tests are real experiments run by an interested party. Geo holdouts are independent but coarse. MMM is comprehensive but correlational. Each one is wrong in a different direction, and knowing the direction of each error is most of the skill, which is exactly why reading them together beats trusting any one of them, and why the honest version of measurement is a [stack of methods, not a single number](/blog/attribution-incrementality-mmm-which-one/).
 
 The practice that holds up: use experiments to establish ground truth on the channels that matter, use MMM to carry that read across the full budget, and keep attribution as the daily signal rather than the source of truth. When two of them agree, you have a decision. When they disagree, you have found the thing worth investigating, which is more useful than a [clean-looking number that was never tested](/blog/incremental-roas-the-number-a-cfo-trusts/). The goal is not the one perfect test. It is to stop being fooled, and triangulation is how you [tell a real lift from noise](/blog/a-real-lift-or-just-noise/).
+
+*Part of the [marketing measurement and incrementality](/paid-media/measurement/) hub.*
 
 ## Sources
 

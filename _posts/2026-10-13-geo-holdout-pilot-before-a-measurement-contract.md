@@ -2,6 +2,7 @@
 title: "How to run a pilot geo-holdout test before committing to a measurement contract"
 seo_title: "Pilot geo-holdout test before a measurement contract"
 date: 2026-10-13 09:02:00 -0500
+hub: /paid-media/measurement/
 last_modified_at: 2026-12-02
 category: paid-media
 toc: false
@@ -108,6 +109,8 @@ A vendor is buying you repetition and breadth, not a different kind of truth. Th
 So reframe the purchase. You are not paying a vendor to find out whether a channel is incremental. The pilot answered that. You are paying for the guarantee that the answer stays current as spend, creative, seasonality and channel mix all change underneath it. That is a real thing to buy, and for some businesses it is clearly worth it.
 
 The real question is not whether measurement is worth it. It is whether your spend changes fast enough that last quarter's answer is already stale. Run the pilot first. If the answer holds still, you have saved yourself a contract. If it will not hold still, you now know exactly what the contract is for. When did you last confirm, with a test rather than a dashboard, that your biggest channel is actually incremental?
+
+*Part of the [marketing measurement and incrementality](/paid-media/measurement/) hub.*
 
 ## Sources
 

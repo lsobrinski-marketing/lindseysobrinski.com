@@ -2,6 +2,7 @@
 title: "How many markets and how long does a geo-holdout actually need?"
 seo_title: "How many markets and how long for a geo holdout?"
 date: 2026-10-13 09:00:00 -0500
+hub: /paid-media/measurement/
 last_modified_at: 2026-12-02
 category: paid-media
 toc: false
@@ -107,6 +108,8 @@ First, state the minimum detectable effect, the smallest lift that would change 
 The deeper mechanics of running the test live in the [how-to](/blog/how-to-run-a-geo-holdout-test/), and the question of whether to run one yourself at all is covered in the [pilot-before-a-vendor piece](/blog/geo-holdout-pilot-before-a-measurement-contract/). If you are still choosing between a geo-holdout and another method entirely, start with [which incrementality test to run](/blog/which-incrementality-test-to-run/), and if you cannot withhold spend by geography to size a holdout at all, the fallback is Eric Brinker's [budget mix test, the Plan C](/blog/the-budget-mix-test-is-a-plan-c/). But the sizing is the part that decides whether any of it works. A geo-holdout that is too small does not give you a cautious answer. It gives you a confident wrong one.
 
 {% include tool-geo-holdout.html %}
+
+*Part of the [marketing measurement and incrementality](/paid-media/measurement/) hub.*
 
 ## Sources
 

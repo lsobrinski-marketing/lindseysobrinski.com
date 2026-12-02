@@ -75,6 +75,22 @@ layout: default
   {{ content }}
   </div>
 
+  {%- comment -%} ---------- cluster: curated hub-and-spoke guides, drives CollectionPage schema below ---------- {%- endcomment -%}
+  {%- if page.cluster %}
+  <section id="cluster">
+    <h2>{{ page.cluster.heading | default: "Guides in this cluster" }}</h2>
+    {%- if page.cluster.intro %}<p class="h2sub">{{ page.cluster.intro }}</p>{%- endif %}
+    <ul class="post-list">
+      {%- for item in page.cluster.items %}
+      <li>
+        <h3><a href="{{ item.url }}">{{ item.name }}</a></h3>
+        {%- if item.blurb %}<p>{{ item.blurb }}</p>{%- endif %}
+      </li>
+      {%- endfor %}
+    </ul>
+  </section>
+  {%- endif %}
+
   {%- comment -%} ---------- 2. tools (default position) ---------- {%- endcomment -%}
   {%- unless page.tools_position == 'top' %}{{ tools_html }}{%- endunless %}
 
@@ -185,3 +201,30 @@ layout: default
   ]
 }
 </script>
+{%- if page.cluster %}
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "CollectionPage",
+  "@id": "{{ site.url }}{{ page.url }}#page",
+  "url": "{{ site.url }}{{ page.url }}",
+  "name": {{ page.title | jsonify }},
+  "description": {{ page.description | strip_newlines | strip | jsonify }},
+  "about": { "@id": "{{ site.url }}{{ page.url }}#service" },
+  "author": { "@id": "{{ site.url }}/#person" },
+  "hasPart": [
+    {%- for item in page.cluster.items %}
+    { "@id": "{{ site.url }}{{ item.url }}{{ item.node }}" }{% unless forloop.last %},{% endunless %}
+    {%- endfor %}
+  ],
+  "mainEntity": {
+    "@type": "ItemList",
+    "itemListElement": [
+      {%- for item in page.cluster.items %}
+      { "@type": "ListItem", "position": {{ forloop.index }}, "name": {{ item.name | jsonify }}, "url": "{{ site.url }}{{ item.url }}" }{% unless forloop.last %},{% endunless %}
+      {%- endfor %}
+    ]
+  }
+}
+</script>
+{%- endif %}
