@@ -104,13 +104,15 @@
   hr{border:none; border-top:1px solid var(--line); margin:0}
   @media (prefers-reduced-motion:reduce){*{transition:none!important}}
 </style>
-<!-- Microsoft Clarity -->
+<!-- Microsoft Clarity. Deferred to window load so the analytics fetch never competes with LCP on this interactive page. -->
 <script type="text/javascript">
-  (function(c,l,a,r,i,t,y){
-    c[a]=c[a]||function(){(c[a].q=c[a].q||[]).push(arguments)};
-    t=l.createElement(r);t.async=1;t.src="https://www.clarity.ms/tag/"+i;
-    y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y);
-  })(window, document, "clarity", "script", "zc0dkai2t9");
+  window.addEventListener("load", function(){
+    (function(c,l,a,r,i,t,y){
+      c[a]=c[a]||function(){(c[a].q=c[a].q||[]).push(arguments)};
+      t=l.createElement(r);t.async=1;t.src="https://www.clarity.ms/tag/"+i;
+      y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y);
+    })(window, document, "clarity", "script", "zc0dkai2t9");
+  });
 </script>
 </head>
 <body>
@@ -126,7 +128,7 @@
   <section class="card" aria-labelledby="sel-h">
     <header>
       <h2 id="sel-h">1 · Which incrementality test should you run?</h2>
-      <p class="muted small">Answer five questions. The planner routes you to geo-holdout, platform conversion lift, ghost ads, or a media mix model, and tells you when each one does not fit.</p>
+      <p class="muted small">Answer five questions. The planner routes you to a geo-holdout, platform conversion lift, ghost ads, a media mix model, or a budget mix test (Plan C) when you cannot withhold spend by geography, and tells you when each one does not fit.</p>
     </header>
 
     <div class="grid2">
@@ -155,6 +157,7 @@
           <option value="user">User or device level</option>
           <option value="platform">Platform reported only</option>
           <option value="modeled">Modeled only, or none</option>
+          <option value="untracked">Most sales untracked, little history</option>
         </select>
       </div>
       <div class="field">
@@ -187,7 +190,9 @@
         <li><b>Skip it if</b><span id="recNot"></span></li>
         <li><b>Runner-up</b><span id="recRunner" class="runner"></span></li>
       </ul>
+      <p class="note" id="recCredit" hidden></p>
       <button class="btn secondary" id="sizeJump" type="button" hidden>Size this geo-holdout &darr;</button>
+      <button class="btn secondary" id="mdeJump" type="button" hidden>Check the mix-test swing &darr;</button>
     </div>
   </section>
 
@@ -300,13 +305,57 @@
     </div>
   </section>
 
+  <section class="card" id="mdecheck" aria-labelledby="mde-h">
+    <header>
+      <h2 id="mde-h">3 · Mix-test reality check: can your swing beat the noise?</h2>
+      <p class="muted small">For brands that cannot withhold spend by geography and have most sales untracked. This is the Plan C guardrail from <a href="/blog/the-budget-mix-test-is-a-plan-c/">Eric Brinker's budget mix test</a>: a directional read, not a formal power analysis.</p>
+    </header>
+
+    <p class="muted" style="margin-bottom:4px">A budget mix test swings one channel's budget hard and reads what the whole business does, instead of trusting the tracking. It only works when the swing is big enough to clear your normal daily noise. Eric Brinker's rule of thumb: a move smaller than about 20 percent of your whole paid budget is probably too small to see on total results, and the noisier your daily sales, the bigger the swing has to be to prove a pop was not just a good day. Enter your numbers for a plain-English verdict on whether the swing you can afford would prove anything.</p>
+
+    <div class="grid2">
+      <div class="field">
+        <label for="m-spend">Total weekly paid spend</label>
+        <span class="hint">All channels combined, in dollars.</span>
+        <input id="m-spend" type="number" min="1" step="100" value="40000">
+      </div>
+      <div class="field">
+        <label for="m-swing">Budget swing on one channel</label>
+        <span class="hint">The dollars you would move, up or down, on the channel you are testing.</span>
+        <input id="m-swing" type="number" min="1" step="100" value="12000">
+      </div>
+      <div class="field">
+        <label for="m-vol">How much do daily sales swing on their own?</label>
+        <span class="hint">Week to week, before you touch anything.</span>
+        <select id="m-vol">
+          <option value="steady">Steady, rarely moves much</option>
+          <option value="normal" selected>Normal ups and downs</option>
+          <option value="swingy">Swingy or seasonal</option>
+        </select>
+      </div>
+    </div>
+
+    <button class="btn" id="mdeBtn" type="button">Check the swing</button>
+
+    <div class="result" id="mdeResult" hidden aria-live="polite">
+      <div>
+        <div class="note">Your swing as a share of total paid spend</div>
+        <div class="bignum" id="mdeShare">&mdash;</div>
+      </div>
+      <div class="pill" id="mdePill"></div>
+      <p class="verdict" id="mdeVerdict"></p>
+      <div class="decision" id="mdeDecision"></div>
+      <p class="note">Directional only. This is a sanity check on whether a mix-test swing could clear the noise, not a formal minimum-detectable-effect calculation. When you can withhold spend by region, or you have 30 to 90 days of history to pick matched groups, graduate to a <a href="/blog/how-to-run-a-geo-holdout-test/">real geo-holdout</a>.</p>
+    </div>
+  </section>
+
   <section class="card">
     <header><h2>Measuring the lift is half the job</h2></header>
     <p class="muted">A geo-holdout tells you whether a channel is incremental. It does not tell you why, or how to make the lift bigger. That part lives in the conversion path. The same spend produces a larger incremental lift when the offer is sharper, the creative matches the intent behind the click, the landing page answers the question the ad raised, and the steps between click and purchase are few. The test and the funnel are one job. You hold spend out to learn whether it is real, and you read the click, the landing page, and the drop-off to learn what is making it work. Measuring incrementality without understanding what makes users click just tells you to cut a channel you could have fixed.</p>
   </section>
 
   <section class="card">
-    <header><h2>The four tests, and when each one fits</h2></header>
+    <header><h2>The five tests, and when each one fits</h2></header>
     <div class="tablewrap">
       <table>
         <thead>
@@ -337,6 +386,12 @@
             <td>Correlational with priors, not a clean experiment. It explains the past, it does not prove a counterfactual.</td>
             <td>You have a single channel question you could answer with a direct test instead.</td>
           </tr>
+          <tr>
+            <td><b>Budget mix test (Plan C)</b><br><span class="note">Credit: <a href="https://brinkeranalytics.com?utm_source=lindseysobrinski&amp;utm_medium=referral&amp;utm_campaign=guest_qa&amp;utm_content=tool">Eric Brinker</a>, Brinker Analytics, 70+ incrementality tests. <a href="/blog/the-budget-mix-test-is-a-plan-c/">Read the method</a>.</span></td>
+            <td>You cannot withhold spend by geography and most of your sales are untracked, with little history. You swing one channel's budget hard and read what the whole business does.</td>
+            <td>Only reads on a large swing, roughly a fifth of your whole paid budget, and cannot separate overlapping channels. It is an on-ramp, not a verdict.</td>
+            <td>You can withhold spend by region, or you have 30 to 90 days of history to pick matched holdout and control markets. Run a real geo-holdout instead.</td>
+          </tr>
         </tbody>
       </table>
     </div>
@@ -355,6 +410,21 @@
       <div><h3>What if a few markets dominate my volume?</h3><p class="muted">Keep your biggest markets in the control group and hold out several mid-size ones. Holding out one giant market makes the result hostage to that single market and shrinks your effective sample. The planner accounts for this, and the more concentrated your volume, the larger the lift you will be able to detect.</p></div>
       <div><h3>Do I need a vendor to run a geo-holdout?</h3><p class="muted">No. The design and the readout can be done with open-source tools and a competent analyst. A vendor buys you execution and convenience, not the ability to run the test. Know what a sound test looks like first, so you are buying execution and not permission to believe a number.</p></div>
       <div><h3>Geo-holdout, conversion lift, or MMM?</h3><p class="muted">Geo-holdout when you can separate spend by region and want a clean read without user tracking. Platform conversion lift when the question is one platform's value and you accept that the platform runs the test. MMM when you cannot turn anything off and have years of weekly data. The selector above walks you through it.</p></div>
+      <div><h3>What if I cannot withhold spend by geography at all?</h3><p class="muted">Then the on-ramp below a geo-holdout is a budget mix test, the Plan C from <a href="/blog/the-budget-mix-test-is-a-plan-c/">Eric Brinker</a>: swing one channel's budget hard and read what the whole business does, rather than trusting the tracking. It works only when the swinging channel is a large share of spend and most sales are untracked. Treat it as a directional read, and graduate to a real holdout once you have 30 to 90 days of history.</p></div>
+      <div><h3>How big does a budget mix test swing need to be?</h3><p class="muted">Big enough to clear your normal daily noise. Eric Brinker's rule of thumb is that a move smaller than about 20 percent of your whole paid budget is probably too small to read on total results, and the noisier your daily sales, the larger the swing has to be. The reality check above turns your spend, swing, and volatility into a plain-English verdict on whether the move would prove anything or just read a good day.</p></div>
+    </div>
+  </section>
+
+  <section class="card reflist">
+    <div>
+      <h2>The thinking behind this planner</h2>
+      <p class="muted" style="margin-top:8px">This tool distills a short series on measuring paid media by incrementality:</p>
+      <ul style="margin:10px 0 0; padding-left:20px; display:flex; flex-direction:column; gap:8px">
+        <li><a href="/blog/geo-holdout-pilot-before-a-measurement-contract/">How to run a pilot geo-holdout test before committing to a measurement contract</a>, the pilot-versus-vendor decision.</li>
+        <li><a href="/blog/how-to-run-a-geo-holdout-test/">How to run a geo holdout test without fooling yourself</a>, the step-by-step method.</li>
+        <li><a href="/blog/geo-holdout-sizing-markets-and-duration/">How many markets and how long a geo-holdout needs</a>, sizing it so it can detect a real effect.</li>
+        <li><a href="/blog/the-budget-mix-test-is-a-plan-c/">The budget mix test is a Plan C</a>, the no-geo-capability on-ramp, with Eric Brinker.</li>
+      </ul>
     </div>
   </section>
 
@@ -395,14 +465,27 @@
       why:"You cannot turn anything off, so a model across years of weekly data is the only way to allocate the full mix.",
       tradeoff:"It is correlational with priors, not a clean experiment.",
       not:"You have a single channel question you could answer with a direct test."
+    },
+    mix: {
+      name:"Budget mix test (Plan C)",
+      why:"You cannot withhold spend by geography and most sales are untracked, so you swing one channel's budget hard and read what the whole business does. When that channel is a large share of spend, a big move shows up on the bottom line even when the tracking does not.",
+      tradeoff:"It only reads on a large swing, roughly a fifth of your whole paid budget, and it cannot separate overlapping channels. It is an on-ramp, not a verdict.",
+      not:"You can withhold spend by region, or you have 30 to 90 days of history to pick matched holdout and control markets. Run a real geo-holdout instead.",
+      credit:'Credit: <a href="https://brinkeranalytics.com?utm_source=lindseysobrinski&utm_medium=referral&utm_campaign=guest_qa&utm_content=tool">Eric Brinker</a> (Brinker Analytics, 70+ incrementality tests). Read the method: <a href="/blog/the-budget-mix-test-is-a-plan-c/">the budget mix test is a Plan C</a>.'
     }
   };
 
   function recommend(a){
     var canGeo = (a.geo==="yes" || a.geo==="partial") && a.data==="geo";
     var lowVol = a.vol==="lt50";
+    var noHistory = (a.data==="untracked" || a.data==="modeled");
     var primary, runner, warn="";
-    if(a.goal==="full_mix" && a.geo==="no"){
+    if(a.geo==="no" && noHistory){
+      // Cannot withhold spend by geography and no measurement history / most sales untracked:
+      // the budget mix test is the Plan C on-ramp, graduating to a geo-holdout once history exists.
+      primary="mix"; runner="geo";
+      if(a.data==="untracked") warn="This is a directional read, not a verdict. It only works if the channel you swing is a large share of spend. Use the mix-test reality check below before you move budget.";
+    } else if(a.goal==="full_mix" && a.geo==="no"){
       primary="mmm"; runner="lift";
     } else if(canGeo){
       primary="geo"; runner="lift";
@@ -430,16 +513,24 @@
     $("recTradeoff").textContent = m.tradeoff;
     $("recNot").textContent = m.not;
     $("recRunner").textContent = run.name + ". " + run.why;
+    var credit = $("recCredit");
+    if(m.credit){ credit.innerHTML = m.credit; credit.hidden = false; }
+    else { credit.textContent = ""; credit.hidden = true; }
     var pill = $("recPill");
     if(r.warn){ pill.className="pill warn"; pill.textContent="Recommended, with a caution"; }
     else { pill.className="pill good"; pill.textContent="Recommended test"; }
     $("recResult").hidden = false;
     $("sizeJump").hidden = (r.primary!=="geo");
+    $("mdeJump").hidden = (r.primary!=="mix");
   }
   $("recBtn").addEventListener("click", runRec);
   $("sizeJump").addEventListener("click", function(){
     $("sizer").scrollIntoView({behavior:"smooth", block:"start"});
     $("s-conv").focus({preventScroll:true});
+  });
+  $("mdeJump").addEventListener("click", function(){
+    $("mdecheck").scrollIntoView({behavior:"smooth", block:"start"});
+    $("m-spend").focus({preventScroll:true});
   });
 
   var SWING = { steady:0.15, normal:0.30, swingy:0.50 };
@@ -525,6 +616,36 @@
   }
   $("sizeBtn").addEventListener("click", runSize);
   runSize();
+
+  // Mix-test reality check (Plan C, Eric Brinker): is the swing big enough to beat the noise?
+  // Directional only. Rule of thumb: the swing should be at least ~20% of total paid spend,
+  // raised when daily sales are noisier. Not a formal power analysis.
+  var MDE_THRESH = { steady:0.15, normal:0.20, swingy:0.30 };
+  function runMde(){
+    var spend = Math.max(1, +$("m-spend").value || 0);
+    var swing = Math.max(0, +$("m-swing").value || 0);
+    var thr = MDE_THRESH[$("m-vol").value] || 0.20;
+    var share = swing/spend;
+    var thrTxt = fmtPct(thr);
+    $("mdeShare").textContent = fmtPct(share);
+    var pill = $("mdePill"), verdict = $("mdeVerdict"), decision = $("mdeDecision");
+    if(share >= thr){
+      pill.className="pill good"; pill.textContent="Big enough to read";
+      verdict.textContent = "At " + fmtPct(share) + " of your paid budget, this swing clears the rough " + thrTxt + " bar for your level of daily noise. A clean move in total results would be a real signal, not just a good day.";
+      decision.innerHTML = "<b>What this decides:</b> you can run the mix test and treat a matching move in whole-business results as a directional yes. Still confirm it the way the method intends, by swinging the budget both up and down and watching results track each way.";
+    } else if(share >= thr*0.6){
+      pill.className="pill warn"; pill.textContent="Borderline";
+      verdict.textContent = "At " + fmtPct(share) + ", this swing is close to the rough " + thrTxt + " bar but not clearly over it. The result may be readable, or it may be noise. Make the swing bigger if you can, or wait for a quieter stretch of sales.";
+      decision.innerHTML = "<b>What this decides:</b> do not rest a budget call on this alone. If you run it, demand that results move both ways with the budget before you believe it.";
+    } else {
+      pill.className="pill bad"; pill.textContent="Too small to read";
+      verdict.textContent = "At " + fmtPct(share) + " of your paid budget, this swing is below the rough " + thrTxt + " bar for your daily noise. A pop in sales here would most likely be a good day, not proof the channel worked.";
+      decision.innerHTML = "<b>What this decides:</b> this move will not prove anything on total results. Swing a larger share of the budget, concentrate the test on your biggest channel, or build toward a geo-holdout once you can withhold spend by region.";
+    }
+    $("mdeResult").hidden = false;
+  }
+  $("mdeBtn").addEventListener("click", runMde);
+  runMde();
 })();
 </script>
 
@@ -538,7 +659,8 @@
       "applicationCategory":"BusinessApplication",
       "operatingSystem":"Any",
       "url":"https://lindseysobrinski.com/geo-holdout-planner.html",
-      "description":"Pick the right incrementality test for your setup, then size a geo-holdout pilot: how many markets, how long, the smallest lift you can detect, the revenue at risk, and whether it would move a budget decision.",
+      "description":"Pick the right incrementality test for your setup across five methods, including the budget mix test (Plan C) when you cannot withhold spend by geography, then size a geo-holdout pilot: how many markets, how long, the smallest lift you can detect, the revenue at risk, and whether a budget swing is big enough to beat the noise.",
+      "dateModified":"2026-12-02",
       "offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},
       "author":{"@type":"Person","name":"Lindsey Sobrinski","url":"https://lindseysobrinski.com"}
     },
@@ -549,7 +671,9 @@
         {"@type":"Question","name":"How many markets do I need for a geo-holdout?","acceptedAnswer":{"@type":"Answer","text":"Enough that the holdout and control groups each carry a stable baseline, and enough total conversions to detect the lift you care about. Few markets with low conversion counts is the most common reason a pilot proves nothing. Size it before you run it, not after."}},
         {"@type":"Question","name":"What if a few markets dominate my volume?","acceptedAnswer":{"@type":"Answer","text":"Keep your biggest markets in the control group and hold out several mid-size ones. Holding out one giant market makes the result hostage to that single market and shrinks your effective sample. The more concentrated your volume, the larger the lift you will be able to detect."}},
         {"@type":"Question","name":"Do I need a vendor to run a geo-holdout?","acceptedAnswer":{"@type":"Answer","text":"No. The design and the readout can be done with open-source tools and a competent analyst. A vendor buys you execution and convenience, not the ability to run the test. Know what a sound test looks like first, so you are buying execution and not permission to believe a number."}},
-        {"@type":"Question","name":"Geo-holdout, conversion lift, or MMM, which should I use?","acceptedAnswer":{"@type":"Answer","text":"Geo-holdout when you can separate spend by region and want a clean read without user tracking. Platform conversion lift when the question is one platform's value and you accept that the platform runs the test. MMM when you cannot turn anything off and have years of weekly data."}}
+        {"@type":"Question","name":"Geo-holdout, conversion lift, or MMM, which should I use?","acceptedAnswer":{"@type":"Answer","text":"Geo-holdout when you can separate spend by region and want a clean read without user tracking. Platform conversion lift when the question is one platform's value and you accept that the platform runs the test. MMM when you cannot turn anything off and have years of weekly data."}},
+        {"@type":"Question","name":"What if I cannot withhold spend by geography at all?","acceptedAnswer":{"@type":"Answer","text":"Then the on-ramp below a geo-holdout is a budget mix test, the Plan C from Eric Brinker: swing one channel's budget hard and read what the whole business does, rather than trusting the tracking. It works only when the swinging channel is a large share of spend and most sales are untracked. Treat it as a directional read, and graduate to a real holdout once you have 30 to 90 days of history."}},
+        {"@type":"Question","name":"How big does a budget mix test swing need to be?","acceptedAnswer":{"@type":"Answer","text":"Big enough to clear your normal daily noise. Eric Brinker's rule of thumb is that a move smaller than about 20 percent of your whole paid budget is probably too small to read on total results, and the noisier your daily sales, the larger the swing has to be. The reality check in the planner turns your spend, swing, and volatility into a plain-English verdict on whether the move would prove anything or just read a good day."}}
       ]
     }
   ]

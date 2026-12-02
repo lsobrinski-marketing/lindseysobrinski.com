@@ -1,7 +1,8 @@
 ---
-title: "Run a geo-holdout pilot before you sign a measurement vendor"
-seo_title: "Run a geo-holdout pilot before a measurement vendor"
+title: "How to run a pilot geo-holdout test before committing to a measurement contract"
+seo_title: "Pilot geo-holdout test before a measurement contract"
 date: 2026-10-13 09:02:00 -0500
+last_modified_at: 2026-12-02
 category: paid-media
 toc: false
 hero: /assets/img/blog/geo-holdout-pilot-before-a-measurement-contract.svg
@@ -12,16 +13,18 @@ hero_title: "Pilot before|the contract"
 hero_motif: arcs
 hero_alt: "A single highlighted test region on a stylized map measured against a set of matched control regions, with a caliper comparing the two, representing one geo-holdout pilot run before committing to an ongoing measurement contract."
 tags: [geo holdout, incrementality testing, measurement, paid media, holdout test, marketing measurement]
-description: "You can pilot a geo-holdout yourself for a fraction of a measurement contract. One test tells you if a channel is incremental before you sign."
+description: "How to run a pilot geo-holdout test before committing to a full measurement contract. One test tells you if a channel is incremental, for a fraction of the cost."
 faq:
-  - q: Do I need an incrementality vendor, or can I run the tests myself?
+  - q: How do I run a pilot geo-holdout test before committing to a full measurement contract?
     a: >-
-      You can run the first test yourself. A geo-holdout uses a published,
-      decades-old method and the media you were already going to spend, so a
-      single pilot is well within reach for most in-house teams. A vendor is
-      worth paying for when you need the test run continuously, across many
-      channels, at a scale or cadence an in-house team cannot sustain. Run the
-      pilot first, then decide.
+      Run one test yourself first, then decide on the contract. Hold spend out
+      of a random set of matched markets, keep it running in the rest, and
+      measure the gap. That gap is the channel's incremental effect. The method
+      is published and decades old, and the pilot uses the media you were
+      already going to spend, so a single test is well within reach for most
+      in-house teams. A full measurement contract is worth signing only when the
+      pilot shows there is something worth measuring continuously, across many
+      channels, at a cadence an in-house team cannot sustain.
   - q: How much does a geo-holdout pilot cost?
     a: >-
       Less than people expect, because the main cost is not a fee. It is the
@@ -48,7 +51,9 @@ faq:
       before you can act on it.
 ---
 
-Yes. You can and should pilot a geo-holdout yourself before you sign a measurement vendor. One well-designed test, holding spend out of a random set of matched markets and comparing outcomes, tells you whether a channel is actually incremental, for a fraction of a yearly contract. Use that result to decide whether ongoing measurement is worth paying for.
+Yes. You can run a pilot geo-holdout test yourself before committing to a full measurement contract, and you should. One well-designed test, holding spend out of a random set of matched markets and comparing outcomes, tells you whether a channel is actually incremental, for a fraction of a yearly contract. Use that result to decide whether ongoing measurement is worth paying for.
+
+**Update · December 2026.** The case for piloting your own geo-holdout before you sign anything just got stronger. AI shopping agents are starting to check out for people, with [Google](https://cloud.google.com/blog/products/ai-machine-learning/announcing-agents-to-payments-ap2-protocol/), [OpenAI](https://openai.com/index/buy-it-in-chatgpt/), and [Amazon](https://techcrunch.com/2025/04/03/amazons-new-ai-agent-will-shop-third-party-stores-for-you) all building agentic commerce, and OpenAI has begun [putting ads inside ChatGPT](https://www.nbcnews.com/tech/internet/openai-starts-testing-ads-chatgpt-rcna258242). Those are new capture surfaces, and a capture surface reports well whether or not it caused the sale. At the same time the retail-media industry has moved its own language to [incrementality as the currency](https://www.adexchanger.com/retail-media/how-incrementality-can-help-solve-retail-medias-measurement-problem/), because attribution lets every surface grade its own homework. A geo-holdout is the measurement that does not. The method below has not changed. The number of places that need it has.
 
 ## What's in this piece
 
@@ -78,7 +83,7 @@ The lesson from both is the same. If you want to know whether a channel works, y
 
 The method is published and old enough to be boring. Google's Jon Vaver and Jim Koehler laid out geo experiments in 2011: split non-overlapping geographic regions at random into treatment and control, change the ad spend in the treatment markets, and measure the difference against control, in [their geo experiments paper](https://research.google/pubs/measuring-ad-effectiveness-using-geo-experiments/). The craft is in the matching and [the sizing](/blog/geo-holdout-sizing-markets-and-duration/). Pick markets that moved together before the test. Hold spend out of a random subset. Leave the rest running as the control. Give it enough time for the effect to clear the week-to-week noise, which usually means a few weeks, and longer when the lift you expect to find is small.
 
-The most common way a pilot fails is under-holding: cutting too little spend, in too few markets, for too short a window, so the test cannot detect an effect that is really there. I am not going to repeat the full mechanics here, because I have [written the step-by-step how-to separately](/blog/how-to-run-a-geo-holdout-test/). The point for this decision is narrower. The design is known, the method is documented, and nothing about running one pilot requires a vendor's platform.
+The most common way a pilot fails is under-holding: cutting too little spend, in too few markets, for too short a window, so the test cannot detect an effect that is really there. I am not going to repeat the full mechanics here, because I have [written the step-by-step how-to separately](/blog/how-to-run-a-geo-holdout-test/). The point for this decision is narrower. The design is known, the method is documented, and nothing about running one pilot requires a vendor's platform. One caveat: a geo-holdout needs you to be able to withhold spend by geography. If you cannot, the on-ramp below it is Eric Brinker's [budget mix test, the Plan C](/blog/the-budget-mix-test-is-a-plan-c/), which swings one channel's budget hard and reads the whole business instead.
 
 {% include tool-geo-holdout.html %}
 
@@ -86,11 +91,11 @@ The most common way a pilot fails is under-holding: cutting too little spend, in
 
 Read the test on incremental lift, not on attributed conversions. Establish what the treatment markets would have done without the change, using their pre-test relationship to the control, then measure the gap between that baseline and what actually happened. Divide incremental revenue by incremental spend and you have incremental ROAS, the [number a CFO can trust](/blog/incremental-roas-the-number-a-cfo-trusts/), rather than the platform-reported ROAS that counts demand you already had.
 
-At a large retailer I ran growth for, every channel was read three ways: the platform's report, a post-purchase survey, and incrementality tests. When the three disagreed, the platform's number was almost always the optimistic one. The holdout was the tiebreaker, because it was the only one of the three that nobody selling media had produced.
+In a large retail program, every channel gets read three ways: the platform's report, a post-purchase survey, and an incrementality test. When the three disagree, the platform's number is almost always the optimistic one. The holdout is the tiebreaker, because it is the only one of the three that nobody selling media produced.
 
 ## When the pilot says pay for the vendor, and when it says you already have your answer
 
-A pilot resolves into one of two situations. In the first, the answer is large and clear. The channel is strongly incremental, or it clearly is not, and the result is big enough to act on without a second opinion. At a subscription wellness brand, I cut DSP spend that could not show it was adding customers. One clean read settled it, and no ongoing contract would have changed the decision.
+A pilot resolves into one of two situations. In the first, the answer is large and clear. The channel is strongly incremental, or it clearly is not, and the result is big enough to act on without a second opinion. A brand that finds a DSP line it cannot show is adding customers has its answer in one clean read, and no ongoing contract would change that decision.
 
 In the second, the answer is close to the noise, or you can see it drifting as you scale, or you have a dozen channels and have only tested one. That is where a one-off pilot runs out of road. You do not need a vendor to tell you a channel is dead. You might need one to keep telling you the truth about ten live channels as all of them move.
 

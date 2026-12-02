@@ -2,6 +2,7 @@
 title: "How many markets and how long does a geo-holdout actually need?"
 seo_title: "How many markets and how long for a geo holdout?"
 date: 2026-10-13 09:00:00 -0500
+last_modified_at: 2026-12-02
 category: paid-media
 toc: false
 hero: /assets/img/blog/geo-holdout-sizing-markets-and-duration.svg
@@ -28,6 +29,16 @@ faq:
       than direct-response channels. Set the duration, like the market count,
       from a power analysis against your expected effect, and define it before
       the test starts.
+  - q: What pilot length proves a channel's geo value?
+    a: >-
+      The length that clears your channel's lag to effect and still gathers
+      enough market-weeks to resolve the smallest lift you care about. There is
+      no fixed number of weeks that proves geo value on its own: a four-week
+      pilot can prove a fast direct-response channel and badly understate an
+      upper-funnel one that takes months to land in sales. Set the window from
+      your minimum detectable effect and the channel's real buying cycle, run a
+      clean pre-period first, and a pilot that clears both is long enough to
+      prove the channel's incremental value, or to prove it has none.
   - q: What is minimum detectable effect?
     a: >-
       The smallest true lift your test is designed to detect reliably. You set it
@@ -45,6 +56,8 @@ faq:
 ---
 
 The real answer is that there is no fixed number. A geo-holdout needs enough matched markets, and enough time, to detect the smallest lift you care about. That minimum detectable effect, set against your spend and your baseline noise, decides both the market count and the duration. Size it with a power analysis, not a rule of thumb.
+
+**Update · December 2026.** The case for sizing and running your own geo-holdout just got stronger. AI shopping agents are starting to check out for people, with [Google](https://cloud.google.com/blog/products/ai-machine-learning/announcing-agents-to-payments-ap2-protocol/), [OpenAI](https://openai.com/index/buy-it-in-chatgpt/), and [Amazon](https://techcrunch.com/2025/04/03/amazons-new-ai-agent-will-shop-third-party-stores-for-you) all building agentic commerce, and OpenAI has begun [putting ads inside ChatGPT](https://www.nbcnews.com/tech/internet/openai-starts-testing-ads-chatgpt-rcna258242). Those are new capture surfaces, and a capture surface reports well whether or not it caused the sale. At the same time the retail-media industry has moved its own language to [incrementality as the currency](https://www.adexchanger.com/retail-media/how-incrementality-can-help-solve-retail-medias-measurement-problem/), because attribution lets every surface grade its own homework. A geo-holdout is the measurement that does not. The method below has not changed. The number of places that need it has.
 
 ## What's in this piece
 
@@ -91,7 +104,7 @@ Before the test goes live, confirm these in order.
 
 First, state the minimum detectable effect, the smallest lift that would change your decision. Second, run the power analysis that turns that effect, your spend, and your market variance into a market count and a duration. Third, build matched treatment and control markets from pre-period history, not from a random split. Fourth, decide the hold-out share, large enough to create a measurable contrast. Fifth, fix the window and the primary metric in writing before launch, so the test cannot be quietly extended or re-cut to a friendlier answer. Sixth, write down what each outcome will make you do, so the result drives a decision rather than a debate.
 
-The deeper mechanics of running the test live in the [how-to](/blog/how-to-run-a-geo-holdout-test/), and the question of whether to run one yourself at all is covered in the [pilot-before-a-vendor piece](/blog/geo-holdout-pilot-before-a-measurement-contract/). If you are still choosing between a geo-holdout and another method entirely, start with [which incrementality test to run](/blog/which-incrementality-test-to-run/). But the sizing is the part that decides whether any of it works. A geo-holdout that is too small does not give you a cautious answer. It gives you a confident wrong one.
+The deeper mechanics of running the test live in the [how-to](/blog/how-to-run-a-geo-holdout-test/), and the question of whether to run one yourself at all is covered in the [pilot-before-a-vendor piece](/blog/geo-holdout-pilot-before-a-measurement-contract/). If you are still choosing between a geo-holdout and another method entirely, start with [which incrementality test to run](/blog/which-incrementality-test-to-run/), and if you cannot withhold spend by geography to size a holdout at all, the fallback is Eric Brinker's [budget mix test, the Plan C](/blog/the-budget-mix-test-is-a-plan-c/). But the sizing is the part that decides whether any of it works. A geo-holdout that is too small does not give you a cautious answer. It gives you a confident wrong one.
 
 {% include tool-geo-holdout.html %}
 

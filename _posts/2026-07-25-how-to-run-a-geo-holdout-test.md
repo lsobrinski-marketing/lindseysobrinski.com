@@ -1,7 +1,8 @@
 ---
 title: "How to run a geo holdout test without fooling yourself"
-seo_title: "How to run a geo holdout / incrementality test"
+seo_title: "How to run a geo holdout test (geo split testing)"
 date: 2026-07-25 09:00:00 -0500
+last_modified_at: 2026-12-02
 category: paid-media
 hero: /assets/img/blog/how-to-run-a-geo-holdout-test.svg
 image: /assets/img/blog/how-to-run-a-geo-holdout-test.png
@@ -19,16 +20,17 @@ faq:
       the difference in results is the incremental lift the media caused. It's
       the workhorse method for measuring channels with no reliable click to
       attribute, like CTV, out-of-home, and audio.
-  - q: How do I run a pilot geo-holdout test?
+  - q: Is geo holdout testing the same as geo split testing in Google Ads?
     a: >-
-      Start small and prove the method before you scale it. Pick a handful of
-      comparable markets, hold the channel at baseline in a matched control set,
-      and define the metric, the duration, and the expected baseline before you
-      launch. Run it long enough to clear the channel's lag, then compare the
-      test markets against what the control predicts they would have done. A
-      pilot's job is to validate the design and the data plumbing, so a clean,
-      readable result is the real deliverable, not a headline lift.
-  - q: How do I choose matched markets for an incrementality test?
+      Mostly, yes. Geo holdout testing, geo split testing, and geo experiments
+      all name the same idea: you divide markets into a group that gets the
+      media and a matched group that does not, then read the difference between
+      them. In Google Ads the mechanics are geo-targeted campaigns and a region
+      split, often called geo split testing, but the logic is identical to a
+      holdout run on CTV, audio, or out-of-home. What makes any of them
+      trustworthy is the match between the two market sets, not the platform you
+      run them on.
+  - q: How do I choose matched markets for a geo holdout test?
     a: >-
       Pick test and control markets that behaved similarly before the test, similar baseline sales trend, seasonality, and ideally similar size and
       demographics, so that, absent the media change, you'd expect them to keep
@@ -36,16 +38,7 @@ faq:
       move in parallel. The more markets on each side, the more the idiosyncratic
       noise of any single city averages out. Poorly matched markets are the
       single most common reason a geo test produces a number you can't trust.
-  - q: How long should a geo holdout test run?
-    a: >-
-      Long enough to accumulate a readable signal and to cover the channel's lag
-      to effect, but not so long that seasonality and drift contaminate it. In
-      practice that's often several weeks to a couple of months, longer for
-      upper-funnel channels whose impact takes time to show up in sales and
-      shorter for direct-response channels. Define the duration and the metric
-      before you start, extending a test until it finally shows the result you
-      wanted is how teams accidentally manufacture false positives.
-  - q: How do I calculate incremental lift from a geo test?
+  - q: How do I read incremental lift from a geo holdout test?
     a: >-
       Establish what the test markets would have done without the media, usually by projecting their pre-period relationship to the control markets
       forward, then measure the gap between that expected baseline and what
@@ -53,7 +46,7 @@ faq:
       incremental revenue by the incremental spend to get incremental ROAS. The
       rigor lives in the counterfactual: a lift number is only as trustworthy as
       the baseline you're comparing against.
-  - q: Why do incrementality tests give misleading results?
+  - q: Why do geo holdout tests give misleading results?
     a: >-
       Usually because of a design flaw, not a measurement one: mismatched
       markets that weren't comparable to begin with, a test too short to clear
@@ -64,7 +57,9 @@ faq:
       too-good-to-be-true result as a reason to check the design, not celebrate.
 ---
 
-To run a geo holdout test, split comparable markets into a test group that gets the media and a matched control group that does not, confirm the two tracked together in a pre-period, run it long enough to clear the channel's lag, then measure the gap against the control. That gap is the incremental lift the media caused.
+To run a geo holdout test, split comparable markets into a test group that gets the media and a matched control group that does not, confirm the two tracked together in a pre-period, run it long enough to clear the channel's lag, then measure the gap against the control. That gap is the incremental lift the media caused. Geo holdout testing goes by other names, geo split testing in Google Ads and geo experiments in the research, but the method is the same.
+
+**Update · December 2026.** The case for running your own geo-holdout just got stronger. AI shopping agents are starting to check out for people, with [Google](https://cloud.google.com/blog/products/ai-machine-learning/announcing-agents-to-payments-ap2-protocol/), [OpenAI](https://openai.com/index/buy-it-in-chatgpt/), and [Amazon](https://techcrunch.com/2025/04/03/amazons-new-ai-agent-will-shop-third-party-stores-for-you) all building agentic commerce, and OpenAI has begun [putting ads inside ChatGPT](https://www.nbcnews.com/tech/internet/openai-starts-testing-ads-chatgpt-rcna258242). Those are new capture surfaces, and a capture surface reports well whether or not it caused the sale. At the same time the retail-media industry has moved its own language to [incrementality as the currency](https://www.adexchanger.com/retail-media/how-incrementality-can-help-solve-retail-medias-measurement-problem/), because attribution lets every surface grade its own homework. A geo-holdout is the measurement that does not. The method below has not changed. The number of places that need it has.
 
 Every measurement post, including [mine](/paid-media/measurement/), tells you to run a holdout. Far fewer explain how to design one that actually gives a trustworthy answer, which matters, because a badly designed incrementality test is worse than no test. It launders a wrong number into a confident one, and then you make budget decisions on it.
 
@@ -84,7 +79,7 @@ Two things strengthen the match. More markets on each side, so the quirks of any
 
 ## Step 2: fix the duration and the metric before you start
 
-Decide up front how long the test runs and exactly what you're measuring. Duration has to cover the channel's lag to effect, upper-funnel channels like CTV take time to show up in sales, so a two-week test reads them as dead when they're just slow, without running so long that seasonality and market drift creep in. Several weeks to a couple of months is a common range, weighted longer for brand and shorter for direct response.
+Decide up front how long the test runs and exactly what you're measuring. Duration has to cover the channel's lag to effect, upper-funnel channels like CTV take time to show up in sales, so a two-week test reads them as dead when they're just slow, without running so long that seasonality and market drift creep in. Several weeks to a couple of months is a common range, weighted longer for brand and shorter for direct response. The number that sets both the window and the market count is the smallest lift you need to detect; the full sizing math lives in [how many markets and how long a geo-holdout needs](/blog/geo-holdout-sizing-markets-and-duration/).
 
 Write the metric down before launch: incremental revenue, incremental orders, incremental new customers, whatever the decision needs. This sounds bureaucratic and it's actually the guardrail. The most common way honest people produce a false positive is extending the test until it finally shows the answer they were hoping for, then stopping. Pre-committing to duration and metric removes that temptation.
 
@@ -112,7 +107,7 @@ Almost every untrustworthy geo test fails at design, not analysis. The recurring
 
 **Moving the goalposts.** Changing the metric, the markets, or the end date once results start coming in. Each adjustment biases the answer toward what you expected.
 
-The defense against all of them is the same: design the entire test, markets, duration, metric, analysis method, before it launches, and treat a too-good-to-be-true result as a prompt to re-check the design rather than a reason to celebrate. Incrementality is worth doing precisely because it's the one number that survives a [budget conversation](/paid-media/measurement/). It only earns that status if the test underneath it was honest with itself first. Before you run one, confirm a geo holdout is even [the right incrementality test for this channel](/blog/which-incrementality-test-to-run/); the harder part is usually [getting permission to turn working spend off long enough to read it](/blog/permission-not-statistics/).
+The defense against all of them is the same: design the entire test, markets, duration, metric, analysis method, before it launches, and treat a too-good-to-be-true result as a prompt to re-check the design rather than a reason to celebrate. Incrementality is worth doing precisely because it's the one number that survives a [budget conversation](/paid-media/measurement/). It only earns that status if the test underneath it was honest with itself first. Before you run one, confirm a geo holdout is even [the right incrementality test for this channel](/blog/which-incrementality-test-to-run/); the harder part is usually [getting permission to turn working spend off long enough to read it](/blog/permission-not-statistics/). And if you cannot withhold spend by geography at all, the on-ramp below a geo-holdout is Eric Brinker's [budget mix test, the Plan C](/blog/the-budget-mix-test-is-a-plan-c/).
 
 ## Start small, but start
 
