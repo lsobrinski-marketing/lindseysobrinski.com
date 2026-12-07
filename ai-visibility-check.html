@@ -1,0 +1,211 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Are you in the AI answer? Free AI Visibility Check</title>
+<meta name="description" content="Enter your brand and topic and see whether ChatGPT and Gemini name and cite you, who shows up instead, and the plan to fix it. Free, live check.">
+<link rel="canonical" href="https://lindseysobrinski.com/ai-visibility-check.html">
+<script src="https://challenges.cloudflare.com/turnstile/v0/api.js" async defer></script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "SoftwareApplication",
+  "name": "AI Visibility Check",
+  "applicationCategory": "BusinessApplication",
+  "operatingSystem": "Web",
+  "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" },
+  "description": "A free tool that runs real buyer questions across AI engines (ChatGPT and Gemini) and reports whether a brand is named and cited, which competitors appear instead, and a topic-authority plan.",
+  "url": "https://lindseysobrinski.com/ai-visibility-check.html"
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    { "@type": "Question", "name": "How do you check if AI mentions your brand?",
+      "acceptedAnswer": { "@type": "Answer", "text": "Run the real questions buyers ask about your topic across the AI engines and record whether your brand is named and cited, and who appears instead. This tool does that live: it generates buyer prompts for your topic, runs them through ChatGPT and Gemini with web grounding, and reports your mention and citation share." } },
+    { "@type": "Question", "name": "Is this what ChatGPT actually says about my brand?",
+      "acceptedAnswer": { "@type": "Answer", "text": "It is a live grounded read through each engine's API, which is close to what you would see, but the consumer apps personalize answers, so treat it as a strong signal rather than a byte-for-byte copy." } },
+    { "@type": "Question", "name": "Is the AI Visibility Check free?",
+      "acceptedAnswer": { "@type": "Answer", "text": "Yes. It is a free tool. There is a daily limit per visitor to keep it free." } }
+  ]
+}
+</script>
+<style>
+  :root{
+    --ink:#1a2333; --muted:#51607a; --guide:#dde7ee; --line:#e2e9f0;
+    --blue:#1D6FA3; --gold:#e2a83b; --gold-ink:#b5861f; --red:#c0392b; --green:#1e8e5a;
+    --soft:#eef4f8; --bg:#f7fafc;
+  }
+  *{box-sizing:border-box}
+  body{margin:0; background:var(--bg); color:var(--ink);
+    font:16px/1.6 -apple-system,BlinkMacSystemFont,"Segoe UI",Helvetica,Arial,sans-serif;}
+  .wrap{max-width:760px; margin:0 auto; padding:40px 20px 80px}
+  .eyebrow{font-size:.74rem; letter-spacing:.14em; text-transform:uppercase; color:var(--gold-ink); font-weight:700; margin:0 0 6px}
+  h1{font-size:2rem; line-height:1.2; margin:0 0 10px}
+  .lede{color:var(--muted); font-size:1.08rem; margin:0 0 28px}
+  form{background:#fff; border:1px solid var(--line); border-radius:14px; padding:22px; box-shadow:0 1px 3px rgba(26,35,51,.05)}
+  label{display:block; font-weight:650; font-size:.92rem; margin:14px 0 5px}
+  label:first-of-type{margin-top:0}
+  input[type=text]{width:100%; padding:11px 13px; border:1px solid var(--guide); border-radius:9px; font-size:1rem}
+  input:focus{outline:none; border-color:var(--blue); box-shadow:0 0 0 3px rgba(29,111,163,.12)}
+  .hint{color:var(--muted); font-size:.82rem; margin:4px 0 0}
+  button{margin-top:18px; width:100%; background:var(--blue); color:#fff; border:0; border-radius:9px;
+    padding:13px 16px; font-size:1rem; font-weight:650; cursor:pointer}
+  button:hover{background:#17608f} button:disabled{opacity:.6; cursor:default}
+  .cf-turnstile{margin-top:16px}
+  #status{margin:22px 0 0; color:var(--muted)}
+  .report{margin-top:30px; display:none}
+  .card{background:#fff; border:1px solid var(--line); border-radius:12px; padding:18px 20px; margin:0 0 16px}
+  .card h3{margin:0 0 10px; font-size:1.05rem}
+  .engine-row{display:flex; gap:14px; flex-wrap:wrap}
+  .engine{flex:1 1 220px; border:1px solid var(--line); border-left:3px solid var(--blue); border-radius:10px; padding:14px 16px}
+  .engine h4{margin:0 0 10px; font-size:1rem}
+  .metric{display:flex; justify-content:space-between; align-items:baseline; margin:6px 0}
+  .metric b{font-size:1.5rem}
+  .good{color:var(--green)} .bad{color:var(--red)} .mid{color:var(--gold-ink)}
+  .pill{display:inline-block; background:var(--soft); color:var(--ink); border-radius:999px; padding:3px 11px; margin:3px 5px 3px 0; font-size:.86rem}
+  .entity-read{color:var(--ink); font-size:.95rem; margin:8px 0 0; padding:10px 12px; background:var(--soft); border-radius:8px}
+  .bucket{margin:10px 0}
+  .bucket b{color:var(--blue)}
+  ul{margin:6px 0 0 18px; padding:0} li{margin:2px 0}
+  .note{color:var(--muted); font-size:.85rem; font-style:italic; margin-top:18px}
+  .cta{margin-top:26px; background:var(--soft); border-left:3px solid var(--gold); border-radius:12px; padding:18px 20px}
+  .cta a{color:var(--gold-ink); font-weight:650}
+  a{color:var(--blue)}
+  .src a{font-size:.82rem; color:var(--muted)}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <p class="eyebrow">Free tool</p>
+  <h1>Are you in the AI answer?</h1>
+  <p class="lede">Enter your brand and a topic. This runs the real questions buyers ask across ChatGPT and Gemini, then shows whether you are named, whether you are cited, who appears instead, and the plan to fix it.</p>
+
+  <form id="f">
+    <label for="email">Email</label>
+    <input type="email" id="email" maxlength="160" placeholder="you@company.com" required>
+    <p class="hint">We use this to confirm you are real and keep the free tool from being abused.</p>
+    <label for="brand">Your brand or name</label>
+    <input type="text" id="brand" maxlength="80" placeholder="e.g. Acme Analytics" required>
+    <label for="topic">The topic you want to be known for</label>
+    <input type="text" id="topic" maxlength="120" placeholder="e.g. marketing incrementality testing" required>
+    <label for="url">Your website <span style="font-weight:400;color:var(--muted)">(optional, improves citation detection)</span></label>
+    <input type="text" id="url" maxlength="200" placeholder="acme.com">
+    <label for="competitor">A competitor to compare against <span style="font-weight:400;color:var(--muted)">(optional)</span></label>
+    <input type="text" id="competitor" maxlength="80" placeholder="e.g. a rival brand">
+    <p class="hint">Takes about a minute. Free, up to 3 checks per day.</p>
+    <!-- Replace with your Turnstile SITE key -->
+    <div class="cf-turnstile" data-sitekey="0x4AAAAAAGkae2YjOaxWnstu" data-callback="onToken"></div>
+    <button id="go" type="submit" disabled>Run my visibility check</button>
+  </form>
+
+  <p id="status"></p>
+
+  <div class="report" id="report"></div>
+</div>
+
+<script>
+  // ---- CONFIG: set these two ----
+  const WORKER_URL = "https://ai-visibility-check.lsobrinski.workers.dev"; // your deployed Worker URL
+  // (The Turnstile site key goes in the data-sitekey attribute above.)
+  // --------------------------------
+
+  let turnstileToken = "";
+  window.onToken = function (t) { turnstileToken = t; document.getElementById("go").disabled = false; };
+
+  const f = document.getElementById("f");
+  const statusEl = document.getElementById("status");
+  const reportEl = document.getElementById("report");
+
+  f.addEventListener("submit", async (e) => {
+    e.preventDefault();
+    const email = document.getElementById("email").value.trim();
+    const brand = document.getElementById("brand").value.trim();
+    const topic = document.getElementById("topic").value.trim();
+    const url = document.getElementById("url").value.trim();
+    const competitor = document.getElementById("competitor").value.trim();
+    if (!email || !brand || !topic) return;
+
+    document.getElementById("go").disabled = true;
+    reportEl.style.display = "none";
+    statusEl.textContent = "Running your check across ChatGPT and Gemini. This takes about a minute...";
+
+    try {
+      const res = await fetch(WORKER_URL + "/check", {
+        method: "POST",
+        headers: { "Content-Type": "application/json" },
+        body: JSON.stringify({ email, brand, topic, url, competitor, turnstileToken }),
+      });
+      const data = await res.json();
+      if (!res.ok || data.error) { statusEl.textContent = data.error || "Something went wrong. Please try again."; return; }
+      statusEl.textContent = "";
+      render(data);
+    } catch (err) {
+      statusEl.textContent = "Could not reach the checker. Please try again in a moment.";
+    } finally {
+      if (window.turnstile) window.turnstile.reset();
+      turnstileToken = "";
+    }
+  });
+
+  function cls(rate){ return rate >= 60 ? "good" : rate >= 30 ? "mid" : "bad"; }
+  function esc(s){ return (s||"").replace(/[&<>"]/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c])); }
+
+  function render(d){
+    let html = "";
+
+    // Visibility per engine
+    html += `<div class="card"><h3>Are you in the answer?</h3><div class="engine-row">`;
+    for (const id of d.engines) {
+      const e = d.visibility[id];
+      if (!e || !e.available) { html += `<div class="engine"><h4>${esc((e&&e.label)||id)}</h4><p class="bad">Engine unavailable this run.</p></div>`; continue; }
+      html += `<div class="engine"><h4>${esc(e.label)}</h4>
+        <div class="metric"><span>Named</span><b class="${cls(e.mentionRate)}">${e.mentionRate}%</b></div>
+        <div class="metric"><span>Cited as a source</span><b class="${cls(e.citationRate)}">${e.citationRate}%</b></div></div>`;
+    }
+    html += `</div></div>`;
+
+    // Competitors
+    if ((d.competitors && d.competitors.length) || d.namedCompetitor) {
+      html += `<div class="card"><h3>Who shows up instead</h3>`;
+      if (d.namedCompetitor) {
+        const n = d.namedCompetitor;
+        html += `<p class="${n.appears?'bad':'good'}" style="margin:0 0 8px"><b>${esc(n.name)}</b> ${n.appears ? "is showing up in these answers." : "did not show up in these answers."}</p>`;
+      }
+      if (d.competitors && d.competitors.length) {
+        html += `<div>${d.competitors.map(c=>`<span class="pill">${esc(c)}</span>`).join("")}</div>`;
+      }
+      html += `</div>`;
+    }
+
+    // Entity read
+    html += `<div class="card"><h3>What does AI think you are?</h3>`;
+    for (const id of d.engines) {
+      const t = d.entity[id] || "";
+      if (t.startsWith("__error__")) continue;
+      html += `<div class="entity-read"><b>${esc(d.visibility[id] ? d.visibility[id].label : id)}:</b> ${esc(t)}</div>`;
+    }
+    html += `</div>`;
+
+    // Topic map
+    if (d.topicMap && d.topicMap.length) {
+      html += `<div class="card"><h3>Your topic authority map</h3><p style="color:var(--muted);margin:0 0 8px">The cluster of questions to own on this topic:</p>`;
+      for (const b of d.topicMap) {
+        html += `<div class="bucket"><b>${esc(b.bucket)}</b><ul>${(b.questions||[]).map(q=>`<li>${esc(q)}</li>`).join("")}</ul></div>`;
+      }
+      html += `</div>`;
+    }
+
+    html += `<p class="note">${esc(d.note||"")}</p>`;
+    html += `<div class="cta">Want the full picture and a plan to get named? Read <a href="/blog/topical-authority/">the topical authority guide</a>, or <a href="/contact/">get in touch</a>.</div>`;
+
+    reportEl.innerHTML = html;
+    reportEl.style.display = "block";
+    reportEl.scrollIntoView({ behavior: "smooth", block: "start" });
+  }
+</script>
+</body>
+</html>
