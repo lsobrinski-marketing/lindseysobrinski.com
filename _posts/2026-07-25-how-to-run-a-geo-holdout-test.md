@@ -72,6 +72,8 @@ Incrementality is the revenue that wouldn't have happened without the spend. You
 
 Everything that makes a geo test trustworthy or worthless comes down to one question: are your test and control markets *actually* comparable, so that without the media change you'd expect them to move together? Get that right and the rest is arithmetic. Get it wrong and no amount of clever analysis saves you.
 
+{% include pillar-ai-visibility.html %}
+
 ## Step 1: match the markets
 
 Choose test and control markets that behaved alike *before* the test, similar baseline sales trend, similar seasonality, ideally similar size and customer mix. Then prove it with data: pull a pre-period of history and confirm the two groups track in parallel. If test and control were already diverging before you touched anything, they'll keep diverging during the test, and you'll credit that drift to your media.
@@ -115,3 +117,5 @@ The defense against all of them is the same: design the entire test, markets, du
 You don't need a perfect experimental apparatus to begin. Pick your most-argued-about channel, the one whose reported ROAS nobody quite believes, match a handful of markets on each side, fix a duration and a metric, and run it. The first honest holdout you run will teach you more about your media plan than a year of dashboards, because it answers the one question dashboards can't: not what happened alongside the spend, but what happened *because* of it.
 
 Not sure you even need a vendor yet? Pilot it first: [run a geo-holdout pilot before you sign a measurement contract](/blog/geo-holdout-pilot-before-a-measurement-contract/). If what you want to measure is AI visibility itself, the method is the same, and honest measurement is part of [why a brand is or is not in the AI answer](/blog/why-your-brand-is-not-in-the-ai-answer/).
+
+{% include tool-banner-ai-visibility.html %}

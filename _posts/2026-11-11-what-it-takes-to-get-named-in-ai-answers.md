@@ -52,7 +52,7 @@ Getting cited is not the same as getting named. AI assistants name the brands th
 
 A citation is a quote. The engine finds a fact on your page, lifts it, and may link you as one source among several. Useful, but it does not make you the recommendation. A naming is an endorsement. The engine tells the user that you are the answer, the brand to consider, the expert to hire. Clearing the first bar is a content and crawlability problem. Clearing the second is an authority and entity problem, and the work is mostly not on your own site. If you are getting quoted but never recommended, you have solved the wrong half.
 
-{% include pillar-topical-authority.html %}
+{% include pillar-ai-visibility.html %}
 
 ## The entity layer: is your brand something the model can resolve?
 
@@ -73,6 +73,8 @@ The entity and the corroboration get you considered. The answer layer wins the s
 ## A 30-day order of operations
 
 Do these in order, because each one is wasted without the one before it. First, resolve the entity: fix the name, bio, positioning, schema, and sameAs so you are one consistent thing the model can model, and confirm it by asking the assistants who you are. Second, audit naming versus citation: ask the buyer questions across engines and record where you are quoted, where you are named, and which competitors are named in your place. Third, close the corroboration gap, which is the slow, high-value work: pursue the roundup and best-of lists, publish original research worth citing, and build the consistent off-site presence, because that is what turns a resolved entity into a named one. Last, sharpen the answer layer on the handful of questions you most want to own. Measure it as presence and naming share per engine over time, not as traffic, the same way the [why your brand](/blog/why-your-brand-is-not-in-the-ai-answer/) post frames the scoreboard, and not a metric that measures the wrong thing, like [an AI watermark](/blog/the-ai-watermark-measures-the-wrong-thing/). So the question is not whether your content is good enough to be quoted. It is whether the web outside your site agrees on you clearly enough to be named, and have you done any of the work that lives there?
+
+{% include tool-banner-ai-visibility.html %}
 
 ## Sources
 

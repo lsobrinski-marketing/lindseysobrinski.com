@@ -56,6 +56,8 @@ Almost half of consumers now do a version of this before they buy. Semrush surve
 - What to track after the audit
 - What this means for the plan
 
+{% include pillar-ai-visibility.html %}
+
 ## The report your dashboard can't show you
 
 The chatbot is writing a reference check on you, in real time, for a person who is one tap from buying. It pulls from retailer and third-party reviews, press and earned mentions, retailer product pages, forums and Reddit threads, comparison content, and your own site when it can read it. Your ad is not in that mix. The model is not answering from the message you paid to place. It is answering from the record other people left about you.
@@ -107,3 +109,5 @@ Watch branded search and direct sessions as the lagging signal. When the answer 
 ## What this means for the plan
 
 The background check is part of the funnel now, and it runs before you get a first touch. So treat the answer as an asset you own, with a name next to it, the way you would a landing page or a category page. Somebody on the team should be able to tell you what ChatGPT says when a buyer asks whether to purchase from you, and when they last checked. If no one can, that is the gap to close this quarter. What does the chatbot say when someone asks whether to buy from you, and who on your team has actually looked?
+
+{% include tool-banner-ai-visibility.html %}

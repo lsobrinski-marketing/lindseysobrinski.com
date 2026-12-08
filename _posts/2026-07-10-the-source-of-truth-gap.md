@@ -60,7 +60,7 @@ When an AI describes your products, the information is assembled from a few sour
 
 That material is doing the job your product pages should be doing. And it comes with the failure modes you'd expect from secondhand information.
 
-{% include pillar-topical-authority.html %}
+{% include pillar-ai-visibility.html %}
 
 ## What secondhand data gets wrong
 
@@ -91,3 +91,5 @@ Second, keep earning the off-site corroboration, but now it points at a site the
 That's the whole game. Corroboration without a readable site leaves your brand described secondhand and slightly wrong, forever. A readable site without corroboration is accurate but invisible. You need both, and most brands have neither pointed the right way.
 
 Stop letting the AI describe you from stale, secondhand fragments. Make your own site the thing it reads, and let everyone else's mentions point at a source you actually control. That secondhand description is one of the reasons [a brand is missing from the AI answer](/blog/why-your-brand-is-not-in-the-ai-answer/).
+
+{% include tool-banner-ai-visibility.html %}

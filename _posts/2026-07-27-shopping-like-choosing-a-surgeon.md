@@ -68,6 +68,8 @@ Which means by the time a buyer lands on your product page, the decision is most
 
 > The buying journey didn't get shorter. It moved. Most of it now happens before the shopper ever reaches your site, which means you have to win it somewhere you can't see, and can't tag.
 
+{% include pillar-ai-visibility.html %}
+
 ## The shortlist of three controls the sale
 
 Compressing a whole market into two or three slots does something ruthless to the odds, and it's worth understanding the decision science, because it tells you where to fight.
@@ -103,3 +105,5 @@ The playbook that follows isn't new tactics so much as a reordering of prioritie
 Here's the reframe to hand your team. The goal was never really page one of Google, and now it isn't even that. You're competing for one of two or three slots on an AI shortlist, a consideration set assembled by a machine, from sources you don't control, for a shopper who's behaving less like a browser and more like a patient vetting a surgeon.
 
 That sounds like a threat, and for grid-first, spec-hiding, review-thin brands it is. But it's also the most honest version of retail there's ever been. The shopper is treating the purchase with real seriousness. The move is to respect that, treat them as a researcher, not a scroller. Make your real information explicit and readable, earn genuine outside corroboration, and be either the benchmark or the closer. Do that, and you don't just rank. You make the list.
+
+{% include tool-banner-ai-visibility.html %}

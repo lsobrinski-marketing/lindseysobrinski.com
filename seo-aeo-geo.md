@@ -138,7 +138,7 @@ the moment their content is being read more than ever.
 The work is to stop optimizing for the session and start optimizing for the
 answer.
 
-{% include pillar-topical-authority.html %}
+{% include pillar-ai-visibility.html %}
 
 ## The five areas of the work
 

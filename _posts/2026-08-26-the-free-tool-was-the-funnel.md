@@ -57,6 +57,8 @@ A retailer's free tool app, the calculator or planner that feeds its marketplace
 - The operator playbook
 - The question to end on
 
+{% include pillar-ai-visibility.html %}
+
 ## What actually shipped, and why it is not a tools story
 
 This month, Google's Generative UI began rolling from AI Mode into AI Overviews. It builds custom calculators, planners, comparison tables, and interactive widgets on the fly, right inside the answer, generated the moment someone asks. No download, no app, no visit to your site. It is fully live in AI Mode today and only beginning to roll into AI Overviews, so it is not everywhere yet. The direction, though, is set.
@@ -128,3 +130,5 @@ Measure with incrementality, not usage or last-click. A usage chart and a last-c
 The platform did not remove a feature from your product. It removed your cheapest acquisition channel and your ad network's inventory in a single move, and it will keep removing them faster as each younger cohort arrives already dependent on the answer.
 
 So here is the question worth putting to your own board. If your free tool disappeared tomorrow and the platform kept generating it for free, what exactly would your vendors still be paying you for?
+
+{% include tool-banner-ai-visibility.html %}

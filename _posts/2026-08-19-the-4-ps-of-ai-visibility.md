@@ -53,7 +53,7 @@ Start with the adoption gap, because it frames everything else. The overwhelming
 
 For a while, the excuse was that there was no shared framework. That excuse is gone, the IAB shipped one. The problem now is not a missing scorecard. It is that the tools built to fill it in are early, inconsistent, and mostly selling the easiest metric as if it were the whole picture.
 
-{% include pillar-topical-authority.html %}
+{% include pillar-ai-visibility.html %}
 
 ## The 4 P's, fast
 
@@ -113,3 +113,5 @@ Treat the vendor call like a measurement audit, not a demo. Ask for multi-engine
 The 4 P's are right. The tools are early. That is not a reason to skip measurement, with only 16% of brands tracking any of this, the gap is the opportunity, it is a reason to measure all four and to know which ones your tool is actually delivering. This is the same one-machine logic that runs through [SXO, SEO, AEO, and GEO](/blog/sxo-vs-seo-one-machine/) and through [why AI search is forcing paid back upstream](/blog/ai-search-is-forcing-paid-back-upstream/): appearing is not the same as being chosen, and being chosen is not the same as being paid for. Measure all four P's, or you will end up optimizing the one that is easiest to game. Measuring the wrong thing entirely is worse still, the trap in [the AI watermark that measures the wrong thing](/blog/the-ai-watermark-measures-the-wrong-thing/). Presence is where it starts, and it is why [a brand is missing from the AI answer](/blog/why-your-brand-is-not-in-the-ai-answer/) before the other three P's even apply.
 
 So take an honest look at your current dashboard: which of the 4 P's is it actually measuring, and which is it just calling a metric?
+
+{% include tool-banner-ai-visibility.html %}

@@ -38,7 +38,7 @@ The workhorse structure is the pillar and its clusters. A pillar page defines a 
 
 **Internal linking is how you tell the engine what you're about.** External links are votes you don't fully control. Internal links are the votes you cast, and their anchor text and placement declare which pages you consider central. If your most important entity page has three internal links pointing at it and your privacy policy has forty, you have told the engine your privacy policy is the more important node. It believed you.
 
-{% include pillar-topical-authority.html %}
+{% include pillar-ai-visibility.html %}
 
 ## Disambiguation is the tax you owe
 
@@ -63,3 +63,5 @@ Do these in order, and don't publish anything new until the architecture is fixe
 Then add schema that confirms what the page already proves, and verify in Search Console that each entity now has one clear winner drawing its impressions.
 
 Stop building pages for strings a user might type. Build a graph a machine can read, and the strings take care of themselves.
+
+{% include tool-banner-ai-visibility.html %}

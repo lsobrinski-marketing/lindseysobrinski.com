@@ -40,7 +40,7 @@ Get **corroborated off your own domain.** A fact that lives only on your site is
 
 That's the floor. Now the tilt.
 
-{% include pillar-topical-authority.html %}
+{% include pillar-ai-visibility.html %}
 
 ## Perplexity: fresh, crawlable, quotable
 
@@ -73,3 +73,5 @@ Treat every engine specific above as a current pattern, not a law. Retrieval sou
 Run the diagnostic in the opening paragraph. One category question, three engines, read the citations. Then do the one thing that moves all three at once: pick your single most important claim and get it corroborated off your own domain, in a third-party piece, a comparison, a source the engines already trust. Everything else is tuning. That is the foundation.
 
 If you can't yet say which of the three engines cites you, you don't have a GEO program. You have a hope.
+
+{% include tool-banner-ai-visibility.html %}

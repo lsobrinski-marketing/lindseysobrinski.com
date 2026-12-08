@@ -347,3 +347,14 @@ footer.sitefoot a{color:var(--accent);text-decoration:none;}
 .pillar-insert__body{margin:0 0 12px;color:#51607a}
 .pillar-insert__cta{font-weight:650;text-decoration:none;color:#b5861f}
 .pillar-insert__cta:hover{text-decoration:underline}
+
+/* in-article AI Visibility tool banner */
+.tool-banner{display:flex;align-items:stretch;background:#1a2333;border-radius:14px;overflow:hidden;margin:30px 0;box-shadow:0 2px 12px rgba(26,35,51,.14)}
+.tool-banner__body{flex:1 1 58%;padding:22px 24px;color:#fff;display:flex;flex-direction:column;justify-content:center}
+.tool-banner__kicker{font-size:.72rem;letter-spacing:.14em;text-transform:uppercase;color:#e2a83b;font-weight:700;margin:0 0 5px}
+.tool-banner__title{font-size:1.3rem;font-weight:700;margin:0 0 7px;line-height:1.2;color:#fff}
+.tool-banner__text{margin:0 0 14px;color:#cdddea;font-size:.92rem}
+.tool-banner__cta{align-self:flex-start;background:#e2a83b;color:#1a2333;font-weight:700;text-decoration:none;padding:11px 18px;border-radius:9px}
+.tool-banner__cta:hover{background:#d49a2b}
+.tool-banner__art{flex:1 1 42%;min-height:190px;background:#1a2333 url(/assets/img/blog/ai-visibility-check-banner.jpg) center right/cover no-repeat}
+@media(max-width:620px){.tool-banner{flex-direction:column}.tool-banner__art{width:100%;min-height:150px;order:-1}}

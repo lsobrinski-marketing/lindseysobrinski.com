@@ -62,6 +62,8 @@ That framing matters because it changes what you are trying to build. The goal i
 
 The reason this concept has moved to the center of the conversation is that AI search made it decisive. When ten blue links were the surface, breadth could paper over thin authority, because a page could rank on relevance alone and collect a click. When the surface is a single synthesized answer that names two or three sources, there is no room for the thin page. The engine has to choose who to cite, and topical authority is how it chooses.
 
+{% include pillar-ai-visibility.html %}
+
 ## Why it decides who gets named in AI search
 
 An AI answer is an act of selection. The model assembles a response and attributes it to a small set of sources it judges most credible on that specific question. Being relevant is the price of entry. Being the source it trusts on the topic is what gets you named. That trust is topical authority, and the brands that have it are the ones that show up again and again across a subject while their competitors appear once or not at all.
@@ -138,7 +140,7 @@ Build it from the topic itself. Take the real questions and prompts that make up
 
 Two rules keep this honest. Keep the prompts consistent run to run so the trend is real, and vary the phrasing within the set so you are testing the topic rather than one lucky wording. And read the whole thing as visibility, not traffic. This is the same principle the site applies to the rest of the funnel in [one demand engine, measured one way](/blog/one-demand-engine-measured-one-way/): measure the outcome that matters, not the one that is easy to count. When it is time to prove that the work caused a change rather than coincided with one, the method is the same controlled read used for paid, a holdout, as in [how to run a geo-holdout test](/blog/how-to-run-a-geo-holdout-test/).
 
-{% include tool-ai-visibility.html %}
+{% include tool-banner-ai-visibility.html %}
 
 ## Building it: a 90-day order of operations
 

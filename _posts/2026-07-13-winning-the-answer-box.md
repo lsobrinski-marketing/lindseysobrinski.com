@@ -34,7 +34,7 @@ Google's AI Overviews, featured snippets, voice assistants, and chat interfaces 
 
 So the honest question is not "how do I recover the click." It is "when the engine speaks my answer, is it my answer it's speaking?" Being the source the machine paraphrases is a positioning win. You occupy the single most valuable slot on the page, the one the user actually reads, and you do it under your name.
 
-{% include pillar-topical-authority.html %}
+{% include pillar-ai-visibility.html %}
 
 ## How content gets lifted
 
@@ -69,3 +69,5 @@ Take the top five. Rewrite each to lead with a tight, direct answer under a ques
 Then wait, and watch the right column of the dashboard.
 
 The win is not that they came to your house. It is that when the machine spoke, it spoke in your words, under your name, to a buyer who now knows exactly who you are. Stop counting the visits you lost. Start counting the answers you own.
+
+{% include tool-banner-ai-visibility.html %}

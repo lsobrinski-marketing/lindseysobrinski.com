@@ -65,6 +65,8 @@ Search experience optimization is, on paper, the practice of optimizing not just
 
 Read that again. The newest "search" discipline is explicitly about what happens *after the click*, the experience on your site. Which means the wall everyone built between "getting the visit" and "the visit being any good" was always imaginary. SXO isn't a new specialty. It's an admission: the engines were never ranking keywords, they were ranking satisfaction, and satisfaction doesn't stop at the moment of the click.
 
+{% include pillar-ai-visibility.html %}
+
 ## The engines already think this way
 
 Here's the thing the acronyms obscure: the search and answer engines have been converging on a single objective the whole time. Not "which page matched the query" but "which page satisfied the person who asked."
@@ -102,3 +104,5 @@ The fix is to judge the whole journey and the whole outcome, not the last attrib
 There will be another three-letter discipline next year, and another after that. Each one will arrive as a new specialty to hire for and budget separately. Resist it. Every one of them is describing the same machine from a slightly different doorway, discovery, answer, citation, experience, conversion, brand, all in service of one person on one journey they experience as a single, continuous thing.
 
 Name it whatever you want. Just build it, and measure it, as one.
+
+{% include tool-banner-ai-visibility.html %}
