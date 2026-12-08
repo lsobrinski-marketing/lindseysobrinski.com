@@ -3,8 +3,10 @@ title: "Single sign-on is a retention strategy, not an IT ticket"
 seo_title: "Single sign-on is a retention strategy"
 date: 2026-12-02 09:00:00 -0500
 category: loyalty
+hero: /assets/img/blog/single-sign-on-is-a-retention-strategy.svg
+image: /assets/img/blog/single-sign-on-is-a-retention-strategy.png
 author: caroline-kelly
-published: false
+published: true
 hero_title: "One customer,|two logins"
 hero_motif: nodes
 hero_alt: "One shopper on the left connected by two separate broken wires to two account icons on the right, a store account and a loyalty card, each with its own padlock, the two never joining into a single profile."
