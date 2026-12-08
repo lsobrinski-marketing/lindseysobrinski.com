@@ -36,6 +36,8 @@ Every channel has a response curve. Early dollars buy your cheapest, most-qualif
 
 The scaling question is never "which channel has the best ROAS." It's "which channel returns the most on the next dollar." Those rankings routinely invert. Your saturated hero returns less at the margin than a mid-tier channel with room left on its curve. Fund the average and you overspend the hero and starve the channel that could actually absorb growth efficiently.
 
+{% include pillar-incrementality.html %}
+
 ## Find the inflection by provoking it
 
 **So find the inflection. Don't infer it, provoke it.** Steady-state reporting won't reveal the slope, because nothing is changing. You have to change spend on purpose and read the response.

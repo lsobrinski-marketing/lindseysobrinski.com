@@ -103,6 +103,8 @@ faq:
       to land.
 ---
 
+{% include pillar-incrementality.html %}
+
 ## The report is graded by the thing being tested
 
 Platform-reported ROAS is the most confidently wrong number in marketing, and it isn't fraud, it's structural. Each platform can only observe the conversions it touched, so it reports those and stays silent about the counterfactual. Run the simple exercise of summing reported revenue across every channel and comparing it to the P&L. The gap is the double-counting baked into every optimization decision you've been making.

@@ -113,6 +113,8 @@ does not.
 
 {% include tool-geo-holdout.html %}
 
+{% include pillar-incrementality.html %}
+
 ## Two areas: intent and measurement
 
 The work splits into two questions that depend on each other. Intent decides where the money goes; measurement decides whether it worked, and referees the argument the first one starts.

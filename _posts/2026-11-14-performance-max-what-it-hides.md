@@ -49,6 +49,8 @@ You hand Performance Max three things: a budget, a conversion goal, and asset gr
 
 The trade is control for coverage. You do not choose placements. You do not get the full search-term report. You cannot cleanly separate brand from non-brand inside the campaign. The audience signals you provide are suggestions, not targeting, so the system is free to spend where it predicts conversions, which is not the same as where it creates them. That gap, predicts versus creates, is the whole measurement problem, and it is the same one behind [which platform does which job](/blog/which-platform-does-which-job/).
 
+{% include pillar-incrementality.html %}
+
 ## Why is the reported ROAS grading its own homework?
 
 The single biggest distortion in a Performance Max account is branded search. Left unchecked, the campaign serves on your own brand terms, converts the people who were already coming to you, and reports that revenue as its own. The dashboard shows a strong return. The return is mostly harvest, not lift. This is the exact failure named in [platform ROAS is grading its own homework](/blog/platform-roas-is-grading-its-own-homework/), concentrated into one opaque campaign type.

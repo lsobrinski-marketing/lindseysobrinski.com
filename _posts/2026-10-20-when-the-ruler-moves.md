@@ -58,6 +58,8 @@ Meta narrowed what it counts. It removed the [7-day and 28-day view windows](htt
 
 Google is loosening one in the other direction. Its help page says a Demand Gen [view is counted](https://support.google.com/google-ads/answer/16399666?hl=en) when at least 1 pixel of an ad is on screen for any time, where the previous Active View standard required at least 50% of the ad to show for one continuous second. Demand Gen display ads are [moving to that looser definition](https://searchengineland.com/google-changes-view-through-conversion-reporting-for-demand-gen-display-ads-493504) for view-through attribution, rolling out over the coming weeks. Going from half the ad for a second to one pixel for any instant will make view-through conversions look better with nothing changing in the market.
 
+{% include pillar-incrementality.html %}
+
 ## Why teams read definition changes as performance
 
 The reason this fools people is structural. A dashboard shows the number, not the definition behind it. Nobody owns reading the release notes. And good news gets explained faster than bad news, so a jump gets a victory lap and a drop gets an investigation, when both might be the same ruler moving. This is the same reason it is hard to [tell a real lift from noise](/blog/a-real-lift-or-just-noise/): without a controlled read, you are interpreting a number whose meaning may have shifted underneath you.

@@ -65,6 +65,8 @@ Incremental ROAS is *caused* revenue over spend. It counts only the conversions 
 
 Same shape, opposite meaning. One measures observation; the other measures impact.
 
+{% include pillar-incrementality.html %}
+
 ## Why the gap is usually enormous
 
 The gap between reported and incremental ROAS is the demand that already existed. And on the channels that report the *best* ROAS, that's most of the number.

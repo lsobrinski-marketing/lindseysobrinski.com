@@ -72,7 +72,7 @@ Incrementality is the revenue that wouldn't have happened without the spend. You
 
 Everything that makes a geo test trustworthy or worthless comes down to one question: are your test and control markets *actually* comparable, so that without the media change you'd expect them to move together? Get that right and the rest is arithmetic. Get it wrong and no amount of clever analysis saves you.
 
-{% include pillar-ai-visibility.html %}
+{% include pillar-incrementality.html %}
 
 ## Step 1: match the markets
 
@@ -118,4 +118,3 @@ You don't need a perfect experimental apparatus to begin. Pick your most-argued-
 
 Not sure you even need a vendor yet? Pilot it first: [run a geo-holdout pilot before you sign a measurement contract](/blog/geo-holdout-pilot-before-a-measurement-contract/). If what you want to measure is AI visibility itself, the method is the same, and honest measurement is part of [why a brand is or is not in the AI answer](/blog/why-your-brand-is-not-in-the-ai-answer/).
 
-{% include tool-banner-ai-visibility.html %}

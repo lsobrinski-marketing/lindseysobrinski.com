@@ -52,6 +52,8 @@ Meta reports conversions using its own attribution window and its own view of wh
 
 Since the iOS changes to tracking, Meta also lost direct visibility into a large share of conversions, and it fills the gap with modeling. Modeled conversions are a reasonable estimate in aggregate, but they are an estimate, and they tend to flatter the channel doing the modeling. So the number on the Meta dashboard is a blend of real conversions, generously attributed conversions, and modeled ones. It is a fine signal for the algorithm to optimize against. It is not a number you move a budget on, for the same reason that [platform ROAS is grading its own homework](/blog/platform-roas-is-grading-its-own-homework/).
 
+{% include pillar-incrementality.html %}
+
 ## The lag: Meta creates demand, search harvests it
 
 Here is the pattern that shows up in almost every account once you look for it. You raise Meta spend. Meta traffic hits the site right away and tapers. Then, a few days later, branded search and direct traffic rise. Last-click attribution hands that later purchase to Google or to direct. Meta created the demand. Search and direct harvested it.

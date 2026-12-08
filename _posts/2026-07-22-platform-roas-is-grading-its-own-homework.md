@@ -77,6 +77,8 @@ The net effect is a bias toward whichever channels are best at *observing*
 conversions, usually branded search and retargeting, and away from the
 channels that generated the demand those channels intercepted.
 
+{% include pillar-incrementality.html %}
+
 ## What incrementality actually asks
 
 Incremental ROAS asks a narrower and harder question: what is the return on

@@ -46,6 +46,8 @@ Picture two campaigns, each returning a reported ROAS of 4. On the dashboard the
 
 This is not an edge case. It is the normal state of any catalog with a range of margins, return rates, and shipping profiles, which is nearly every catalog. ROAS collapses all of that variation into a single revenue ratio and hides the differences that decide whether a sale was worth making. The number looks precise. It is measuring the wrong thing precisely.
 
+{% include pillar-incrementality.html %}
+
 ## What ROAS leaves out
 
 ROAS is revenue divided by ad spend, and the problem is the numerator. Revenue is the price the customer paid, before the business has paid for anything. Four real costs sit between that revenue and any profit, and ROAS sees none of them.

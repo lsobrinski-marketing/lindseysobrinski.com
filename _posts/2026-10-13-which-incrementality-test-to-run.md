@@ -56,6 +56,8 @@ There is no single best incrementality test. The right one depends on your budge
 - A short decision tree
 - Why you still triangulate
 
+{% include pillar-incrementality.html %}
+
 ## The four tests on one table
 
 Every method here is trying to answer the same question: what would have happened without the spend. They differ in how they build the counterfactual, and each trade-off has a cost.

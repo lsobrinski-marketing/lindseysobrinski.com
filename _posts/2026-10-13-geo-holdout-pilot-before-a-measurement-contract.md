@@ -66,6 +66,8 @@ Yes. You can run a pilot geo-holdout test yourself before committing to a full m
 - What an ongoing vendor adds on top of a one-off pilot
 - The COO question: what you are really buying with ongoing monitoring
 
+{% include pillar-incrementality.html %}
+
 ## What a geo-holdout pilot actually proves, and what it does not
 
 A geo-holdout answers one question. If you turn a channel off in a set of markets, does the business change. You hold spend out of a random set of matched markets, keep it running in the rest, and compare outcomes. The difference is the incremental effect: the sales that would not have happened without the spend. That is the number almost no platform report gives you, because a platform counts the conversions that were going to happen anyway. A geo holdout is the right test to pilot when the channel cannot be split by individual user; [which incrementality test fits which situation](/blog/which-incrementality-test-to-run/) is its own decision.

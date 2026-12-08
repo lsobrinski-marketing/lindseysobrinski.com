@@ -69,6 +69,8 @@ The real answer is that there is no fixed number. A geo-holdout needs enough mat
 - How much to hold out, and why under-holding quietly kills the test
 - A pre-test checklist before you spend a dollar
 
+{% include pillar-incrementality.html %}
+
 ## Why sizing decides whether the test can detect anything at all
 
 Most failed geo-holdouts do not fail because the channel did nothing. They fail because the test was never built to detect what the channel did. A geo experiment compares outcomes in treatment markets against what the control predicts they would have done, and the signal you are trying to read is small relative to the ordinary week-to-week swing in sales. If the test is too small, that signal is buried in the noise, and the result comes back as a flat line that you misread as "no effect."

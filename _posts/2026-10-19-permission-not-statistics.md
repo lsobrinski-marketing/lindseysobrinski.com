@@ -59,6 +59,8 @@ Because no one will let you turn them off. Incrementality does not go unmeasured
 - When you do not even need to ask: the holdout the business already ran
 - How to read the result without hiring a vendor
 
+{% include pillar-incrementality.html %}
+
 ## The blocker is a person, not a p-value
 
 I managed an eight-figure annual paid media budget for several years. In that entire time I was allowed to run zero incrementality tests. Not one. The method was never the hard part. The hard part was that no one would approve turning off spend that looked like it was working.

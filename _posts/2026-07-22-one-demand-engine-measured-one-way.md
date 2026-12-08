@@ -64,6 +64,8 @@ Follow a real purchase backward. Someone sees a category on CTV or a creator's v
 
 Which team owns that journey? The honest answer is all of them and none of them. The CTV impression was paid demand generation. The AI answer was organic content doing GEO work. The comparison clicks were paid and organic fighting side by side. The branded search was paid capture of demand that everything upstream created. One buyer, one continuous arc of rising intent, chopped into pieces by an org chart the buyer will never see.
 
+{% include pillar-incrementality.html %}
+
 ## Where the seams leak
 
 When two teams own halves of one journey, the damage concentrates at the seams.

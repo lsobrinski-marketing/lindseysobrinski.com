@@ -63,6 +63,8 @@ Branded search advertises to people who already know you and are looking for you
 
 So the sky-high ROAS is real revenue and a misleading signal. It's measuring the intent of the audience, not the contribution of the spend. The question that actually matters isn't "what did branded search convert?" It's "how many of those conversions would we have gotten anyway, through organic, if the ad hadn't been there?"
 
+{% include pillar-incrementality.html %}
+
 ## The demand was created somewhere else
 
 Here's the uncomfortable part. A person searching your brand by name didn't arrive at that intent by accident. Something created it, upper-funnel media, your organic presence, a past purchase, a recommendation. The demand was *generated* upstream. Branded search just stands at the finish line and captures it.

@@ -67,6 +67,8 @@ There's a recurring argument in measurement circles that goes nowhere: attributi
 
 Steer, prove, allocate. Different questions. No winner.
 
+{% include pillar-incrementality.html %}
+
 ## Why picking one always fails
 
 Each tool, used alone, fails in a predictable way.

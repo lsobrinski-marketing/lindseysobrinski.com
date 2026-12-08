@@ -56,6 +56,8 @@ If a founder starts thinking, "platform conversions can only see some sales, and
 
 <blockquote class="pullquote">"Attributed conversions should be called observed conversions."</blockquote>
 
+{% include pillar-incrementality.html %}
+
 ## How big does the move have to be?
 
 **You write that a small bump will not tell you much. How do you decide how big the channel move needs to be, and what do you tell a brand that cannot afford a big move?**
