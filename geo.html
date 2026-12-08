@@ -11,7 +11,7 @@
   gtag("js", new Date());
   gtag("config", "G-6J1KSHKJPV");
 </script>
-<title>GEO Site Analyzer, Free AI Search Visibility Check</title>
+<title>GEO Site Analyzer: Can AI Engines Read and Cite Your Site?</title>
 <meta name="description" content="Free tool: check whether ChatGPT, Gemini, and Perplexity can read and cite your site. Tests AI-crawler access, structured data, llms.txt, and answer-first content.">
 <link rel="canonical" href="https://lindseysobrinski.com/geo.html">
 <meta name="robots" content="index,follow,max-image-preview:large,max-snippet:-1">
@@ -132,7 +132,7 @@
     <ul class="fix" id="fixes"></ul>
   </div>
 
-  <p class="foot">Runs entirely in your browser; no data is stored. Samples your homepage plus a few pages from your sitemap via a fetch proxy, so a few sites will refuse the request. Answer-content checks (FAQ, question-and-answer structure) are judged on content pages, not your homepage. This is the on-site half of GEO; the off-site half (whether third parties cite you) needs a query audit per engine. Built by a practitioner who builds AI-search visibility for national brands from a standing start.</p>
+  <p class="foot">Runs entirely in your browser; no data is stored. Samples your homepage plus a few pages from your sitemap via a fetch proxy, so a few sites will refuse the request. Answer-content checks (FAQ, question-and-answer structure) are judged on content pages, not your homepage. This is the on-site half of GEO; the off-site half (whether third parties cite you) needs a query audit per engine, which the <a href="/ai-visibility-check.html">AI Visibility Check</a> runs live. Built by a practitioner who builds AI-search visibility for national brands from a standing start.</p>
 </div></div>
 
 <script>
@@ -144,7 +144,15 @@ const AI_BOTS=[
  {ua:'Google-Extended',eng:'Gemini grounding',e:2},
  {ua:'ClaudeBot',eng:'Claude',e:1},
  {ua:'PerplexityBot',eng:'Perplexity',e:3},
- {ua:'CCBot',eng:'Common Crawl (feeds many models)',e:1}
+ {ua:'Perplexity-User',eng:'Perplexity live browsing',e:3},
+ {ua:'CCBot',eng:'Common Crawl (feeds many models)',e:1},
+ {ua:'Googlebot',eng:'Google AI Overviews & AI Mode (main index)',e:0},
+ {ua:'Bingbot',eng:'Microsoft Copilot (via Bing)',e:0},
+ {ua:'Applebot-Extended',eng:'Apple Intelligence',e:0},
+ {ua:'Meta-ExternalAgent',eng:'Meta AI and Llama',e:0},
+ {ua:'Amazonbot',eng:'Amazon (Alexa, Rufus)',e:0},
+ {ua:'Bytespider',eng:'TikTok and ByteDance AI',e:0},
+ {ua:'DuckAssistBot',eng:'DuckDuckGo AI',e:0}
 ];
 // Browsers cannot fetch other origins directly, so this goes through public
 // CORS proxies. They are third-party and free, which means they fail: in July
@@ -389,18 +397,18 @@ $('go').onclick=async()=>{
   if(robots&&/user-agent/i.test(robots)){
     const groups=parseRobots(robots);
     const blocked=AI_BOTS.filter(b=>botBlocked(groups,b.ua));
-    AI_BOTS.forEach(b=>{const m=b.e===1?(e1max+=2):b.e===2?(e2max+=2):(e3max+=2);});
+    AI_BOTS.forEach(b=>{b.e===1?(e1max+=2):b.e===2?(e2max+=2):b.e===3?(e3max+=2):0;});
     if(blocked.length===0){
-      add(checks,'pass','All major AI crawlers allowed','GPTBot, OAI-SearchBot, ChatGPT-User, Google-Extended, ClaudeBot, PerplexityBot, and CCBot can all read this site.');
+      add(checks,'pass','All major AI crawlers allowed','Every AI crawler this tool checks can read this site: OpenAI, Google, Anthropic, Perplexity, Microsoft Copilot, Apple, Meta, Amazon, and more.');
       e1+= AI_BOTS.filter(b=>b.e===1).length*2; e2+=AI_BOTS.filter(b=>b.e===2).length*2; e3+=AI_BOTS.filter(b=>b.e===3).length*2;
     } else {
       blocked.forEach(b=>{add(checks,'fail','robots.txt blocks '+b.ua,'You are telling '+b.eng+' not to read your site. You cannot be cited by an engine you lock out.');});
       const allowed=AI_BOTS.filter(b=>!botBlocked(groups,b.ua));
-      allowed.forEach(b=>{if(b.e===1)e1+=2;else if(b.e===2)e2+=2;else e3+=2;});
+      allowed.forEach(b=>{if(b.e===1)e1+=2;else if(b.e===2)e2+=2;else if(b.e===3)e3+=2;});
       fixes.push('Unblock the AI crawlers in robots.txt ('+blocked.map(b=>b.ua).join(', ')+'). This is the single fastest GEO fix that exists.');
     }
   } else {
-    AI_BOTS.forEach(b=>{b.e===1?(e1max+=2,e1+=2):b.e===2?(e2max+=2,e2+=2):(e3max+=2,e3+=2);});
+    AI_BOTS.forEach(b=>{b.e===1?(e1max+=2,e1+=2):b.e===2?(e2max+=2,e2+=2):b.e===3?(e3max+=2,e3+=2):0;});
     add(checks,'warn','robots.txt not readable','Could not fetch robots.txt. If it exists and blocks AI crawlers, nothing else on this report matters. Verify manually at '+origin+'/robots.txt');
   }
 
