@@ -40,6 +40,8 @@ Get **corroborated off your own domain.** A fact that lives only on your site is
 
 That's the floor. Now the tilt.
 
+{% include pillar-topical-authority.html %}
+
 ## Perplexity: fresh, crawlable, quotable
 
 Perplexity is retrieval-heavy. It runs a real-time search and cites what it finds, favoring recently-updated, well-structured, clearly-sourced pages. This is the most SEO-adjacent engine and the most forgiving of new content.

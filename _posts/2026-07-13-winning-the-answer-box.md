@@ -34,6 +34,8 @@ Google's AI Overviews, featured snippets, voice assistants, and chat interfaces 
 
 So the honest question is not "how do I recover the click." It is "when the engine speaks my answer, is it my answer it's speaking?" Being the source the machine paraphrases is a positioning win. You occupy the single most valuable slot on the page, the one the user actually reads, and you do it under your name.
 
+{% include pillar-topical-authority.html %}
+
 ## How content gets lifted
 
 Answer engines lift content that is easy to extract and hard to misread. That is a structural property, not a word count.

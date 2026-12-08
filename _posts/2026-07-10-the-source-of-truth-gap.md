@@ -60,6 +60,8 @@ When an AI describes your products, the information is assembled from a few sour
 
 That material is doing the job your product pages should be doing. And it comes with the failure modes you'd expect from secondhand information.
 
+{% include pillar-topical-authority.html %}
+
 ## What secondhand data gets wrong
 
 **Stale prices and availability.** The model is working from cached and trained data, so a dress that sold out last week still gets recommended, and a sale price from two seasons ago shows up as current.

@@ -19,6 +19,13 @@ tools_carousel: true
 tools_heading: Free tools for this work
 tools_sub: "Interactive tools I built, paste a URL and get a real answer. Free, no signup, nothing collected. Swipe through them."
 tools:
+  - name: AI Visibility Check
+    url: /ai-visibility-check.html
+    cta: Run the check →
+    blurb: >-
+      Enter your brand and a topic and see whether ChatGPT and Gemini name
+      and cite you, which competitors appear instead, and a topic-authority
+      plan to fix it. Runs real buyer questions live across the engines.
   - name: GEO Site Analyzer
     url: /geo.html
     cta: Analyze a site →
@@ -130,6 +137,8 @@ the moment their content is being read more than ever.
 
 The work is to stop optimizing for the session and start optimizing for the
 answer.
+
+{% include pillar-topical-authority.html %}
 
 ## The five areas of the work
 

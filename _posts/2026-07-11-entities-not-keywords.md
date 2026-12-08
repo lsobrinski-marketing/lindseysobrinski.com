@@ -38,6 +38,8 @@ The workhorse structure is the pillar and its clusters. A pillar page defines a 
 
 **Internal linking is how you tell the engine what you're about.** External links are votes you don't fully control. Internal links are the votes you cast, and their anchor text and placement declare which pages you consider central. If your most important entity page has three internal links pointing at it and your privacy policy has forty, you have told the engine your privacy policy is the more important node. It believed you.
 
+{% include pillar-topical-authority.html %}
+
 ## Disambiguation is the tax you owe
 
 Entities collide. "Mercury" is a planet, a metal, a car brand, and a Roman god. "Java" is a language, an island, and coffee. If your page does not make clear which entity it means, the engine has to guess, and a guess is a downgrade.

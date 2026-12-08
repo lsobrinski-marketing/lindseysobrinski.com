@@ -57,6 +57,8 @@ Googlebot renders JavaScript, but on a delay and imperfectly, render-dependent c
 
 On one enterprise retail site I looked at, the core templates, product listing pages, product detail pages, even the main navigation, returned essentially nothing without JavaScript. The raw HTML was a loader and a bundle of scripts. Every crawler that doesn't render JS was arriving, fetching that shell, and leaving with nothing to index or cite.
 
+{% include pillar-topical-authority.html %}
+
 ## The 30-second proof
 
 You don't need a crawler or a tool to check this. You need thirty seconds and two clicks.

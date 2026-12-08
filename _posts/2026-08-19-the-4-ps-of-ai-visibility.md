@@ -53,6 +53,8 @@ Start with the adoption gap, because it frames everything else. The overwhelming
 
 For a while, the excuse was that there was no shared framework. That excuse is gone, the IAB shipped one. The problem now is not a missing scorecard. It is that the tools built to fill it in are early, inconsistent, and mostly selling the easiest metric as if it were the whole picture.
 
+{% include pillar-topical-authority.html %}
+
 ## The 4 P's, fast
 
 **Presence**, how often your brand shows up or gets cited across AI queries. This is the floor. And there is a real floor beneath the floor: the IAB calls anything under 50 queries "exploratory," which is a polite word for *not decision-grade.* Below that volume you are reading tea leaves.

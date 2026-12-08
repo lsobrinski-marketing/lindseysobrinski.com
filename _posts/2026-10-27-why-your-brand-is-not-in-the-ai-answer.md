@@ -68,6 +68,8 @@ Brands fail at being that citable, corroborated source in five specific ways. So
 
 Underneath all five sits a sixth problem: you cannot tell whether any fix worked. The encouraging part is that you can diagnose every one of these yourself, with the simple checks noted under each. The fixes are another matter. Some are a single setting you can change this week, and some are real technical work. Take them in order, hardest blocker first.
 
+{% include pillar-topical-authority.html %}
+
 ## The model cannot read your site
 
 **The problem.** Much of your page, the price, the claims, the proof, loads only after JavaScript runs, so the raw HTML an AI crawler fetches is close to empty.

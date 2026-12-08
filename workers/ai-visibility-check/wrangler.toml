@@ -1,0 +1,23 @@
+name = "ai-visibility-check"
+main = "src/worker.js"
+compatibility_date = "2026-12-01"
+
+# Workers AI (generative steps — prompt generation, competitor extraction, topic map)
+[ai]
+binding = "AI"
+
+# KV namespace for the result cache + per-IP rate limiting.
+# Create it once with:  wrangler kv namespace create VISIBILITY_KV
+# then paste the returned id below.
+[[kv_namespaces]]
+binding = "KV"
+id = "PASTE_KV_NAMESPACE_ID_HERE"
+
+# Secrets are NOT set here. Set them with wrangler so they are encrypted:
+#   wrangler secret put OPENAI_API_KEY
+#   wrangler secret put GEMINI_API_KEY
+#   wrangler secret put TURNSTILE_SECRET
+#
+# Optional: override the default models without editing code:
+#   wrangler secret put OPENAI_MODEL   (or set as a [vars] entry)
+# (worker.js reads CFG defaults; move these to env if you prefer.)

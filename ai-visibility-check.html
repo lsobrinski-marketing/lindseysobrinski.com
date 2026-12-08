@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Are you in the AI answer? Free AI Visibility Check</title>
-<meta name="description" content="Enter your brand and topic and see whether ChatGPT and Gemini name and cite you, who shows up instead, and the plan to fix it. Free, live check.">
+<meta name="description" content="Enter your brand and topic and see whether ChatGPT and Gemini name and cite you on the questions buyers actually ask, who shows up instead, and the plan to fix it. Free, live check.">
 <link rel="canonical" href="https://lindseysobrinski.com/ai-visibility-check.html">
 <script src="https://challenges.cloudflare.com/turnstile/v0/api.js" async defer></script>
 <script type="application/ld+json">
@@ -15,7 +15,7 @@
   "applicationCategory": "BusinessApplication",
   "operatingSystem": "Web",
   "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" },
-  "description": "A free tool that runs real buyer questions across AI engines (ChatGPT and Gemini) and reports whether a brand is named and cited, which competitors appear instead, and a topic-authority plan.",
+  "description": "A free tool that runs the real buying questions across AI engines (ChatGPT and Gemini) and reports a visibility score, whether a brand is named and cited, which competitors appear instead, and a topic-authority plan.",
   "url": "https://lindseysobrinski.com/ai-visibility-check.html"
 }
 </script>
@@ -25,9 +25,9 @@
   "@type": "FAQPage",
   "mainEntity": [
     { "@type": "Question", "name": "How do you check if AI mentions your brand?",
-      "acceptedAnswer": { "@type": "Answer", "text": "Run the real questions buyers ask about your topic across the AI engines and record whether your brand is named and cited, and who appears instead. This tool does that live: it generates buyer prompts for your topic, runs them through ChatGPT and Gemini with web grounding, and reports your mention and citation share." } },
+      "acceptedAnswer": { "@type": "Answer", "text": "Run the real buying questions people ask about your topic across the AI engines and record whether your brand is named and cited, and who appears instead. This tool does that live: it runs selection-intent questions through ChatGPT and Gemini with web grounding, shows you each answer, and reports your mention and citation share as a single visibility score." } },
     { "@type": "Question", "name": "Is this what ChatGPT actually says about my brand?",
-      "acceptedAnswer": { "@type": "Answer", "text": "It is a live grounded read through each engine's API, which is close to what you would see, but the consumer apps personalize answers, so treat it as a strong signal rather than a byte-for-byte copy." } },
+      "acceptedAnswer": { "@type": "Answer", "text": "It is a live grounded read through each engine's API on the questions shown, which is close to what you would see, but the consumer apps personalize answers, so treat it as a strong signal rather than a byte-for-byte copy." } },
     { "@type": "Question", "name": "Is the AI Visibility Check free?",
       "acceptedAnswer": { "@type": "Answer", "text": "Yes. It is a free tool. There is a daily limit per visitor to keep it free." } }
   ]
@@ -42,14 +42,14 @@
   *{box-sizing:border-box}
   body{margin:0; background:var(--bg); color:var(--ink);
     font:16px/1.6 -apple-system,BlinkMacSystemFont,"Segoe UI",Helvetica,Arial,sans-serif;}
-  .wrap{max-width:760px; margin:0 auto; padding:40px 20px 80px}
+  .wrap{max-width:780px; margin:0 auto; padding:40px 20px 80px}
   .eyebrow{font-size:.74rem; letter-spacing:.14em; text-transform:uppercase; color:var(--gold-ink); font-weight:700; margin:0 0 6px}
   h1{font-size:2rem; line-height:1.2; margin:0 0 10px}
   .lede{color:var(--muted); font-size:1.08rem; margin:0 0 28px}
   form{background:#fff; border:1px solid var(--line); border-radius:14px; padding:22px; box-shadow:0 1px 3px rgba(26,35,51,.05)}
   label{display:block; font-weight:650; font-size:.92rem; margin:14px 0 5px}
   label:first-of-type{margin-top:0}
-  input[type=text]{width:100%; padding:11px 13px; border:1px solid var(--guide); border-radius:9px; font-size:1rem}
+  input[type=text],input[type=email]{width:100%; padding:11px 13px; border:1px solid var(--guide); border-radius:9px; font-size:1rem}
   input:focus{outline:none; border-color:var(--blue); box-shadow:0 0 0 3px rgba(29,111,163,.12)}
   .hint{color:var(--muted); font-size:.82rem; margin:4px 0 0}
   button{margin-top:18px; width:100%; background:var(--blue); color:#fff; border:0; border-radius:9px;
@@ -58,31 +58,71 @@
   .cf-turnstile{margin-top:16px}
   #status{margin:22px 0 0; color:var(--muted)}
   .report{margin-top:30px; display:none}
-  .card{background:#fff; border:1px solid var(--line); border-radius:12px; padding:18px 20px; margin:0 0 16px}
-  .card h3{margin:0 0 10px; font-size:1.05rem}
-  .engine-row{display:flex; gap:14px; flex-wrap:wrap}
-  .engine{flex:1 1 220px; border:1px solid var(--line); border-left:3px solid var(--blue); border-radius:10px; padding:14px 16px}
-  .engine h4{margin:0 0 10px; font-size:1rem}
-  .metric{display:flex; justify-content:space-between; align-items:baseline; margin:6px 0}
-  .metric b{font-size:1.5rem}
+  .card{background:#fff; border:1px solid var(--line); border-radius:12px; padding:20px 22px; margin:0 0 16px}
+  .card h3{margin:0 0 4px; font-size:1.05rem}
+  .card .sub{color:var(--muted); font-size:.9rem; margin:0 0 14px}
+
+  /* gauge */
+  .gauge-wrap{display:flex; gap:22px; align-items:center; flex-wrap:wrap}
+  .gauge{flex:0 0 220px; max-width:100%; text-align:center}
+  .gauge svg{width:220px; height:132px; display:block; margin:0 auto}
+  .gauge .num{font-size:2.4rem; font-weight:800; line-height:1}
+  .gauge .band{font-size:.9rem; font-weight:700; letter-spacing:.04em; text-transform:uppercase}
+  .gauge .scale{color:var(--muted); font-size:.74rem; margin-top:2px}
+  .gauge-read{flex:1 1 260px; min-width:240px}
+  .gauge-read p{margin:0 0 10px}
+  .submetrics{display:flex; gap:10px; flex-wrap:wrap; margin-top:4px}
+  .chiplet{background:var(--soft); border-radius:999px; padding:5px 12px; font-size:.86rem}
+  .chiplet b{font-variant-numeric:tabular-nums}
+
+  /* bars */
+  .engine-block{margin:0 0 16px}
+  .engine-block:last-child{margin-bottom:0}
+  .engine-block h4{margin:0 0 8px; font-size:1rem}
+  .bar-row{display:grid; grid-template-columns:118px 1fr 46px; align-items:center; gap:10px; margin:6px 0}
+  .bar-label{color:var(--muted); font-size:.86rem}
+  .bar-track{display:block; width:100%; background:var(--soft); border-radius:999px; height:12px; overflow:hidden}
+  .bar-fill{display:block; height:100%; border-radius:999px; min-width:4px}
+  .bar-val{font-weight:700; font-size:.9rem; text-align:right; font-variant-numeric:tabular-nums}
   .good{color:var(--green)} .bad{color:var(--red)} .mid{color:var(--gold-ink)}
-  .pill{display:inline-block; background:var(--soft); color:var(--ink); border-radius:999px; padding:3px 11px; margin:3px 5px 3px 0; font-size:.86rem}
+  .bg-good{background:var(--green)} .bg-mid{background:var(--gold)} .bg-bad{background:var(--red)}
+
+  /* prompts */
+  .prompt{border:1px solid var(--line); border-radius:10px; padding:14px 16px; margin:0 0 12px}
+  .prompt:last-child{margin-bottom:0}
+  .q{font-weight:650; margin:0 0 10px}
+  .q .qmark{color:var(--gold-ink)}
+  .pe{border-left:3px solid var(--line); padding:2px 0 2px 12px; margin:10px 0}
+  .pe-head{display:flex; align-items:center; gap:8px; flex-wrap:wrap; margin-bottom:4px}
+  .pe-head b{font-size:.92rem}
+  .badge{font-size:.72rem; font-weight:700; border-radius:999px; padding:2px 9px; letter-spacing:.02em}
+  .badge.yes{background:#e4f3ea; color:var(--green)}
+  .badge.no{background:#f0f2f5; color:var(--muted)}
+  .pe-ex{margin:2px 0 4px; font-size:.92rem; color:var(--ink)}
+  .pe-src{font-size:.78rem; color:var(--muted); margin:0}
+  .pe-src a{color:var(--muted)}
+  .hl{background:#fdf3d6; border-radius:3px; padding:0 2px}
+
+  /* competitors / entity / map */
+  .pill{display:inline-block; background:var(--soft); color:var(--ink); border-radius:999px; padding:4px 12px; margin:3px 5px 3px 0; font-size:.86rem}
+  .pill b{color:var(--blue)}
+  .pill.lead{background:#fdf3d6; border:1px solid #f0e2bd}
   .entity-read{color:var(--ink); font-size:.95rem; margin:8px 0 0; padding:10px 12px; background:var(--soft); border-radius:8px}
   .bucket{margin:10px 0}
   .bucket b{color:var(--blue)}
   ul{margin:6px 0 0 18px; padding:0} li{margin:2px 0}
   .note{color:var(--muted); font-size:.85rem; font-style:italic; margin-top:18px}
-  .cta{margin-top:26px; background:var(--soft); border-left:3px solid var(--gold); border-radius:12px; padding:18px 20px}
+  .cta{margin-top:24px; background:var(--soft); border-left:3px solid var(--gold); border-radius:12px; padding:18px 20px}
   .cta a{color:var(--gold-ink); font-weight:650}
   a{color:var(--blue)}
-  .src a{font-size:.82rem; color:var(--muted)}
+  @media (max-width:520px){ .bar-row{grid-template-columns:96px 1fr 42px} }
 </style>
 </head>
 <body>
 <div class="wrap">
   <p class="eyebrow">Free tool</p>
   <h1>Are you in the AI answer?</h1>
-  <p class="lede">Enter your brand and a topic. This runs the real questions buyers ask across ChatGPT and Gemini, then shows whether you are named, whether you are cited, who appears instead, and the plan to fix it.</p>
+  <p class="lede">Enter your brand and a topic. This runs the real buying questions people ask across ChatGPT and Gemini, shows you each answer, and scores whether you are named, whether you are cited, and who shows up instead.</p>
 
   <form id="f">
     <label for="email">Email</label>
@@ -97,7 +137,6 @@
     <label for="competitor">A competitor to compare against <span style="font-weight:400;color:var(--muted)">(optional)</span></label>
     <input type="text" id="competitor" maxlength="80" placeholder="e.g. a rival brand">
     <p class="hint">Takes about a minute. Free, up to 3 checks per day.</p>
-    <!-- Replace with your Turnstile SITE key -->
     <div class="cf-turnstile" data-sitekey="0x4AAAAAAGkae2YjOaxWnstu" data-callback="onToken"></div>
     <button id="go" type="submit" disabled>Run my visibility check</button>
   </form>
@@ -108,10 +147,10 @@
 </div>
 
 <script>
-  // ---- CONFIG: set these two ----
-  const WORKER_URL = "https://ai-visibility-check.lsobrinski.workers.dev"; // your deployed Worker URL
-  // (The Turnstile site key goes in the data-sitekey attribute above.)
-  // --------------------------------
+  // ---- CONFIG ----
+  const WORKER_URL = "https://ai-visibility-check.lsobrinski.workers.dev";
+  // (The Turnstile site key is in the data-sitekey attribute above.)
+  // ----------------
 
   let turnstileToken = "";
   window.onToken = function (t) { turnstileToken = t; document.getElementById("go").disabled = false; };
@@ -131,7 +170,7 @@
 
     document.getElementById("go").disabled = true;
     reportEl.style.display = "none";
-    statusEl.textContent = "Running your check across ChatGPT and Gemini. This takes about a minute...";
+    statusEl.textContent = "Running your check across ChatGPT and Gemini on the real buying questions. This takes about a minute...";
 
     try {
       const res = await fetch(WORKER_URL + "/check", {
@@ -148,53 +187,137 @@
     } finally {
       if (window.turnstile) window.turnstile.reset();
       turnstileToken = "";
+      document.getElementById("go").disabled = true;
     }
   });
 
-  function cls(rate){ return rate >= 60 ? "good" : rate >= 30 ? "mid" : "bad"; }
+  /* ---------- rendering ---------- */
   function esc(s){ return (s||"").replace(/[&<>"]/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c])); }
+  function cls(r){ return r >= 60 ? "good" : r >= 30 ? "mid" : "bad"; }
+  function bg(r){ return r >= 60 ? "bg-good" : r >= 30 ? "bg-mid" : "bg-bad"; }
+  function highlight(text, brand){
+    const t = esc(text); if (!brand) return t;
+    try { return t.replace(new RegExp("("+brand.replace(/[.*+?^${}()|[\]\\]/g,"\\$&")+")","ig"), '<span class="hl">$1</span>'); }
+    catch(_) { return t; }
+  }
+
+  function gaugeSVG(score){
+    const v = Math.max(0, Math.min(100, score.value||0));
+    const LEN = 251.3; // pi * r, r=80, semicircle
+    const off = LEN * (1 - v/100);
+    const color = score.band==="High" ? "var(--green)" : score.band==="Medium" ? "var(--gold)" : "var(--red)";
+    return `<svg viewBox="0 0 200 128" role="img" aria-label="AI Visibility score ${v} out of 100">
+      <path d="M20,110 A80,80 0 0 1 180,110" fill="none" stroke="var(--soft)" stroke-width="16" stroke-linecap="round"/>
+      <path d="M20,110 A80,80 0 0 1 180,110" fill="none" stroke="${color}" stroke-width="16" stroke-linecap="round"
+            stroke-dasharray="${LEN}" stroke-dashoffset="${off}"/>
+      <text x="100" y="98" text-anchor="middle" class="num" fill="var(--ink)">${v}</text>
+    </svg>`;
+  }
+
+  function bandRead(score, brand){
+    if (score.band==="High") return `<b>${esc(brand)}</b> is consistently named when buyers ask AI about this topic. Hold the position and widen the topic.`;
+    if (score.band==="Medium") return `<b>${esc(brand)}</b> shows up sometimes. There is clear room to be named more often and cited as the source.`;
+    if (score.band==="Low") return `<b>${esc(brand)}</b> is rarely named when buyers ask AI about this topic. That gap is exactly what topical authority closes.`;
+    return `The engines did not return a reading this run. Try again in a moment.`;
+  }
 
   function render(d){
     let html = "";
 
-    // Visibility per engine
-    html += `<div class="card"><h3>Are you in the answer?</h3><div class="engine-row">`;
+    // 1. Score gauge
+    const s = d.score || {value:0, band:"Unknown", mentionAvg:0, citationAvg:0};
+    html += `<div class="card"><h3>Your AI Visibility score</h3>
+      <p class="sub">For "${esc(d.topic)}", across ${ (d.engines||[]).length } AI engines.</p>
+      <div class="gauge-wrap">
+        <div class="gauge">
+          ${gaugeSVG(s)}
+          <div class="band ${s.band==='High'?'good':s.band==='Medium'?'mid':'bad'}">${esc(s.band)}</div>
+          <div class="scale">0 = never named &nbsp;·&nbsp; 100 = always named &amp; cited</div>
+        </div>
+        <div class="gauge-read">
+          <p>${bandRead(s, d.brand)}</p>
+          <div class="submetrics">
+            <span class="chiplet">Named <b class="${cls(s.mentionAvg)}">${s.mentionAvg}%</b></span>
+            <span class="chiplet">Cited <b class="${cls(s.citationAvg)}">${s.citationAvg}%</b></span>
+            <span class="chiplet">averaged across engines</span>
+          </div>
+        </div>
+      </div></div>`;
+
+    // 2. Per-engine bars
+    html += `<div class="card"><h3>How often you show up, by engine</h3>
+      <p class="sub">Across ${ (d.buyerPrompts||[]).length } buying questions per engine.</p>`;
     for (const id of d.engines) {
       const e = d.visibility[id];
-      if (!e || !e.available) { html += `<div class="engine"><h4>${esc((e&&e.label)||id)}</h4><p class="bad">Engine unavailable this run.</p></div>`; continue; }
-      html += `<div class="engine"><h4>${esc(e.label)}</h4>
-        <div class="metric"><span>Named</span><b class="${cls(e.mentionRate)}">${e.mentionRate}%</b></div>
-        <div class="metric"><span>Cited as a source</span><b class="${cls(e.citationRate)}">${e.citationRate}%</b></div></div>`;
+      if (!e || !e.available) { html += `<div class="engine-block"><h4>${esc((e&&e.label)|| (d.engineLabels&&d.engineLabels[id]) ||id)}</h4><p class="bad" style="margin:0">Engine unavailable this run.</p></div>`; continue; }
+      html += `<div class="engine-block"><h4>${esc(e.label)}</h4>
+        ${barRow("Named", e.mentionRate)}
+        ${barRow("Cited as source", e.citationRate)}
+      </div>`;
     }
-    html += `</div></div>`;
+    html += `</div>`;
 
-    // Competitors
-    if ((d.competitors && d.competitors.length) || d.namedCompetitor) {
-      html += `<div class="card"><h3>Who shows up instead</h3>`;
-      if (d.namedCompetitor) {
-        const n = d.namedCompetitor;
-        html += `<p class="${n.appears?'bad':'good'}" style="margin:0 0 8px"><b>${esc(n.name)}</b> ${n.appears ? "is showing up in these answers." : "did not show up in these answers."}</p>`;
-      }
-      if (d.competitors && d.competitors.length) {
-        html += `<div>${d.competitors.map(c=>`<span class="pill">${esc(c)}</span>`).join("")}</div>`;
+    // 3. The questions + answers
+    if (d.buyerPrompts && d.buyerPrompts.length) {
+      html += `<div class="card"><h3>The questions we ran, and what the AI said</h3>
+        <p class="sub">These are the buying questions. Your name either came up or it did not.</p>`;
+      for (const q of d.buyerPrompts) {
+        html += `<div class="prompt"><p class="q"><span class="qmark">Q.</span> ${esc(q)}</p>`;
+        for (const id of d.engines) {
+          const e = d.visibility[id];
+          const label = (e&&e.label) || (d.engineLabels&&d.engineLabels[id]) || id;
+          const r = e && e.prompts ? e.prompts.find(x => x.prompt === q) : null;
+          html += `<div class="pe"><div class="pe-head"><b>${esc(label)}</b>`;
+          if (!r || r.error) { html += ` <span class="badge no">no answer</span></div></div>`; continue; }
+          html += ` <span class="badge ${r.named?'yes':'no'}">${r.named?'Named ✓':'Not named'}</span>`;
+          html += ` <span class="badge ${r.cited?'yes':'no'}">${r.cited?'Cited ✓':'Not cited'}</span></div>`;
+          html += `<p class="pe-ex">${highlight(r.excerpt||"", d.brand)}</p>`;
+          if (r.citations && r.citations.length) {
+            html += `<p class="pe-src">Sources: ${r.citations.map(c=>`<a href="${esc(c.url)}" target="_blank" rel="nofollow noopener">${esc(domain(c.url))}</a>`).join(", ")}</p>`;
+          }
+          html += `</div>`;
+        }
+        html += `</div>`;
       }
       html += `</div>`;
     }
 
-    // Entity read
-    html += `<div class="card"><h3>What does AI think you are?</h3>`;
-    for (const id of d.engines) {
-      const t = d.entity[id] || "";
-      if (t.startsWith("__error__")) continue;
-      html += `<div class="entity-read"><b>${esc(d.visibility[id] ? d.visibility[id].label : id)}:</b> ${esc(t)}</div>`;
+    // 4. Competitors
+    if ((d.competitors && d.competitors.length) || d.namedCompetitor) {
+      html += `<div class="card"><h3>Who shows up instead</h3>`;
+      if (d.namedCompetitor) {
+        const n = d.namedCompetitor;
+        html += `<p class="${n.appears?'bad':'good'}" style="margin:0 0 10px"><b>${esc(n.name)}</b> ${n.appears ? "is showing up in these answers." : "did not show up in these answers."}</p>`;
+      }
+      if (d.competitors && d.competitors.length) {
+        html += `<p class="sub" style="margin:0 0 8px">The brands AI named for this topic, most-mentioned first:</p><div>`;
+        d.competitors.forEach((c, i) => {
+          const lead = i===0 && c.mentions>0 ? " lead" : "";
+          const cnt = c.mentions>0 ? ` <b>×${c.mentions}</b>` : "";
+          html += `<span class="pill${lead}">${esc(c.name)}${cnt}</span>`;
+        });
+        html += `</div>`;
+      }
+      html += `</div>`;
     }
-    html += `</div>`;
 
-    // Topic map
+    // 5. Entity read
+    if (d.entity) {
+      html += `<div class="card"><h3>What does AI think you are?</h3>`;
+      for (const id of d.engines) {
+        const t = d.entity[id] || "";
+        if (!t || t.startsWith("__error__")) continue;
+        const label = (d.visibility[id] && d.visibility[id].label) || (d.engineLabels&&d.engineLabels[id]) || id;
+        html += `<div class="entity-read"><b>${esc(label)}:</b> ${esc(t)}</div>`;
+      }
+      html += `</div>`;
+    }
+
+    // 6. Topic map
     if (d.topicMap && d.topicMap.length) {
-      html += `<div class="card"><h3>Your topic authority map</h3><p style="color:var(--muted);margin:0 0 8px">The cluster of questions to own on this topic:</p>`;
+      html += `<div class="card"><h3>Your topic authority map</h3><p class="sub">The cluster of questions to own on this topic:</p>`;
       for (const b of d.topicMap) {
-        html += `<div class="bucket"><b>${esc(b.bucket)}</b><ul>${(b.questions||[]).map(q=>`<li>${esc(q)}</li>`).join("")}</ul></div>`;
+        html += `<div class="bucket"><b>${esc(b.bucket)}</b><ul>${(b.questions||[]).map(x=>`<li>${esc(x)}</li>`).join("")}</ul></div>`;
       }
       html += `</div>`;
     }
@@ -206,6 +329,15 @@
     reportEl.style.display = "block";
     reportEl.scrollIntoView({ behavior: "smooth", block: "start" });
   }
+
+  function barRow(label, r){
+    return `<div class="bar-row">
+      <span class="bar-label">${esc(label)}</span>
+      <span class="bar-track"><span class="bar-fill ${bg(r)}" style="width:${Math.max(3,r)}%"></span></span>
+      <span class="bar-val ${cls(r)}">${r}%</span>
+    </div>`;
+  }
+  function domain(u){ try{ return new URL(u).hostname.replace(/^www\./,""); }catch(_){ return u; } }
 </script>
 </body>
 </html>

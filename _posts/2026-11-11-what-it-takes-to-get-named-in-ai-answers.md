@@ -52,6 +52,8 @@ Getting cited is not the same as getting named. AI assistants name the brands th
 
 A citation is a quote. The engine finds a fact on your page, lifts it, and may link you as one source among several. Useful, but it does not make you the recommendation. A naming is an endorsement. The engine tells the user that you are the answer, the brand to consider, the expert to hire. Clearing the first bar is a content and crawlability problem. Clearing the second is an authority and entity problem, and the work is mostly not on your own site. If you are getting quoted but never recommended, you have solved the wrong half.
 
+{% include pillar-topical-authority.html %}
+
 ## The entity layer: is your brand something the model can resolve?
 
 Before an engine will name you, it has to know what you are with confidence. That means resolving you as a single entity: one name, one bio, one positioning, and matching identifiers everywhere you appear. A model will not put an unresolved or contradictory entity in front of a user, because an endorsement it cannot stand behind is a risk. This is the shift from keywords to being a [coherent entity the engine recognizes](/blog/entities-not-keywords/), and it is deliberate work, not a side effect of publishing more.

@@ -337,3 +337,13 @@ footer.sitefoot a{color:var(--accent);text-decoration:none;}
 .author-banner:hover{box-shadow:0 8px 20px rgba(26,35,51,.1);transform:translateY(-1px);}
 .author-banner .ab-k{display:block;font-size:.68rem;font-weight:800;letter-spacing:.1em;text-transform:uppercase;color:var(--good,#1e8e5a);margin:0 0 3px;}
 .author-banner .ab-t{color:var(--ink);font-weight:700;}
+
+/* pillar figures + pillar cross-link callout */
+.post-figure{margin:28px 0}
+.post-figure img{width:100%;height:auto;border:1px solid var(--line,#e2e9f0);border-radius:12px}
+.pillar-insert{background:#f5f1e6;border:1px solid #ece3cf;border-left:3px solid #e2a83b;border-radius:12px;padding:20px 22px;margin:28px 0}
+.pillar-insert__eyebrow{font-size:.72rem;letter-spacing:.14em;text-transform:uppercase;color:#b5861f;font-weight:700;margin:0 0 4px}
+.pillar-insert__title{margin:0 0 6px;font-size:1.1rem}
+.pillar-insert__body{margin:0 0 12px;color:#51607a}
+.pillar-insert__cta{font-weight:650;text-decoration:none;color:#b5861f}
+.pillar-insert__cta:hover{text-decoration:underline}
