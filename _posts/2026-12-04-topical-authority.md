@@ -6,7 +6,7 @@ date: 2026-12-04 09:00:00 -0600
 slug: topical-authority
 permalink: /blog/topical-authority/
 category: aeo
-hero: /assets/img/blog/topical-authority.png
+hero: /assets/img/blog/topical-authority.svg
 image: /assets/img/blog/topical-authority.png
 hero_title: "Who the|model names"
 hero_motif: nodes
