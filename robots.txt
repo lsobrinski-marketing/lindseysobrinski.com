@@ -4,6 +4,7 @@
 
 User-agent: *
 Allow: /
+Disallow: /workers/
 
 # --- AI crawlers, named explicitly so the intent is unambiguous ---
 User-agent: GPTBot

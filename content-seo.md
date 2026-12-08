@@ -75,6 +75,8 @@ Two shifts sit underneath modern content work. First, search stopped rewarding p
 
 Most sites aren't built that way. They're piles of pages, each written for a phrase, stacked next to each other with no declared relationship, and then the team wonders why a smaller competitor with a coherent content architecture out-ranks them.
 
+{% include pillar-ai-visibility.html %}
+
 ## What content SEO actually involves
 
 **Entity and topic architecture.** Deciding which topics you can credibly own, defining each with a pillar, and building cluster content that goes deep on the subtopics, so the engine sees a site that covers a subject, not a scatter of one-off posts competing with each other.

@@ -73,6 +73,8 @@ AI commerce is the discipline of being the product an AI assistant finds, trusts
 
 Two jobs live inside it. The first is getting found: appearing in the AI shopping answer at all. The second is getting bought: being verifiable and buyable so the recommendation turns into an order rather than a dead end. Most brands are losing the first job without knowing it, and have never measured the second.
 
+{% include pillar-ai-visibility.html %}
+
 ## Why is my catalog invisible in AI shopping?
 
 Because the engines are not reading your store the way you think. Google's AI shopping surfaces, AI Mode, AI Overviews, and Gemini, ground their product answers in the Shopping Graph, a product-data layer that Google has described as holding tens of billions of listings. Google's AI does not keep a separate understanding of your store. It reads the Shopping Graph, and your Google Merchant Center feed is the direct input to it. If your feed is incomplete, stale, disapproved, or missing identifiers, your products sit in the graph in a form the AI cannot represent accurately, so it reaches for a competitor it can.

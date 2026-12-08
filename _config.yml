@@ -87,6 +87,7 @@ exclude:
   - README.md
   - .jekyll-cache
   - cloudflare-worker      # deploys to Cloudflare, not part of the published site
+  - workers                # tool source; deploys to Cloudflare, not served
   - copy-edit-notes.md
 
 # Note: geo.html, roas.html, scorecard.html, crawl-budget.html, prompt-map.html,
