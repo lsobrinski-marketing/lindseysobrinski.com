@@ -6,7 +6,6 @@ seo_title: "The Budget Mix Test Is a Plan C, Not a Verdict"
 date: 2026-11-25 09:00:00 -0600
 category: paid-media
 author: eric-brinker
-featured: true
 noindex: false
 hero: /assets/img/blog/eric-brinker-mix-test-vs-holdout.jpg
 image: /assets/img/blog/eric-brinker-mix-test-vs-holdout.jpg

@@ -6,6 +6,7 @@ date: 2026-12-08 09:00:00 -0600
 slug: ai-visibility
 permalink: /blog/ai-visibility/
 category: aeo
+featured: true
 hero: /assets/img/blog/ai-visibility-check-banner.jpg
 image: /assets/img/blog/ai-visibility-check-banner.jpg
 hero_title: "Named in|the answer"
