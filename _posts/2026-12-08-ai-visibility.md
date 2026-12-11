@@ -125,6 +125,17 @@ In the next two weeks, fix the levers you control directly: access and answer. C
 
 In the fourth week and beyond, earn the corroboration, which is the slow lever and the real gate: get into the roundups, podcasts, communities, and publications the engines actually use for your topic, with work worth citing. Keep the measurement running the whole time, so you can see which moves shift citation share and which do not. The window to break in is open because the set of names each engine reaches for on a given subject is still being written, which raises the only question that decides whether the work was worth it: on the topic you most want to own, who does the AI name today, and is it you?
 
+## Keep reading
+
+The hub and the newest spokes of this cluster:
+
+- [Why your brand is not in the AI answer](/blog/why-your-brand-is-not-in-the-ai-answer/): the five reasons a brand is left out.
+- [Why competitors get named in AI answers and you don't](/blog/why-competitors-get-named-and-you-dont/).
+- [How to check if your brand is in AI answers](/blog/check-if-your-brand-is-in-ai-answers/).
+- [How to measure your share of AI answers](/blog/share-of-ai-answers/).
+- [What GEO and AEO actually cost](/blog/what-geo-aeo-costs/).
+- [Do you need an AI-visibility monitoring vendor?](/blog/do-you-need-an-ai-monitoring-vendor/).
+
 ## Sources
 
 - Drawn from practice building AI-search visibility, entity, and topical-authority programs for ecommerce and B2B brands, and from the measurement approach this site applies across paid, SEO, and AI search.

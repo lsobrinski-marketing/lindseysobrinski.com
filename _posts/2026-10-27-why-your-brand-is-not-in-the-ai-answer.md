@@ -150,6 +150,18 @@ Here is the encouraging part and the honest part together. You can diagnose all 
 
 {% include tool-banner-ai-visibility.html %}
 
+## Keep reading
+
+This page is the center of a cluster on getting named in AI answers. To go deeper:
+
+- [Why competitors get named in AI answers and you don't](/blog/why-competitors-get-named-and-you-dont/): the corroboration gap that decides who the model names.
+- [How to check if your brand is in AI answers](/blog/check-if-your-brand-is-in-ai-answers/): a ten-minute manual diagnostic, per engine.
+- [How to measure your share of AI answers](/blog/share-of-ai-answers/): the fixed prompt set and the scorecard.
+- [What GEO and AEO actually cost](/blog/what-geo-aeo-costs/): project versus retainer, and the scams to avoid.
+- [Do you need an AI-visibility monitoring vendor?](/blog/do-you-need-an-ai-monitoring-vendor/): when a tool is worth it and when it is theatre.
+
+For the full framework behind all of this, read the [AI visibility pillar](/blog/ai-visibility/).
+
 ## Sources
 
 - Pranjal Aggarwal and colleagues, "GEO: Generative Engine Optimization," arXiv, 2023 to 2024 (visibility in generative answers can be improved by up to 40 percent): [arxiv.org](https://arxiv.org/abs/2311.09735)
