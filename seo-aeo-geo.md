@@ -17,7 +17,7 @@ blog_categories: [seo, aeo, geo, technical-seo, ecommerce-seo, content-seo, loca
 tools_position: top
 tools_carousel: true
 tools_heading: Free tools for this work
-tools_sub: "Interactive tools I built, paste a URL and get a real answer. Free, no signup, nothing collected. Swipe through them."
+tools_sub: "Interactive tools I built, paste a URL and get a real answer. Free, email only to prevent abuse. Swipe through them."
 tools:
   - name: AI Visibility Check
     url: /ai-visibility-check.html

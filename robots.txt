@@ -7,49 +7,65 @@ Allow: /
 Disallow: /workers/
 
 # --- AI crawlers, named explicitly so the intent is unambiguous ---
+# A named group does not inherit the * rules, so each repeats Disallow: /workers/.
 User-agent: GPTBot
 Allow: /
+Disallow: /workers/
 
 User-agent: OAI-SearchBot
 Allow: /
+Disallow: /workers/
 
 User-agent: ChatGPT-User
 Allow: /
+Disallow: /workers/
 
 User-agent: Google-Extended
 Allow: /
+Disallow: /workers/
 
 User-agent: ClaudeBot
 Allow: /
+Disallow: /workers/
 
 User-agent: Claude-Web
 Allow: /
+Disallow: /workers/
 
 User-agent: anthropic-ai
 Allow: /
+Disallow: /workers/
 
 User-agent: PerplexityBot
 Allow: /
+Disallow: /workers/
 
 User-agent: Perplexity-User
 Allow: /
+Disallow: /workers/
 
 User-agent: CCBot
 Allow: /
+Disallow: /workers/
 
 User-agent: Applebot
 Allow: /
+Disallow: /workers/
 
 User-agent: Applebot-Extended
 Allow: /
+Disallow: /workers/
 
 User-agent: Bingbot
 Allow: /
+Disallow: /workers/
 
 User-agent: Amazonbot
 Allow: /
+Disallow: /workers/
 
 User-agent: meta-externalagent
 Allow: /
+Disallow: /workers/
 
 Sitemap: https://lindseysobrinski.com/sitemap.xml
