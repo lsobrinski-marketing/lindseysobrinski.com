@@ -94,6 +94,9 @@
   "@type": "Person",
   "@id": "{{ site.url }}/#person",
   "name": "{{ site.author.name }}",
+{%- if site.author.alternateName %}
+  "alternateName": {{ site.author.alternateName | jsonify }},
+{%- endif %}
   "url": "{{ site.url }}",
   "email": "{{ site.author.email }}",
   "jobTitle": "{{ site.author.jobTitle }}",

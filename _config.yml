@@ -17,6 +17,11 @@ clarity_id: zc0dkai2t9
 
 author:
   name: Lindsey VanderMaas Sobrinski
+  # Canonical name is the full one. She took Sobrinski about four years ago, so
+  # earlier work is under Lindsey VanderMaas; alternateName ties both to one entity.
+  alternateName:
+    - Lindsey Sobrinski
+    - Lindsey VanderMaas
   email: lsobrinski@gmail.com
   linkedin: https://www.linkedin.com/in/lindsey-vandermaas
   # Public booking page (Google Appointment Scheduling). CTAs read this, so a
