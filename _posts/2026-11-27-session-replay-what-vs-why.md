@@ -1,6 +1,6 @@
 ---
 title: "Session replay shows you what. It does not tell you why."
-seo_title: "Session Replay Shows What, Not Why"
+seo_title: "Session replay shows what, not why"
 date: 2026-11-27 09:00:00 -0600
 category: user-journey
 hero: /assets/img/blog/session-replay-what-vs-why.png

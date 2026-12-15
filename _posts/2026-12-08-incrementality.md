@@ -1,7 +1,7 @@
 ---
 layout: post
 title: "Incrementality: how to prove your paid media actually works"
-seo_title: "Incrementality: The Guide to Proving Paid Media Works"
+seo_title: "Incrementality: the guide to proving paid media works"
 date: 2026-12-08 10:00:00 -0600
 slug: incrementality
 permalink: /blog/incrementality/

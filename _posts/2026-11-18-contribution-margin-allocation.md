@@ -1,6 +1,6 @@
 ---
 title: "You are allocating on ROAS. Allocate on contribution margin."
-seo_title: "Allocate Ad Budget on Contribution Margin, Not ROAS"
+seo_title: "Allocate ad budget on contribution margin, not ROAS"
 date: 2026-11-18 09:00:00 -0600
 category: paid-media
 hero: /assets/img/blog/contribution-margin-allocation.png

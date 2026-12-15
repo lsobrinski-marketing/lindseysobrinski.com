@@ -1,6 +1,6 @@
 ---
 title: "Your lifecycle flows report revenue they did not cause"
-seo_title: "The Lifecycle Email Holdout Most Brands Skip"
+seo_title: "The lifecycle email holdout most brands skip"
 date: 2026-11-26 09:00:00 -0600
 category: lifecycle
 hero: /assets/img/blog/lifecycle-email-holdout.png

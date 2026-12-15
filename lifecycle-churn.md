@@ -1,8 +1,8 @@
 ---
 layout: lane
 permalink: /lifecycle/churn/
-title: Customer Churn Reduction
-seo_title: "Customer Churn Reduction: Diagnose It Before You Fix It"
+title: Customer churn reduction
+seo_title: "Customer churn reduction: diagnose it before you fix it"
 eyebrow: Lifecycle · Churn
 lane_class: lane-lifecycle
 breadcrumb_parent: Lifecycle Marketing & Retention

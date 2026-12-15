@@ -1,6 +1,6 @@
 ---
 title: "Retail media and ChatGPT ads are capture surfaces. Evaluate them like one."
-seo_title: "Retail Media and ChatGPT Ads: Capture, Not Demand"
+seo_title: "Retail media and ChatGPT ads: capture, not demand"
 date: 2026-11-23 09:00:00 -0600
 category: paid-media
 hero: /assets/img/blog/retail-media-chatgpt-ads-capture-surface.png

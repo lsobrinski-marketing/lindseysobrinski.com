@@ -1,6 +1,6 @@
 ---
 title: "Stop optimizing the purchase. Optimize the micro-conversion before it."
-seo_title: "Micro-Conversions: Optimize the Step Before the Sale"
+seo_title: "Micro-conversions: optimize the step before the sale"
 date: 2026-11-22 09:00:00 -0600
 category: user-journey
 hero: /assets/img/blog/micro-conversions.png

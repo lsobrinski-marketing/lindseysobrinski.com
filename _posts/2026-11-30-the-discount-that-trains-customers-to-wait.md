@@ -1,6 +1,6 @@
 ---
 title: "The discount that trains your customers to wait"
-seo_title: "The Discount That Trains Customers to Wait"
+seo_title: "The discount that trains customers to wait"
 date: 2026-11-30 09:00:00 -0600
 category: lifecycle
 hero: /assets/img/blog/the-discount-that-trains-customers-to-wait.png

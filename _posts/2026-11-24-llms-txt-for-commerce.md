@@ -1,6 +1,6 @@
 ---
 title: "llms.txt for commerce: the file that tells AI what you sell"
-seo_title: "llms.txt for Commerce: Point AI at What You Sell"
+seo_title: "llms.txt for commerce: point AI at what you sell"
 date: 2026-11-24 09:00:00 -0600
 category: ecommerce-seo
 hero: /assets/img/blog/llms-txt-for-commerce.png

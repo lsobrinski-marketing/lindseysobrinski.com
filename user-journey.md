@@ -1,7 +1,7 @@
 ---
 layout: lane
 permalink: /user-journey/
-title: User Journey & Conversion
+title: User journey & conversion
 eyebrow: Lane 04, Journey & Conversion
 lane_class: lane-journey
 service_type: Conversion Rate Optimization and User Journey Analysis
@@ -14,12 +14,12 @@ audience: Growth, product, and ecommerce leaders responsible for conversion rate
 cta: Want to see where your funnel is losing the most money, and what to test first?
 blog_categories: [user-journey, conversion-optimization]
 tools:
-  - name: Test Sample Size Calculator
+  - name: Test sample size calculator
     blurb: >-
       Enter your baseline conversion rate and the smallest lift worth acting on,
       and see how long the test actually has to run, before you start it, not
       after someone asks whether it was significant.
-  - name: Dropoff Value Ranker
+  - name: Dropoff value ranker
     blurb: >-
       Enter traffic and value at each funnel step to rank dropoff points by
       revenue at stake rather than by percentage lost. The order usually

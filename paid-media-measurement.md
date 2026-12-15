@@ -1,11 +1,11 @@
 ---
 layout: lane
 permalink: /paid-media/measurement/
-title: Marketing Measurement & Incrementality
-seo_title: "Marketing Measurement: Incrementality, MMM & Attribution"
+title: Marketing measurement & incrementality
+seo_title: "Marketing measurement: incrementality, MMM & attribution"
 eyebrow: Paid Media · Measurement
 lane_class: lane-paid
-breadcrumb_parent: Paid Media
+breadcrumb_parent: Paid media
 breadcrumb_parent_url: /paid-media/
 service_type: Marketing measurement, incrementality testing, and media mix modeling
 description: "Marketing measurement done so it survives a CFO: incrementality testing, media mix modeling, and attribution used for what each is actually good for, separating the spend that created revenue from the spend that just observed it."
@@ -37,7 +37,7 @@ cluster:
       url: /blog/which-incrementality-test-to-run/
       node: "#post"
       blurb: "The decision upstream of the whole cluster: which method fits your channel, your tracking, and what you can turn off."
-    - name: "Geo-Holdout Pilot Planner"
+    - name: "Geo-holdout pilot planner"
       url: /geo-holdout-planner.html
       node: "#app"
       blurb: "The interactive tool: pick the right test, then size the pilot in markets, weeks, detectable lift, and revenue at risk."

@@ -1,6 +1,6 @@
 ---
 title: "Shoppers don't need free shipping. They need a date they can trust."
-seo_title: "Shoppers want a delivery date they can trust"
+seo_title: "An accurate delivery date at checkout beats free shipping"
 date: 2026-10-16 09:00:00 -0500
 category: conversion-optimization
 hero: /assets/img/blog/shoppers-need-a-date-they-can-trust.svg
@@ -8,7 +8,7 @@ image: /assets/img/blog/shoppers-need-a-date-they-can-trust.png
 hero_title: "A date they|can trust"
 hero_motif: bars
 tags: [conversion optimization, shipping, delivery date, returns, cart abandonment, cro]
-description: "52% of retailers think shipping cost decides the sale. Shoppers rank it third. The factor they rate highest is an accurate delivery date at checkout."
+description: "52% of retailers think shipping cost decides the sale. Shoppers rank it third. What they rate highest is an accurate delivery date displayed at checkout."
 faq:
   - q: Does shipping cost matter more than price to shoppers?
     a: >-

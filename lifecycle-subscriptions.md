@@ -1,8 +1,8 @@
 ---
 layout: lane
 permalink: /lifecycle/subscriptions/
-title: Subscription Growth & Unit Economics
-seo_title: "Subscription Unit Economics: Cohort Payback and LTV"
+title: Subscription growth & unit economics
+seo_title: "Subscription unit economics: cohort payback and LTV"
 eyebrow: Lifecycle · Subscriptions
 lane_class: lane-lifecycle
 breadcrumb_parent: Lifecycle Marketing & Retention

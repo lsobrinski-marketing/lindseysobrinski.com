@@ -1,6 +1,6 @@
 ---
 title: "How to run a pilot geo-holdout test before committing to a measurement contract"
-seo_title: "Pilot geo-holdout test before a measurement contract"
+seo_title: "Pilot geo-holdout: prove a channel before you sign"
 date: 2026-10-13 09:02:00 -0500
 hub: /paid-media/measurement/
 last_modified_at: 2026-12-02
@@ -9,12 +9,12 @@ toc: false
 hero: /assets/img/blog/geo-holdout-pilot-before-a-measurement-contract.svg
 image: /assets/img/blog/geo-holdout-pilot-before-a-measurement-contract.png
 tool_link: /geo-holdout-planner.html
-tool_link_label: "Open the Geo-Holdout Pilot Planner →"
+tool_link_label: "Open the geo-holdout pilot planner →"
 hero_title: "Pilot before|the contract"
 hero_motif: arcs
 hero_alt: "A single highlighted test region on a stylized map measured against a set of matched control regions, with a caliper comparing the two, representing one geo-holdout pilot run before committing to an ongoing measurement contract."
 tags: [geo holdout, incrementality testing, measurement, paid media, holdout test, marketing measurement]
-description: "How to run a pilot geo-holdout test before committing to a full measurement contract. One test tells you if a channel is incremental, for a fraction of the cost."
+description: "Run one pilot geo-holdout to prove a channel is incremental before you sign a full measurement contract. What length, how many markets, and what it costs."
 faq:
   - q: How do I run a pilot geo-holdout test before committing to a full measurement contract?
     a: >-
@@ -84,11 +84,11 @@ The lesson from both is the same. If you want to know whether a channel works, y
 
 ## Designing a credible one-off pilot
 
-The method is published and old enough to be boring. Google's Jon Vaver and Jim Koehler laid out geo experiments in 2011: split non-overlapping geographic regions at random into treatment and control, change the ad spend in the treatment markets, and measure the difference against control, in [their geo experiments paper](https://research.google/pubs/measuring-ad-effectiveness-using-geo-experiments/). The craft is in the matching and [the sizing](/blog/geo-holdout-sizing-markets-and-duration/). Pick markets that moved together before the test. Hold spend out of a random subset. Leave the rest running as the control. Give it enough time for the effect to clear the week-to-week noise, which usually means a few weeks, and longer when the lift you expect to find is small.
+The method is published and old enough to be boring. Google's Jon Vaver and Jim Koehler laid out geo experiments in 2011: split non-overlapping geographic regions at random into treatment and control, change the ad spend in the treatment markets, and measure the difference against control, in [their geo experiments paper](https://research.google/pubs/measuring-ad-effectiveness-using-geo-experiments/). The craft is in the matching and in deciding [how many markets and how long](/blog/geo-holdout-sizing-markets-and-duration/). Pick markets that moved together before the test. Hold spend out of a random subset. Leave the rest running as the control. Give it enough time for the effect to clear the week-to-week noise, which usually means a few weeks, and longer when the lift you expect to find is small.
 
-The most common way a pilot fails is under-holding: cutting too little spend, in too few markets, for too short a window, so the test cannot detect an effect that is really there. I am not going to repeat the full mechanics here, because I have [written the step-by-step how-to separately](/blog/how-to-run-a-geo-holdout-test/). The point for this decision is narrower. The design is known, the method is documented, and nothing about running one pilot requires a vendor's platform. One caveat: a geo-holdout needs you to be able to withhold spend by geography. If you cannot, the on-ramp below it is Eric Brinker's [budget mix test, the Plan C](/blog/the-budget-mix-test-is-a-plan-c/), which swings one channel's budget hard and reads the whole business instead.
+The most common way a pilot fails is under-holding: cutting too little spend, in too few markets, for too short a window, so the test cannot detect an effect that is really there. I am not going to repeat the full mechanics here, because I have written up [how to run a geo-holdout test](/blog/how-to-run-a-geo-holdout-test/) separately. The point for this decision is narrower. The design is known, the method is documented, and nothing about running one pilot requires a vendor's platform. One caveat: a geo-holdout needs you to be able to withhold spend by geography. If you cannot, the on-ramp below it is Eric Brinker's [budget mix test, the Plan C](/blog/the-budget-mix-test-is-a-plan-c/), which swings one channel's budget hard and reads the whole business instead.
 
-{% include tool-geo-holdout.html %}
+{% include tool-geo-holdout.html anchor="Size your pilot with the free geo-holdout planner" %}
 
 ## Reading the result: incremental lift, not platform-reported ROAS
 

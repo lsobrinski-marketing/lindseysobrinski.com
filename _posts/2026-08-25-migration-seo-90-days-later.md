@@ -1,13 +1,13 @@
 ---
 title: "Migration SEO shows up 90 days later, in the crawl logs"
-seo_title: "Migration SEO: Why Damage Surfaces 90 Days Later"
+seo_title: "SEO migration problems do not show up for 90 days"
 date: 2026-08-25 09:00:00 -0500
 category: technical-seo
 toc: false
 hero: /assets/img/blog/migration-seo-90-days-later.png
 image: /assets/img/blog/migration-seo-90-days-later.png
 tags: [site migration, replatforming, 301 redirects, technical seo, redirect chains, crawl budget]
-description: "A replatform rarely tanks traffic on launch day. Redirect chains, orphaned subdomains, and TTFB regressions surface in the crawl logs about 90 days later."
+description: "A replatform rarely tanks traffic on launch day. The redirect chains, orphaned subdomains, and TTFB hits that cause SEO migration problems surface later."
 faq:
   - q: How long does an SEO migration take to recover?
     a: >-

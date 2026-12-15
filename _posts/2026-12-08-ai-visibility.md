@@ -1,7 +1,7 @@
 ---
 layout: post
 title: "AI visibility: how to get found, named, and cited in AI search"
-seo_title: "AI Visibility: The AEO and GEO Playbook"
+seo_title: "AI visibility: the AEO and GEO playbook"
 date: 2026-12-08 09:00:00 -0600
 slug: ai-visibility
 permalink: /blog/ai-visibility/

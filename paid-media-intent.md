@@ -1,11 +1,11 @@
 ---
 layout: lane
 permalink: /paid-media/intent/
-title: Full-Funnel Marketing
-seo_title: "Full-Funnel Marketing: Buying by Intent, Not by Channel"
+title: Full-funnel marketing
+seo_title: "Full-funnel marketing: buying by intent, not by channel"
 eyebrow: Paid Media · Intent
 lane_class: lane-paid
-breadcrumb_parent: Paid Media
+breadcrumb_parent: Paid media
 breadcrumb_parent_url: /paid-media/
 service_type: Full-funnel paid media planning across every level of buyer intent
 description: "Full-funnel marketing means matching spend to where the buyer actually is, from latent demand to active intent, and using the right channel for each level. Intent, not channel, is how the plan gets organized."

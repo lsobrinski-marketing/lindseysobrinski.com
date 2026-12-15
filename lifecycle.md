@@ -1,7 +1,7 @@
 ---
 layout: lane
 permalink: /lifecycle/
-title: Lifecycle Marketing & Retention
+title: Lifecycle marketing & retention
 eyebrow: Lane 03, Lifecycle & Retention
 lane_class: lane-lifecycle
 service_type: Lifecycle Marketing, Retention, and Subscription Strategy
@@ -14,14 +14,14 @@ audience: Growth, CRM, and P&L owners at subscription, DTC, retail, and ecommerc
 cta: Want to know where your customers are actually leaving, and what that costs?
 blog_categories: [lifecycle, subscriptions, churn, loyalty]
 tools:
-  - name: Cohort Payback Calculator
+  - name: Cohort payback calculator
     url: /cohort-payback.html
     cta: Model the curve →
     blurb: >-
       Enter acquisition cost, order frequency, and contribution margin to see
       how long each cohort takes to pay itself back, and what a small retention
       improvement does to that curve.
-  - name: Churn Decomposition Model
+  - name: Churn decomposition model
     url: /churn-decomposition.html
     cta: Split the number →
     blurb: >-
@@ -105,17 +105,17 @@ whether the other half was a good investment.
 
 <div class="grid">
   <a class="tile" href="/lifecycle/churn/">
-    <h3>Churn Reduction</h3>
+    <h3>Churn reduction</h3>
     <p>Separating involuntary, never-activated, completed, and dissatisfied churn, reading cohort curves instead of a monthly rate, and intervening before the customer has decided.</p>
     <span class="go">Churn reduction →</span>
   </a>
   <a class="tile" href="/lifecycle/subscriptions/">
-    <h3>Subscription Economics</h3>
+    <h3>Subscription economics</h3>
     <p>Cohort payback, contribution margin by cohort, order frequency, and the unit math that decides whether the model compounds or leaks.</p>
     <span class="go">Subscription economics →</span>
   </a>
   <a class="tile" href="/lifecycle/loyalty/">
-    <h3>Loyalty & Win-Back</h3>
+    <h3>Loyalty & win-back</h3>
     <p>Program design and holdout measurement, so you can tell a program that changes behavior from one that discounts customers who were coming back anyway.</p>
     <span class="go">Loyalty and win-back →</span>
   </a>
