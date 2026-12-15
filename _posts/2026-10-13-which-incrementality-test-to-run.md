@@ -8,7 +8,7 @@ toc: false
 hero: /assets/img/blog/which-incrementality-test-to-run.svg
 image: /assets/img/blog/which-incrementality-test-to-run.png
 tool_link: /geo-holdout-planner.html
-tool_link_label: "Open the Geo-Holdout Pilot Planner →"
+tool_link_label: "Open the geo-holdout pilot planner →"
 hero_title: "Which test|should you run?"
 hero_motif: nodes
 tags: [incrementality testing, geo holdout, conversion lift, ghost ads, media mix modeling, measurement]

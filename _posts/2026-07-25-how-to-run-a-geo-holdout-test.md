@@ -1,6 +1,6 @@
 ---
 title: "How to run a geo holdout test without fooling yourself"
-seo_title: "How to run a geo holdout test (geo split testing)"
+seo_title: "How to run a geo-holdout test, step by step"
 date: 2026-07-25 09:00:00 -0500
 hub: /paid-media/measurement/
 last_modified_at: 2026-12-02
@@ -8,9 +8,9 @@ category: paid-media
 hero: /assets/img/blog/how-to-run-a-geo-holdout-test.svg
 image: /assets/img/blog/how-to-run-a-geo-holdout-test.png
 tool_link: /geo-holdout-planner.html
-tool_link_label: "Open the Geo-Holdout Pilot Planner →"
+tool_link_label: "Open the geo-holdout pilot planner →"
 tags: [incrementality testing, geo holdout, matched markets, measurement, paid media, media measurement]
-description: "Everyone says 'run a holdout.' Almost nobody explains how to design one that gives a trustworthy answer. Here's the practical method, matched markets, duration, split size, reading the lift, and the ways these tests quietly go wrong."
+description: "How to run a geo-holdout test, step by step: pick the markets, split them, hold one back, and read the lift that proves whether a channel is incremental."
 faq:
   - q: What is a geo holdout test?
     a: >-
@@ -82,7 +82,7 @@ Two things strengthen the match. More markets on each side, so the quirks of any
 
 ## Step 2: fix the duration and the metric before you start
 
-Decide up front how long the test runs and exactly what you're measuring. Duration has to cover the channel's lag to effect, upper-funnel channels like CTV take time to show up in sales, so a two-week test reads them as dead when they're just slow, without running so long that seasonality and market drift creep in. Several weeks to a couple of months is a common range, weighted longer for brand and shorter for direct response. The number that sets both the window and the market count is the smallest lift you need to detect; the full sizing math lives in [how many markets and how long a geo-holdout needs](/blog/geo-holdout-sizing-markets-and-duration/).
+Decide up front how long the test runs and exactly what you're measuring. Duration has to cover the channel's lag to effect, upper-funnel channels like CTV take time to show up in sales, so a two-week test reads them as dead when they're just slow, without running so long that seasonality and market drift creep in. Several weeks to a couple of months is a common range, weighted longer for brand and shorter for direct response. The number that sets both the window and the market count is the smallest lift you need to detect; the full sizing math covers [how many markets and how long to run it](/blog/geo-holdout-sizing-markets-and-duration/).
 
 Write the metric down before launch: incremental revenue, incremental orders, incremental new customers, whatever the decision needs. This sounds bureaucratic and it's actually the guardrail. The most common way honest people produce a false positive is extending the test until it finally shows the answer they were hoping for, then stopping. Pre-committing to duration and metric removes that temptation.
 
@@ -94,7 +94,7 @@ To calculate the result, first build the counterfactual, what the test markets *
 
 The whole rigor lives in that baseline. "Lift" is meaningless without a defensible answer to "compared to what?" A number that compares actual results to a sloppy baseline is just a sloppy baseline wearing a lift's clothing.
 
-{% include tool-geo-holdout.html %}
+{% include tool-geo-holdout.html anchor="Plan the test with the free geo-holdout planner" %}
 
 ## The ways these tests go wrong
 
@@ -116,5 +116,5 @@ The defense against all of them is the same: design the entire test, markets, du
 
 You don't need a perfect experimental apparatus to begin. Pick your most-argued-about channel, the one whose reported ROAS nobody quite believes, match a handful of markets on each side, fix a duration and a metric, and run it. The first honest holdout you run will teach you more about your media plan than a year of dashboards, because it answers the one question dashboards can't: not what happened alongside the spend, but what happened *because* of it.
 
-Not sure you even need a vendor yet? Pilot it first: [run a geo-holdout pilot before you sign a measurement contract](/blog/geo-holdout-pilot-before-a-measurement-contract/). If what you want to measure is AI visibility itself, the method is the same, and honest measurement is part of [why a brand is or is not in the AI answer](/blog/why-your-brand-is-not-in-the-ai-answer/).
+Not sure you even need a vendor yet? [Run it as a pilot before a measurement contract](/blog/geo-holdout-pilot-before-a-measurement-contract/). If what you want to measure is AI visibility itself, the method is the same, and honest measurement is part of [why a brand is or is not in the AI answer](/blog/why-your-brand-is-not-in-the-ai-answer/).
 

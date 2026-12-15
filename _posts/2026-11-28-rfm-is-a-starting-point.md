@@ -1,6 +1,6 @@
 ---
 title: "RFM is where segmentation starts, not where it ends"
-seo_title: "RFM Segmentation Is a Starting Point, Not a Strategy"
+seo_title: "RFM segmentation is a starting point, not a strategy"
 date: 2026-11-28 09:00:00 -0600
 category: lifecycle
 hero: /assets/img/blog/rfm-is-a-starting-point.png

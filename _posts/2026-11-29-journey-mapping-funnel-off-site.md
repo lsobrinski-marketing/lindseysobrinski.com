@@ -1,6 +1,6 @@
 ---
 title: "Your funnel moved off your site. Map the journey, not the pages."
-seo_title: "Map the Journey When the Funnel Left Your Site"
+seo_title: "Map the journey when the funnel left your site"
 date: 2026-11-29 09:00:00 -0600
 category: user-journey
 hero: /assets/img/blog/journey-mapping-funnel-off-site.png

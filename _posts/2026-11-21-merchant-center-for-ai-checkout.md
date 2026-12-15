@@ -1,6 +1,6 @@
 ---
 title: "Google Merchant Center is becoming the checkout AI reads"
-seo_title: "Merchant Center Is the Feed AI Checkout Reads"
+seo_title: "Merchant Center is the feed AI checkout reads"
 date: 2026-11-21 09:00:00 -0600
 category: ecommerce-seo
 hero: /assets/img/blog/merchant-center-for-ai-checkout.png

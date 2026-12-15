@@ -1,7 +1,7 @@
 ---
 layout: lane
 permalink: /paid-media/
-title: Paid Media Analysis & Strategy
+title: Paid media analysis & strategy
 eyebrow: Lane 02, Performance Media
 lane_class: lane-paid
 service_type: Paid Media Strategy and Marketing Analytics
@@ -14,21 +14,21 @@ audience: Growth, performance, and finance leaders responsible for paid media bu
 cta: Want to know which line items in your media plan are actually earning their keep?
 blog_categories: [paid-media]
 tools:
-  - name: Incrementality Gap Calculator
+  - name: Incrementality gap calculator
     url: /roas.html
     cta: Run the numbers →
     blurb: >-
       Your platform says the campaign worked. How much of that was going to
       happen anyway? See the gap between reported ROAS and likely incremental
       ROAS, the number a CFO actually cares about.
-  - name: Geo-Holdout Pilot Planner
+  - name: Geo-holdout pilot planner
     url: /geo-holdout-planner.html
     cta: Open the planner →
     blurb: >-
       Pick the right incrementality test for your setup, then size a pilot:
       how many markets, how long, the smallest lift you can actually detect,
       and the revenue you put at risk.
-  - name: Media Mix Scenario Planner
+  - name: Media mix scenario planner
     blurb: >-
       Shift budget across channels and see the modeled contribution response,
       with the incrementality assumptions stated openly instead of buried in a

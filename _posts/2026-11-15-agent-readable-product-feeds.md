@@ -1,6 +1,6 @@
 ---
 title: "Agent-readable product feeds: getting your catalog ready for AI checkout"
-seo_title: "Agent-readable product feeds"
+seo_title: "Machine-readable product feeds for AI shopping agents"
 date: 2026-11-15 09:00:00 -0600
 category: ecommerce-seo
 hero: /assets/img/blog/agent-readable-product-feeds.png
@@ -9,7 +9,7 @@ hero_title: "Feed the|machine"
 hero_motif: nodes
 hero_alt: "A product catalog on the left flowing as clean structured rows into a central shopping-graph hub, which feeds several AI shopping answer panels on the right, with one product that has incomplete rows greyed out and dropped before it reaches the hub."
 tags: [AI commerce, product feed, Google Merchant Center, structured product data, AI shopping, AEO]
-description: "Getting your catalog found and bought in AI starts with the feed. The Merchant Center attributes and structured data AI shopping reads, and how to prove it pays."
+description: "Make your product data machine-readable so AI shopping agents can find and buy it: the Merchant Center attributes and schema they read, and the payoff."
 faq:
   - q: What product feed do AI shopping agents read?
     a: >-

@@ -7,7 +7,7 @@ toc: false
 hero: /assets/img/blog/permission-not-statistics.svg
 image: /assets/img/blog/permission-not-statistics.png
 tool_link: /geo-holdout-planner.html
-tool_link_label: "Open the Geo-Holdout Pilot Planner →"
+tool_link_label: "Open the geo-holdout pilot planner →"
 hero_title: "Permission,|not statistics"
 hero_motif: funnel
 hero_alt: "A funnel narrowing from a wide, noisy set of channels down to a single approved test, representing an incrementality test that is blocked by a budget approval rather than by statistics."

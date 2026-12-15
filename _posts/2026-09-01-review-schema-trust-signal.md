@@ -1,13 +1,13 @@
 ---
 title: "Your best trust signal is a database field you never exposed"
-seo_title: "Review Schema: Star Ratings in Search and AI Answers"
+seo_title: "Review schema markup: star ratings in search and AI"
 date: 2026-09-01 09:00:00 -0500
 category: ecommerce-seo
 toc: false
 hero: /assets/img/blog/review-schema-trust-signal.png
 image: /assets/img/blog/review-schema-trust-signal.png
 tags: [review schema, structured data, aggregaterating, json-ld, rich results, technical seo]
-description: "The ratings in your reviews database are your strongest trust signal. Review schema turns them into star ratings in search results and AI answers."
+description: "How review schema markup puts star ratings in Google search results and AI answers, which aggregate rating fields to use, and how to validate the markup."
 faq:
   - q: How do I get star ratings to show in Google?
     a: >-

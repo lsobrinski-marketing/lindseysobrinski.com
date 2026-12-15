@@ -1,8 +1,8 @@
 ---
 layout: lane
 permalink: /lifecycle/loyalty/
-title: Loyalty & Win-Back Programs
-seo_title: "Loyalty Program Strategy & Win-Back That Proves Incrementality"
+title: Loyalty & win-back programs
+seo_title: "Loyalty program strategy & win-back that proves incrementality"
 eyebrow: Lifecycle · Loyalty
 lane_class: lane-lifecycle
 breadcrumb_parent: Lifecycle Marketing & Retention

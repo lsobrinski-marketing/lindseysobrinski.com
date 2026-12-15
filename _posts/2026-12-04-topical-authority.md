@@ -1,7 +1,7 @@
 ---
 layout: post
 title: "Topical authority is how AI decides who to name"
-seo_title: "Topical Authority: The Guide for AI Search"
+seo_title: "Topical authority: the guide for AI search"
 date: 2026-12-04 09:00:00 -0600
 slug: topical-authority
 permalink: /blog/topical-authority/

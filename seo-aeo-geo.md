@@ -33,7 +33,7 @@ tools:
       Paste a URL and see what ChatGPT, Gemini, and Perplexity can actually read
       and cite: AI-crawler access in robots.txt, structured data, answer-first
       content, llms.txt, and a per-engine readiness score.
-  - name: Crawl Budget Waste Checker
+  - name: Crawl budget waste checker
     url: /crawl-budget.html
     cta: Check crawl budget →
     blurb: >-
@@ -41,7 +41,7 @@ tools:
       Googlebot wastes its budget: redirects and dead URLs in the sitemap,
       noindex pages still being crawled, canonical waste, and parameter sprawl.
       Add your Search Console numbers to size the leak.
-  - name: Prompt Cluster Mapper
+  - name: Prompt cluster mapper
     url: /prompt-map.html
     cta: Map a topic →
     blurb: >-
@@ -49,7 +49,7 @@ tools:
       assigned to the engine that owns that moment: ChatGPT for the awareness
       questions, Gemini for branded and comparison, Perplexity for validation
       research. Plus the asset to build and the schema it needs.
-  - name: AEO/GEO Readiness Scorecard
+  - name: AEO/GEO readiness scorecard
     url: /scorecard.html
     cta: Get your score →
     blurb: >-
@@ -154,9 +154,9 @@ answer.
     <span class="go">Ecommerce SEO →</span>
   </a>
   <a class="tile" href="/seo-aeo-geo/ai-commerce/">
-    <h3>AI Commerce</h3>
+    <h3>AI commerce</h3>
     <p>Getting an ecommerce catalog found and bought in AI shopping: feed and structured-data readiness for AI Mode, Gemini, and ChatGPT, proven with incrementality.</p>
-    <span class="go">AI Commerce →</span>
+    <span class="go">AI commerce →</span>
   </a>
   <a class="tile" href="/seo-aeo-geo/content-seo/">
     <h3>Content SEO</h3>

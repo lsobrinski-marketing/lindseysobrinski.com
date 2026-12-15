@@ -1,6 +1,6 @@
 ---
 title: "When the KPI is appointments, not clicks"
-seo_title: "Local SEO for Appointments: Bookings, Not Clicks"
+seo_title: "Local SEO for appointments: bookings, not clicks"
 date: 2026-09-08 09:00:00 -0500
 category: local-seo
 toc: false

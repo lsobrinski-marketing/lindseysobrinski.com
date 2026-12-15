@@ -1,6 +1,6 @@
 ---
 title: "AI does the selling. Your paid search takes the credit."
-seo_title: "AI Sells. Paid Search Takes the Credit."
+seo_title: "AI sells. Paid search takes the credit."
 date: 2026-11-16 09:00:00 -0600
 category: paid-media
 hero: /assets/img/blog/ai-does-the-selling-paid-search-takes-the-credit.png

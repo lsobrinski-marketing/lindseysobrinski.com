@@ -2,7 +2,7 @@
 layout: post
 permalink: /blog/the-budget-mix-test-is-a-plan-c/
 title: "The budget mix test is a Plan C, not a verdict"
-seo_title: "The Budget Mix Test Is a Plan C, Not a Verdict"
+seo_title: "The budget mix test is a Plan C, not a verdict"
 date: 2026-11-25 09:00:00 -0600
 category: paid-media
 author: eric-brinker

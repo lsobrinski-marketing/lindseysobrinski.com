@@ -1,6 +1,6 @@
 ---
 title: "Your buyer runs an AI background check before they buy. Here is how to see what it says."
-seo_title: "The AI Background Check: Audit What Chatbots Say"
+seo_title: "The AI background check: audit what chatbots say"
 date: 2026-09-09 07:00:00 -0500
 category: geo
 hero: /assets/img/blog/ai-background-check.png

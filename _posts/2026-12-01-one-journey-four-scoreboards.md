@@ -1,6 +1,6 @@
 ---
 title: "One journey, four scoreboards: why your teams disagree about what worked"
-seo_title: "One Journey, Four Scoreboards"
+seo_title: "One journey, four scoreboards"
 date: 2026-12-01 09:00:00 -0600
 category: user-journey
 hero: /assets/img/blog/one-journey-four-scoreboards.png

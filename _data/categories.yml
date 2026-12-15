@@ -38,10 +38,10 @@
     Perplexity, with a different play per engine and journey stage.
 
 - slug: paid-media
-  name: Paid Media
+  name: Paid media
   color: good
   hub: /paid-media/
-  hub_name: Paid Media
+  hub_name: Paid media
   blurb: >-
     Planning and buying across paid social, search, programmatic, video, CTV,
     and OOH, judged on incremental impact, not reported ROAS.
@@ -83,19 +83,19 @@
     who were going to buy anyway.
 
 - slug: user-journey
-  name: User Journey
+  name: User journey
   color: purple
   hub: /user-journey/
-  hub_name: User Journey
+  hub_name: User journey
   blurb: >-
     Mapping the real path to conversion and finding the steps where buyer
     intent quietly dies.
 
 - slug: conversion-optimization
-  name: Conversion Optimization
+  name: Conversion optimization
   color: accent
   hub: /user-journey/
-  hub_name: User Journey
+  hub_name: User journey
   blurb: >-
     Testing, evidence, and the discipline to tell a real lift from noise.
 
