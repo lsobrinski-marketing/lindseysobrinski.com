@@ -34,6 +34,12 @@ faq:
       There is no platform license for a one-off pilot. Weighed against an annual
       measurement contract, a single pilot is a small, bounded cost that tells
       you whether the contract is worth signing.
+  - q: How long should a geo-holdout pilot run?
+    a: >-
+      Long enough to clear weekly noise and short enough to get approved. A
+      common window is four to six weeks of test on top of a two-week
+      pre-period freeze on promotions. Thin conversion volume needs more time
+      or more markets to reach the power to detect a real effect.
   - q: What is the difference between a one-off pilot and ongoing measurement?
     a: >-
       A pilot is a snapshot. It answers whether one channel is incremental in one
