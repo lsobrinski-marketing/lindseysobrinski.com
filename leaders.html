@@ -24,7 +24,7 @@ noindex: true
   <div class="lead-spotlight{% unless feat.approved %} is-pending{% endunless %}">
     <span class="lead-spot-flag">Featured conversation</span>
     <div class="lead-spot-grid">
-      {%- if feat.headshot %}<img src="{{ feat.headshot }}" width="120" height="120" alt="{{ feat.name }}">{%- endif %}
+      {%- if feat.headshot and feat.headshot_cleared != false %}<img src="{{ feat.headshot }}" width="120" height="120" alt="Headshot of {{ feat.name }}" decoding="async">{%- endif %}
       <div>
         <span class="lead-spot-name">{{ feat.name }}</span>
         {%- if feat.role %}<span class="lead-spot-role">{{ feat.role }}</span>{%- endif %}
@@ -46,7 +46,8 @@ noindex: true
     {%- assign ordered = all | sort: "joined" | reverse -%}
     {%- for l in ordered -%}
     <a class="lead-card" href="{{ l.url }}">
-      {%- if l.headshot %}<img src="{{ l.headshot }}" width="84" height="84" alt="{{ l.name }}">{%- endif %}
+      {%- if l.headshot and l.headshot_cleared != false %}<img src="{{ l.headshot }}" width="84" height="84" alt="Headshot of {{ l.name }}" loading="lazy" decoding="async">
+      {%- elsif l.headshot %}<span class="lead-ph" style="width:84px;height:84px;font-size:1.4rem;" aria-hidden="true">{{ l.name | split: " " | first | slice: 0 }}{{ l.name | split: " " | last | slice: 0 }}</span>{%- endif %}
       <span class="lead-card-name">{{ l.name }}{% if l.is_host %} <em>· Host</em>{% endif %}</span>
       {%- if l.role %}<span class="lead-card-role">{{ l.role }}</span>{%- endif %}
     </a>

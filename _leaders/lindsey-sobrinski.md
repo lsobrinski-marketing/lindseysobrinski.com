@@ -5,6 +5,7 @@ seo_title: "Lindsey VanderMaas Sobrinski · Leaders"
 slug: lindsey-sobrinski
 role: "Marketing Incrementality & AEO/GEO Consultant"
 headshot: /assets/img/leaders/lindsey-sobrinski.jpg
+headshot_size: 600
 linkedin: https://www.linkedin.com/in/lindsey-vandermaas
 is_host: true
 person_ref: "/#person"

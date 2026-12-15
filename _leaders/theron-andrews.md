@@ -7,7 +7,8 @@ slug: theron-andrews     # a guest post credits him with:  author: theron-andrew
 role: "B2C & B2B Growth Marketing Leader"
 credential: "VP of Marketing · former VP Marketing, Famous Footwear & Bartell's · ~40 years across B2C and B2B retail and services"
 headshot: /assets/img/leaders/theron-andrews.jpg
-image: /assets/img/leaders/theron-andrews.jpg   # social-share (og:image) = his own headshot, not the site default
+headshot_size: 400
+headshot_cleared: false
 linkedin: https://www.linkedin.com/in/theronandrews/
 website: https://urbansherpa.marketing
 # Clean `website` for schema Person.url + the displayed domain; tracked href for the

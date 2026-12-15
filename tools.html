@@ -1,0 +1,90 @@
+---
+layout: default
+permalink: /tools/
+title: "Free tools for AI search, incrementality, and technical SEO"
+seo_title: "Free tools for AI search, incrementality, and technical SEO"
+description: "Nine free tools for AI search, incrementality, and technical SEO, built from my client work: check where you stand, size a test, or find what is leaking."
+tools_index:
+  - name: "AI Visibility Check"
+    url: /ai-visibility-check.html
+    lane: lane-seo
+    line: "See whether ChatGPT, Gemini, and Perplexity name your brand for the questions your buyers ask."
+  - name: "GEO Site Analyzer"
+    url: /geo.html
+    lane: lane-seo
+    line: "Check whether AI engines can read and cite your site, and which crawlers you are blocking."
+  - name: "AEO and GEO readiness scorecard"
+    url: /scorecard.html
+    lane: lane-seo
+    line: "A 60-second self-assessment of how ready your site is to be named in AI answers."
+  - name: "Prompt mapper"
+    url: /prompt-map.html
+    lane: lane-seo
+    line: "Map the buyer questions each AI engine answers, so you know where to compete."
+  - name: "Crawl budget checker"
+    url: /crawl-budget.html
+    lane: lane-seo
+    line: "Find where a large site burns Google's crawl budget on redirects, 404s, and slow pages."
+  - name: "Incrementality gap calculator"
+    url: /roas.html
+    lane: lane-paid
+    line: "See the gap between platform-reported ROAS and the revenue a channel actually drives."
+  - name: "Geo-holdout planner"
+    url: /geo-holdout-planner.html
+    lane: lane-paid
+    line: "Size a geo-holdout test: how many markets, how long, and the lift you can detect."
+  - name: "Cohort payback calculator"
+    url: /cohort-payback.html
+    lane: lane-lifecycle
+    line: "Work out how long a customer cohort takes to pay back its acquisition cost."
+  - name: "Churn decomposition model"
+    url: /churn-decomposition.html
+    lane: lane-lifecycle
+    line: "Break churn into its drivers so you fix the one that is actually costing you."
+---
+
+<h1>Free tools for AI search, incrementality, and technical SEO</h1>
+<p class="lede">Nine free tools I built from the same methods I use in client work. No signup for most of them, and the one that asks for an email asks only to prevent abuse. Each one does a real job: check where you stand, size a test, or find what is leaking.</p>
+
+<div class="grid">
+  {%- for t in page.tools_index %}
+  <a class="tile {{ t.lane }}" href="{{ t.url }}">
+    <h2 class="tile-h">{{ t.name }}</h2>
+    <p>{{ t.line }}</p>
+    <span class="go">Open the tool &rarr;</span>
+  </a>
+  {%- endfor %}
+</div>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "CollectionPage",
+  "@id": "{{ site.url }}/tools/#page",
+  "url": "{{ site.url }}/tools/",
+  "name": {{ page.title | jsonify }},
+  "description": {{ page.description | jsonify }},
+  "isPartOf": { "@id": "{{ site.url }}/#website" },
+  "author": { "@id": "{{ site.url }}/#person" },
+  "mainEntity": {
+    "@type": "ItemList",
+    "numberOfItems": {{ page.tools_index.size }},
+    "itemListElement": [
+{%- for t in page.tools_index %}
+      { "@type": "ListItem", "position": {{ forloop.index }}, "name": {{ t.name | jsonify }}, "url": "{{ site.url }}{{ t.url }}" }{% unless forloop.last %},{% endunless %}
+{%- endfor %}
+    ]
+  }
+}
+</script>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    { "@type": "ListItem", "position": 1, "name": "Home", "item": "{{ site.url }}/" },
+    { "@type": "ListItem", "position": 2, "name": "Tools", "item": "{{ site.url }}/tools/" }
+  ]
+}
+</script>

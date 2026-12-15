@@ -1,0 +1,58 @@
+<svg class="figure-svg" viewBox="0 0 780 250" width="780" height="250" xmlns="http://www.w3.org/2000/svg"
+     role="img" aria-labelledby="journey-title journey-desc" preserveAspectRatio="xMidYMid meet">
+  <title id="journey-title">The buyer journey: awareness, consideration, decision</title>
+  <desc id="journey-desc">A buyer moves from awareness to consideration to decision. At each step the answer comes
+    from a search result or an AI engine. Visibility earns the audience, incrementality proves which spend
+    actually moved them, and retention decides what the first order is worth.</desc>
+
+  <defs>
+    <marker id="jarw" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M0,0 L10,5 L0,10 z" fill="#8ea2b5"/>
+    </marker>
+  </defs>
+
+  <g font-family="'Segoe UI',system-ui,-apple-system,sans-serif">
+    <!-- stage 1 -->
+    <rect x="0" y="10" width="230" height="112" rx="12" fill="#ffffff" stroke="#e0e9f0" stroke-width="1.5"/>
+    <text x="115" y="44" text-anchor="middle" font-size="15" font-weight="700" fill="#1a2333">Awareness</text>
+    <rect x="18" y="62" width="92" height="40" rx="8" fill="#eef4f8"/>
+    <text x="64" y="87" text-anchor="middle" font-size="11.5" fill="#1a2333">Search result</text>
+    <rect x="120" y="62" width="92" height="40" rx="8" fill="#eef4f8"/>
+    <text x="166" y="87" text-anchor="middle" font-size="11.5" fill="#1a2333">AI engine</text>
+
+    <line x1="236" y1="66" x2="268" y2="66" stroke="#8ea2b5" stroke-width="1.6" marker-end="url(#jarw)"/>
+
+    <!-- stage 2 -->
+    <rect x="275" y="10" width="230" height="112" rx="12" fill="#ffffff" stroke="#e0e9f0" stroke-width="1.5"/>
+    <text x="390" y="44" text-anchor="middle" font-size="15" font-weight="700" fill="#1a2333">Consideration</text>
+    <rect x="293" y="62" width="92" height="40" rx="8" fill="#eef4f8"/>
+    <text x="339" y="87" text-anchor="middle" font-size="11.5" fill="#1a2333">Search result</text>
+    <rect x="395" y="62" width="92" height="40" rx="8" fill="#eef4f8"/>
+    <text x="441" y="87" text-anchor="middle" font-size="11.5" fill="#1a2333">AI engine</text>
+
+    <line x1="511" y1="66" x2="543" y2="66" stroke="#8ea2b5" stroke-width="1.6" marker-end="url(#jarw)"/>
+
+    <!-- stage 3 -->
+    <rect x="550" y="10" width="230" height="112" rx="12" fill="#ffffff" stroke="#e0e9f0" stroke-width="1.5"/>
+    <text x="665" y="44" text-anchor="middle" font-size="15" font-weight="700" fill="#1a2333">Decision</text>
+    <rect x="568" y="62" width="92" height="40" rx="8" fill="#eef4f8"/>
+    <text x="614" y="87" text-anchor="middle" font-size="11.5" fill="#1a2333">Search result</text>
+    <rect x="670" y="62" width="92" height="40" rx="8" fill="#eef4f8"/>
+    <text x="716" y="87" text-anchor="middle" font-size="11.5" fill="#1a2333">AI engine</text>
+
+    <!-- what each lane does at that step -->
+    <rect x="0" y="150" width="230" height="86" rx="12" fill="#1D6FA3" fill-opacity=".08" stroke="#1D6FA3" stroke-opacity=".35"/>
+    <text x="115" y="182" text-anchor="middle" font-size="13" font-weight="700" fill="#1D6FA3">Visibility</text>
+    <text x="115" y="204" text-anchor="middle" font-size="12" fill="#1a2333">earns the audience</text>
+
+    <rect x="275" y="150" width="230" height="86" rx="12" fill="#1e8e5a" fill-opacity=".08" stroke="#1e8e5a" stroke-opacity=".35"/>
+    <text x="390" y="182" text-anchor="middle" font-size="13" font-weight="700" fill="#1e8e5a">Incrementality</text>
+    <text x="390" y="204" text-anchor="middle" font-size="12" fill="#1a2333">proves which spend</text>
+    <text x="390" y="221" text-anchor="middle" font-size="12" fill="#1a2333">actually moved them</text>
+
+    <rect x="550" y="150" width="230" height="86" rx="12" fill="#7a5ea8" fill-opacity=".08" stroke="#7a5ea8" stroke-opacity=".35"/>
+    <text x="665" y="182" text-anchor="middle" font-size="13" font-weight="700" fill="#7a5ea8">Retention</text>
+    <text x="665" y="204" text-anchor="middle" font-size="12" fill="#1a2333">decides what the</text>
+    <text x="665" y="221" text-anchor="middle" font-size="12" fill="#1a2333">first order is worth</text>
+  </g>
+</svg>

@@ -5,7 +5,6 @@ date: 2026-10-13 09:02:00 -0500
 hub: /paid-media/measurement/
 last_modified_at: 2026-12-02
 category: paid-media
-toc: false
 hero: /assets/img/blog/geo-holdout-pilot-before-a-measurement-contract.svg
 image: /assets/img/blog/geo-holdout-pilot-before-a-measurement-contract.png
 tool_link: /geo-holdout-planner.html

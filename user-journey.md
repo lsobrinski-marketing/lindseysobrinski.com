@@ -6,6 +6,7 @@ eyebrow: Lane 04, Journey & Conversion
 lane_class: lane-journey
 service_type: Conversion Rate Optimization and User Journey Analysis
 description: "Mapping the real path to conversion, finding the steps where intent quietly dies, and testing the fixes rigorously enough to tell real lift from noise."
+summary: "Most brands buy more traffic to fix a conversion problem. The cheaper win is the path you already have. This is how to fix the journey from first click to checkout."
 lede: >-
   Nobody abandons a funnel because they stopped wanting the thing. They abandon
   because something in the path asked for more than the moment could support.

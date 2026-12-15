@@ -358,3 +358,38 @@ footer.sitefoot a{color:var(--accent);text-decoration:none;}
 .tool-banner__cta:hover{background:#d49a2b}
 .tool-banner__art{flex:1 1 42%;min-height:190px;background:#1a2333 url(/assets/img/blog/ai-visibility-check-banner.jpg) center right/cover no-repeat}
 @media(max-width:620px){.tool-banner{flex-direction:column}.tool-banner__art{width:100%;min-height:150px;order:-1}}
+
+/* ---------- Batch B (Dec 2026) ---------- */
+/* 2.10 homepage stat strip: dark tiles, matching the /fractional/ proof bar */
+.hstats{border-top:0;padding-top:4px;}
+.hstat{background:linear-gradient(162deg,#1a2333,#223049);border-radius:14px;padding:18px 12px;text-align:center;}
+.hstat b{color:#e2a83b;font-size:1.55rem;font-weight:800;}
+.hstat span{color:#c7d3e2;font-size:.78rem;margin-top:7px;}
+@media(max-width:680px){
+  .hstat{padding:12px 8px;}
+  .hstat b{font-size:1.15rem;}
+  .hstat span{font-size:.72rem;}
+}
+/* 2.12 journey diagram sits directly above the Four lanes heading */
+.figure.journey{margin-top:36px;}
+/* 2.15 selected work charts */
+.swork{margin-bottom:8px;}
+.swork-card{background:#fff;border-radius:14px;padding:18px 18px 16px;box-shadow:0 4px 18px rgba(26,35,51,.06);border-top:4px solid var(--lane,var(--accent));margin:0;}
+.swork-svg{display:block;width:100%;height:auto;max-width:280px;margin:0 auto;}
+.swork-card figcaption{margin-top:10px;font-size:.9rem;line-height:1.45;color:var(--ink);}
+.swork-card figcaption b{display:block;}
+.needs-data{display:inline-block;margin-top:8px;font-size:.76rem;font-weight:600;color:#8a5a00;background:#fff6e0;border:1px dashed #c98a1b;border-radius:6px;padding:3px 7px;}
+/* 2.17 homepage tools grid + see-all link */
+.seeall{margin:14px 0 0;font-weight:700;}
+.seeall a{color:var(--accent);text-decoration:none;}
+/* 3.20 lane summary box */
+.lane-summary{background:#fff;border-left:5px solid var(--lane,var(--accent));border-radius:0 12px 12px 0;padding:16px 20px;margin:4px 0 18px;box-shadow:0 4px 18px rgba(26,35,51,.06);font-size:1.02rem;line-height:1.6;color:var(--ink);max-width:760px;}
+.lane-summary b{display:block;font-size:.72rem;letter-spacing:.08em;text-transform:uppercase;color:var(--lane,var(--accent));margin-bottom:4px;}
+/* 3.21 data tables in post-body (three engines) */
+.post-body table.dtable{width:100%;border-collapse:collapse;margin:14px 0 26px;font-size:.92rem;background:#fff;border-radius:12px;overflow:hidden;box-shadow:0 4px 18px rgba(26,35,51,.06);}
+.post-body table.dtable th,.post-body table.dtable td{text-align:left;padding:11px 14px;border-bottom:1px solid var(--line);vertical-align:top;line-height:1.45;}
+.post-body table.dtable th{background:var(--soft);font-size:.78rem;letter-spacing:.04em;text-transform:uppercase;color:var(--muted);}
+@media(max-width:680px){.post-body table.dtable{font-size:.84rem;}.post-body table.dtable th,.post-body table.dtable td{padding:9px 10px;}}
+/* 3.26 gated headshot placeholder (same box size, no layout shift) */
+.lead-ph{display:inline-flex;align-items:center;justify-content:center;border-radius:50%;background:var(--soft);color:var(--muted);font-weight:800;flex:none;}
+.tile .tile-h{font-size:1.04rem;margin:0 0 8px;}
