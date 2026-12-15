@@ -1,6 +1,7 @@
 ---
 layout: leader
 name: "Lindsey Sobrinski"
+seo_title: "Lindsey VanderMaas Sobrinski · Leaders"
 slug: lindsey-sobrinski
 role: "Marketing Incrementality & AEO/GEO Consultant"
 headshot: /assets/img/leaders/lindsey-sobrinski.jpg
