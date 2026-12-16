@@ -6,7 +6,6 @@ category: geo
 hero: /assets/img/blog/the-free-tool-was-the-funnel.png
 image: /assets/img/blog/the-free-tool-was-the-funnel.png
 og_image_alt: "A steeply decaying half-life curve, each drop larger and closer together than the last, falling toward zero, drawn over a two-sided funnel coming apart: consumers thinning at the top, vendors unplugging on the far side, with one small glowing gold fulfillment node the curve routes toward."
-toc: false
 tags: [generative ui, ai overviews, ai search, retail media, two-sided marketplace, customer acquisition cost, geo, marketing measurement]
 description: "The free tool was your acquisition cost, not your product. Google's Generative UI now builds it for free, and the decay runs in shrinking half-lives."
 faq:

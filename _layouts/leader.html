@@ -34,7 +34,8 @@ layout: default
   </nav>
 
   <header class="ldr-head">
-    {%- if page.headshot %}<img class="ldr-photo" src="{{ page.headshot }}" width="150" height="150" alt="{{ page.name }}" loading="eager">{%- endif %}
+    {%- if page.headshot and page.headshot_cleared != false %}<img class="ldr-photo" src="{{ page.headshot }}" width="150" height="150" alt="Headshot of {{ page.name }}" loading="eager" decoding="async">
+    {%- elsif page.headshot %}<span class="ldr-photo lead-ph" style="font-size:2.2rem;" aria-hidden="true">{{ page.name | split: " " | first | slice: 0 }}{{ page.name | split: " " | last | slice: 0 }}</span>{%- endif %}
     <div class="ldr-id">
       {%- if page.is_host %}<span class="ldr-kicker">Host</span>{%- else %}<span class="ldr-kicker">Contributor</span>{%- endif %}
       <h1>{{ page.name }}</h1>
@@ -156,8 +157,15 @@ layout: default
 {%- if page.bio_short %}
     "description": {{ page.bio_short | jsonify }},
 {%- endif %}
-{%- if page.headshot %}
-    "image": "{{ site.url }}{{ page.headshot }}",
+{%- if page.headshot and page.headshot_cleared != false %}
+    "image": {
+      "@type": "ImageObject",
+      "url": "{{ site.url }}{{ page.headshot }}",
+      "contentUrl": "{{ site.url }}{{ page.headshot }}",
+      "width": {{ page.headshot_size | default: 400 }},
+      "height": {{ page.headshot_size | default: 400 }},
+      "caption": {{ "Headshot of " | append: page.name | jsonify }}
+    },
 {%- endif %}
 {%- if page.knows_about %}
     "knowsAbout": {{ page.knows_about | jsonify }},

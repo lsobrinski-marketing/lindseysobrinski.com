@@ -6,6 +6,7 @@ eyebrow: Lane 01, Organic & AI Search
 lane_class: lane-seo
 service_type: Search Engine Optimization and Generative Engine Optimization
 description: "Organic and AI-search visibility from a standing start: technical SEO, answer engine optimization, and a distinct GEO play for ChatGPT, Gemini, and Perplexity."
+summary: "Three engines now decide whether buyers find you: Google search, AI answers, and AI shopping. Each reads your site differently and names you for different reasons. This is how to be found, cited, and bought across all three."
 lede: >-
   Search stopped being one thing. A buyer asks ChatGPT the open question, checks
   Google's answer box while comparing, and sends Perplexity after the details.
@@ -137,6 +138,17 @@ the moment their content is being read more than ever.
 
 The work is to stop optimizing for the session and start optimizing for the
 answer.
+
+### Three engines, three rules
+
+<table class="dtable">
+  <thead><tr><th>Engine</th><th>What it reads</th><th>The one rule</th></tr></thead>
+  <tbody>
+    <tr><td>Google search</td><td>Rendering, crawl budget, canonical integrity, and redirects</td><td>Earn the position instead of renting it.</td></tr>
+    <tr><td>AI answers (ChatGPT, Gemini, Perplexity)</td><td>Your site, and what third parties say about you</td><td>Be credible enough to name.</td></tr>
+    <tr><td>AI shopping</td><td>Your product feed and structured data</td><td>Get the catalog found and bought, proven with incrementality.</td></tr>
+  </tbody>
+</table>
 
 {% include pillar-ai-visibility.html %}
 

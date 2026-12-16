@@ -6,6 +6,7 @@ eyebrow: Lane 02, Performance Media
 lane_class: lane-paid
 service_type: Paid Media Strategy and Marketing Analytics
 description: "Cross-channel paid media planning and buying, with budget allocated by incrementality and contribution margin rather than platform-reported ROAS."
+summary: "Platform dashboards grade their own homework. The only number that matters is incremental: the revenue a channel drives that you would not have gotten anyway. This is how to measure it and allocate on it."
 lede: >-
   Every ad platform grades its own homework, and every one of them gives itself
   an A. The question that matters is not what the campaign reported. It is what

@@ -107,7 +107,14 @@
   "description": {{ site.author.description | strip_newlines | normalize_whitespace | strip | jsonify }},
 {%- endif %}
 {%- if site.portrait_image or site.og_image %}
-  "image": "{{ site.url }}{{ site.portrait_image | default: site.og_image }}",
+  "image": {
+    "@type": "ImageObject",
+    "url": "{{ site.url }}{{ site.portrait_image | default: site.og_image }}",
+    "contentUrl": "{{ site.url }}{{ site.portrait_image | default: site.og_image }}",
+    "width": 1024,
+    "height": 1024,
+    "caption": {{ "Headshot of " | append: site.author.name | jsonify }}
+  },
 {%- endif %}
   "hasOccupation": { "@type": "Occupation", "name": "{{ site.author.jobTitle }}", "occupationalCategory": "Marketing Managers" },
 {%- if site.author.award %}
