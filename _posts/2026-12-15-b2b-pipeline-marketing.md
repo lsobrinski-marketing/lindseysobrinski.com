@@ -14,9 +14,16 @@ description: "B2B pipeline marketing explained: shared stage definitions, the me
 tags: ["b2b pipeline marketing"]
 source: babylovegrowth
 blg_id: 1474738
+faq:
+  - q: "What's the difference between pipeline marketing and demand generation?"
+    a: "Demand generation is the work of creating interest: content, paid media, events, search and AI visibility. Pipeline marketing uses the same activities but judges them by opportunities created, cost per opportunity and revenue, and ties each lead's source to the deals it became. In practice the two share a plan, and pipeline marketing supplies the scorecard."
+  - q: "How much pipeline should marketing source?"
+    a: "There's no single right share, because it depends on your sales motion. Norwest's 2026 survey put the average inbound contribution at 29% of pipeline, with AEs and SDRs supplying 54%. Rather than copy a benchmark, measure what share of your closed revenue each source produces and at what cost per opportunity."
+  - q: "How much pipeline coverage do I need?"
+    a: "Divide 1 by your win rate. Norwest found a median win rate of 25%, which means about 4x coverage, while the typical company plans on 3x. If your own win rate is lower, you need more coverage than that."
+  - q: "How do I know whether a channel really creates pipeline?"
+    a: "Compare accounts that saw the campaign with a comparable group that didn't, using a randomized holdout or matched geographic regions. The difference in opportunities created is the lift. Attribution reports can sit beside the test as a credit view, but the lift decides the budget."
 ---
-
-![Isometric path connecting marketing demand and sales opportunities](https://media.ai-fast-cdn.com/blog-images/organization-74662/1797423650554_Isometric-path-connecting-marketing-demand-and-sales-opportunities.jpeg)
 
 B2B pipeline marketing means judging marketing by the opportunities and revenue it creates, not by leads, clicks or form fills. It works when marketing and sales share the same stage definitions, when you track cost and conversion by source, and when budget moves according to what each channel causes, not what a platform report says it gets credit for. That last part is where most programs stall, and it's the part we build our fractional growth work around.
 
@@ -27,19 +34,6 @@ B2B pipeline marketing means judging marketing by the opportunities and revenue 
 - Track cost per opportunity and conversion by pipeline source every quarter, and fix the weakest stage before you buy more pipeline.
 - Attribution splits up credit. Holdouts and geographic tests show what marketing actually added, and big budget decisions should lean on the second kind of evidence.
 - A fractional growth lead can own the definitions, the measurement and the budget shifts without a full-time executive hire.
-
-## Table of Contents
-
-- [What pipeline marketing covers](#what-pipeline-marketing-covers)
-- [Why pipeline goes up and down](#why-pipeline-goes-up-and-down)
-- [Build the shared definitions first](#build-the-shared-definitions-first)
-- [The metrics worth putting on one page](#the-metrics-worth-putting-on-one-page)
-- [Attribution tells you who gets credit, not what worked](#attribution-tells-you-who-gets-credit-not-what-worked)
-- [Put the channels on one plan](#put-the-channels-on-one-plan)
-- [A first 90 days](#a-first-90-days)
-- [Where a fractional lead fits](#where-a-fractional-lead-fits)
-- [FAQ](#faq)
-- [Sources](#sources)
 
 ## What pipeline marketing covers
 
@@ -143,24 +137,6 @@ There are entry points for different problems: an Incrementality Audit, an AI Vi
 
 If your pipeline reports disagree with your revenue, or your paid budget follows platform ROAS, that page is the place to start.
 
-## FAQ
-
-### What's the difference between pipeline marketing and demand generation?
-
-Demand generation is the work of creating interest: content, paid media, events, search and AI visibility. Pipeline marketing uses the same activities but judges them by opportunities created, cost per opportunity and revenue, and ties each lead's source to the deals it became. In practice the two share a plan, and pipeline marketing supplies the scorecard.
-
-### How much pipeline should marketing source?
-
-There's no single right share, because it depends on your sales motion. Norwest's 2026 survey put the average inbound contribution at 29% of pipeline, with AEs and SDRs supplying 54%. Rather than copy a benchmark, measure what share of your closed revenue each source produces and at what cost per opportunity.
-
-### How much pipeline coverage do I need?
-
-Divide 1 by your win rate. Norwest found a median win rate of 25%, which means about 4x coverage, while the typical company plans on 3x. If your own win rate is lower, you need more coverage than that.
-
-### How do I know whether a channel really creates pipeline?
-
-Compare accounts that saw the campaign with a comparable group that didn't, using a randomized holdout or matched geographic regions. The difference in opportunities created is the lift. Attribution reports can sit beside the test as a credit view, but the lift decides the budget.
-
 ## Sources
 
 - [The Definitive Guide to Pipeline Marketing (Adobe)](https://business.adobe.com/resources/guides/the-definitive-guide-to-pipeline-marketing)
@@ -179,7 +155,3 @@ Compare accounts that saw the campaign with a comparable group that didn't, usin
 - [Demand generation vs demand capture, explained](https://lindseysobrinski.com/blog/demand-generation-vs-demand-capture)
 - [Every paid channel is good at one job](https://lindseysobrinski.com/blog/every-paid-channel-has-one-job)
 
-
-
-
-[Made with help from BabyLoveGrowth](https://www.babylovegrowth.ai)
