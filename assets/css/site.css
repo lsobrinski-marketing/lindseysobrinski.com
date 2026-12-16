@@ -393,3 +393,5 @@ footer.sitefoot a{color:var(--accent);text-decoration:none;}
 /* 3.26 gated headshot placeholder (same box size, no layout shift) */
 .lead-ph{display:inline-flex;align-items:center;justify-content:center;border-radius:50%;background:var(--soft);color:var(--muted);font-weight:800;flex:none;}
 .tile .tile-h{font-size:1.04rem;margin:0 0 8px;}
+
+.swork-meta{display:block;margin-top:6px;font-size:.82rem;color:#51607a;line-height:1.4}
