@@ -6,7 +6,7 @@ date: 2026-12-15 18:00:00 -0600
 slug: b2b-pipeline-marketing
 permalink: /blog/b2b-pipeline-marketing/
 # Check the category: must be a slug in _data/categories.yml.
-category: seo
+category: paid-media
 hero: /assets/img/blog/b2b-pipeline-marketing.jpg
 image: /assets/img/blog/b2b-pipeline-marketing.jpg
 hero_alt: "Isometric path connecting marketing demand and sales opportunities"
@@ -25,7 +25,7 @@ faq:
     a: "Compare accounts that saw the campaign with a comparable group that didn't, using a randomized holdout or matched geographic regions. The difference in opportunities created is the lift. Attribution reports can sit beside the test as a credit view, but the lift decides the budget."
 ---
 
-B2B pipeline marketing means judging marketing by the opportunities and revenue it creates, not by leads, clicks or form fills. It works when marketing and sales share the same stage definitions, when you track cost and conversion by source, and when budget moves according to what each channel causes, not what a platform report says it gets credit for. That last part is where most programs stall, and it's the part we build our fractional growth work around.
+B2B pipeline marketing means judging marketing by the opportunities and revenue it creates, not by leads, clicks or form fills. It works when marketing and sales share the same stage definitions, when you track cost and conversion by source, and when budget moves according to what each channel causes, not what a platform report says it gets credit for. That last part is where most programs stall, and it's the part I build my fractional growth work around.
 
 ## TL;DR
 
@@ -55,7 +55,7 @@ Most teams see the same pattern: a campaign launches, meetings spike, the campai
 
 There's also a market shift to plan around. Norwest's [2026 B2B benchmark report](https://www.norwest.com/2026-sales-and-marketing-benchmark-report/), based on 190 revenue leaders, found inbound marketing supplied an average of 29% of pipeline in 2026, down from 44% in 2025 and 45% in 2024. AEs and SDRs together supplied 54%. Whatever your own mix is, a program that depends on one inbound source is more exposed than it was two years ago.
 
-![Why pipeline goes up and down](https://media.ai-fast-cdn.com/blog-images/organization-74662/1797423700369_Why-pipeline-goes-up-and-down.jpeg)
+![Why pipeline goes up and down](/assets/img/blog/b2b-pipeline-marketing-1.jpg)
 
 ## Build the shared definitions first
 
@@ -82,11 +82,11 @@ The CIMM report sorts B2B metrics into four tiers, and the sorting helps because
 
 For an executive view, the same report lists influenced pipeline, marketing-sourced revenue as a share of total, CAC and marketing efficiency ratio, pipeline coverage and CAC payback.
 
-Two numbers from the Norwest benchmark deserve attention. The median win rate was 25%, which implies about 4x pipeline coverage, while the typical company carries 3x. A team that plans on 3x coverage is quietly planning to miss. And companies that tracked both funnel conversion and cost metrics had sales cycles about two months shorter on average (5.9 months against 8.0 to 8.3). Norwest's advice is to report conversion from sales-qualified opportunity to close, plus cost per opportunity, by pipeline source every quarter, and to fix the weakest stage before funding more pipeline.
+Two numbers from the Norwest benchmark deserve attention. The median win rate was 25%, which implies about 4x pipeline coverage, while the typical company carries 3x. A team that plans on 3x coverage is quietly planning to miss. And among companies with sales cycles of seven months or more, those that tracked both funnel conversion and cost metrics closed about two months faster: 5.9 months, against 8.0 for one kind of metric and 8.3 for neither. Norwest's advice is to report conversion from sales-qualified opportunity to close, plus cost per opportunity, by pipeline source every quarter, and to fix the weakest stage before funding more pipeline.
 
 That last instruction is worth repeating to any CMO under pressure to "add more top of funnel." If the stage between opportunity and close is leaking, more leads just pour into the leak.
 
-For retail, DTC and subscription businesses the shape is different (orders and repeat purchases instead of opportunities), but the logic carries over: look at cost and conversion at each stage, by source, and then at contribution margin, not top-line revenue. Our [subscription unit economics page](https://lindseysobrinski.com/lifecycle/subscriptions) covers cohort payback and lifetime value for that case.
+For retail, DTC and subscription businesses the shape is different (orders and repeat purchases instead of opportunities), but the logic carries over: look at cost and conversion at each stage, by source, and then at contribution margin, not top-line revenue. My [subscription unit economics page](/lifecycle/subscriptions/) covers cohort payback and lifetime value for that case.
 
 ## Attribution tells you who gets credit, not what worked
 
@@ -98,9 +98,9 @@ The CIMM report shows how large B2B teams handle it: one company uses multi-touc
 
 When the spend is large, add a second kind of evidence: a controlled test. A holdout withholds a campaign from a randomly chosen group of accounts. A geographic test turns spend off or up in matched regions. Media mix modeling estimates channel contribution from the pattern of spend and results over time. Each gives you a lift number, usually smaller and more defensible than the attributed one. In B2B, because deals are slow, the practical outcome to measure is opportunity creation and stage movement, not closed-won revenue that arrives six months after the test ends.
 
-We've written up how this works in practice in our [incrementality guide](https://lindseysobrinski.com/blog/incrementality) and on the [measurement page](https://lindseysobrinski.com/paid-media/measurement). The principle behind how we allocate budgets is incrementality and contribution margin rather than platform-reported ROAS.
+I've written up how this works in practice in my [incrementality guide](/blog/incrementality/) and on the [measurement page](/paid-media/measurement/). The principle behind how I allocate budgets is incrementality and contribution margin rather than platform-reported ROAS.
 
-![Attribution tells you who gets credit, not what worked](https://media.ai-fast-cdn.com/blog-images/organization-74662/1797423730576_Attribution-tells-you-who-gets-credit-not-what-worked.jpeg)
+![Attribution tells you who gets credit, not what worked](/assets/img/blog/b2b-pipeline-marketing-2.jpg)
 
 ## Put the channels on one plan
 
@@ -108,12 +108,12 @@ Buyers do their homework before they talk to anyone. Bain's authors point out th
 
 That's the argument for running visibility, paid media and lifecycle as one system:
 
-- Search and AI-engine visibility decide whether you're in the buyer's research at all. Our [SEO, AEO and GEO work](https://lindseysobrinski.com/seo-aeo-geo) covers visibility in classic search and in ChatGPT, Gemini and Perplexity.
-- Paid media should be bought by intent, not by channel. Prospects who've already read about the problem need different creative and a different bid than cold audiences. We explain that in [buying by intent, not by channel](https://lindseysobrinski.com/paid-media/intent).
-- Lifecycle and nurture keep stalled leads and existing customers moving. Given how rarely stalled leads are re-nurtured within a month, that's one of the cheapest places to find pipeline. See [lifecycle marketing and retention](https://lindseysobrinski.com/lifecycle).
-- The site and the journey turn the traffic into conversations. Our [user journey and conversion page](https://lindseysobrinski.com/user-journey) goes into that, and so does this piece on [what full-funnel marketing actually means](https://lindseysobrinski.com/blog/what-full-funnel-marketing-actually-means).
+- Search and AI-engine visibility decide whether you're in the buyer's research at all. My [SEO, AEO and GEO work](/seo-aeo-geo/) covers visibility in classic search and in ChatGPT, Gemini and Perplexity.
+- Paid media should be bought by intent, not by channel. Prospects who've already read about the problem need different creative and a different bid than cold audiences. I explain that in [buying by intent, not by channel](/paid-media/intent/).
+- Lifecycle and nurture keep stalled leads and existing customers moving. Given how rarely stalled leads are re-nurtured within a month, that's one of the cheapest places to find pipeline. See [lifecycle marketing and retention](/lifecycle/).
+- The site and the journey turn the traffic into conversations. My [user journey and conversion page](/user-journey/) goes into that, and so does this piece on [what full-funnel marketing actually means](/blog/what-full-funnel-marketing-actually-means/).
 
-Splitting these among separate owners tends to produce four scoreboards and four versions of the truth, which is the problem [One journey, four scoreboards](https://lindseysobrinski.com/blog/one-journey-four-scoreboards) takes on.
+Splitting these among separate owners tends to produce four scoreboards and four versions of the truth, which is the problem [One journey, four scoreboards](/blog/one-journey-four-scoreboards/) takes on.
 
 ## A first 90 days
 
@@ -129,11 +129,9 @@ Finally, make a standing reallocation rule: money moves from the sources with th
 
 The hard part of all this isn't knowing the steps. It's that someone senior has to own definitions across sales and marketing, run the tests, argue about the budget with finance, and also get campaigns live. Many companies don't have that person, and don't need one full time.
 
-That is the role our fractional growth leadership fills. Lindsey Sobrinski works with retail, DTC, B2B and subscription companies on measurable acquisition, retention and conversion, combining hands-on execution with leadership and measurement. The site reports $36 million in paid media budgets owned and directed, more than $5 million in added revenue, margin improvement from 13% to 35% and a 62% reduction in subscription churn. The engagements are built around testing methods like holdouts, geographic tests, media mix modeling and experimentation, with AI-search strategy for ChatGPT, Gemini and Perplexity alongside paid and lifecycle.
+That is the role I fill as a fractional growth lead. I work with retail, DTC, B2B and subscription companies on measurable acquisition, retention and conversion, hands-on and as the leader. I have owned and directed $36M in paid media budgets, added $5M+ in revenue, taken margin from 13% to 35%, and cut subscription churn 62%. My engagements are built on holdouts, geographic tests, media mix modeling and experimentation, with AI-search strategy for ChatGPT, Gemini and Perplexity alongside paid and lifecycle.
 
-There are entry points for different problems: an Incrementality Audit, an AI Visibility Audit, a Lifecycle & Retention Audit or a Full Growth Diagnostic, and ongoing options such as Measurement Advisory, Full Growth Advisory, Fractional Head of Growth and Fractional Measurement & Paid Lead. All are on the [fractional services page](https://lindseysobrinski.com/fractional).
-
-![Lindseysobrinski](https://media.ai-fast-cdn.com/blog-images/organization-74662/1797423309211_lindseysobrinski.jpg)
+There are entry points for different problems: an Incrementality Audit, an AI Visibility Audit, a Lifecycle & Retention Audit or a Full Growth Diagnostic, and ongoing options such as Measurement Advisory, Full Growth Advisory, Fractional Head of Growth and Fractional Measurement & Paid Lead. All are on the [fractional services page](/fractional/).
 
 If your pipeline reports disagree with your revenue, or your paid budget follows platform ROAS, that page is the place to start.
 
@@ -150,8 +148,8 @@ If your pipeline reports disagree with your revenue, or your paid budget follows
 
 ## Recommended
 
-- [Full-funnel marketing: buying by intent, not by channel](https://lindseysobrinski.com/paid-media/intent)
-- [Paid and SEO are one demand engine](https://lindseysobrinski.com/blog/one-demand-engine-measured-one-way)
-- [Demand generation vs demand capture, explained](https://lindseysobrinski.com/blog/demand-generation-vs-demand-capture)
-- [Every paid channel is good at one job](https://lindseysobrinski.com/blog/every-paid-channel-has-one-job)
+- [Full-funnel marketing: buying by intent, not by channel](/paid-media/intent/)
+- [Paid and SEO are one demand engine](/blog/one-demand-engine-measured-one-way/)
+- [Demand generation vs demand capture, explained](/blog/demand-generation-vs-demand-capture/)
+- [Every paid channel is good at one job](/blog/every-paid-channel-has-one-job/)
 
