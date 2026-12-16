@@ -1,0 +1,13 @@
+name = "blog-webhook"
+main = "src/worker.js"
+compatibility_date = "2026-12-01"
+
+[vars]
+GITHUB_REPO = "lsobrinski-marketing/lindseysobrinski.com"
+BASE_BRANCH = "main"
+SITE_URL = "https://lindseysobrinski.com"
+DEFAULT_CATEGORY = "seo"
+
+# Secrets are NOT set here (Worker > Settings > Variables and Secrets, type Secret):
+#   BLOG_WEBHOOK_SECRET   token from the Babylovegrowth webhook wizard
+#   GITHUB_TOKEN          fine-grained PAT, this repo only, Contents + Pull requests read/write
