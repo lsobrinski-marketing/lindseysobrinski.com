@@ -118,6 +118,8 @@ The AI-commerce cluster, in reading order:
 - [Why your brand is not in the AI answer](/blog/why-your-brand-is-not-in-the-ai-answer/), the authority magnet that feeds everything below.
 - [An AI agent will not recommend what it cannot verify](/blog/ai-agents-wont-recommend-what-they-cant-verify/), the four fields an agent checks before it names you.
 - [Agent-readable product feeds](/blog/agent-readable-product-feeds/), getting the catalog and feed ready for AI shopping.
+- [What makes product data machine-readable](/blog/what-makes-product-data-machine-readable/), what the phrase means and the five-point self-check.
+- [How to optimize your product feed for AI shopping agents](/blog/optimize-product-feed-for-ai-agents/), the step-by-step fix for an existing feed.
 - [Can an AI agent buy from you?](/blog/can-an-ai-agent-buy-from-you/), what has to hold at checkout.
 - [Shoppers do not need free shipping, they need a date they can trust](/blog/shoppers-need-a-date-they-can-trust/), the delivery promise a human and an agent both read.
 - [Your best reviews live on a marketplace, a GTIN tells AI they are yours](/blog/gtin-connects-your-marketplace-reviews/), connecting earned trust to your product.

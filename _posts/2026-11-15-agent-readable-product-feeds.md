@@ -45,7 +45,7 @@ faq:
       you whether the feed work created sales or only coincided with them.
 ---
 
-AI shopping agents do not browse your store, they query your catalog. Getting found and bought in AI starts with a complete, approved product feed: GTINs, accurate price and availability, specific titles, and the newer AI attributes, matched by on-page structured data. Build the feed first, then prove the revenue with a holdout. The feed is the catalog the machine reads; your pretty page is not.
+Machine-readable product data is what AI shopping agents read instead of your store: a complete, approved product feed with GTINs, accurate price and availability, and specific titles, matched by on-page structured data. For what the phrase means, start with [what makes product data machine-readable](/blog/what-makes-product-data-machine-readable/); to fix an existing feed, see [how to optimize your product feed for AI shopping agents](/blog/optimize-product-feed-for-ai-agents/). Build the feed first, then prove the revenue with a holdout. The feed is the catalog the machine reads; your page is not.
 
 ## Why does the feed decide whether AI shopping finds you?
 
