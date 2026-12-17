@@ -8,10 +8,11 @@ service_type: Search Engine Optimization and Generative Engine Optimization
 description: "Organic and AI-search visibility from a standing start: technical SEO, answer engine optimization, and a distinct GEO play for ChatGPT, Gemini, and Perplexity."
 summary: "Three engines now decide whether buyers find you: Google search, AI answers, and AI shopping. Each reads your site differently and names you for different reasons. This is how to be found, cited, and bought across all three."
 lede: >-
-  Search stopped being one thing. A buyer asks ChatGPT the open question, checks
-  Google's answer box while comparing, and sends Perplexity after the details.
-  Three engines, three sets of rules, one brand that has to show up in all of
-  them. Most organic programs are still optimizing for the middle one.
+  Search stopped being one thing. Three engines now decide whether buyers find
+  you: Google search, the AI answers that ChatGPT, Gemini, and Perplexity write,
+  and the AI shopping surfaces where agents compare and buy. Each reads your site
+  differently and names you for different reasons. Most organic programs still
+  optimize for the first one alone.
 audience: Marketing and growth leaders who need organic visibility across both classic search and AI answer engines.
 cta: Want your AI-search visibility audited before a competitor takes the citation?
 blog_categories: [seo, aeo, geo, technical-seo, ecommerce-seo, content-seo, local-seo]

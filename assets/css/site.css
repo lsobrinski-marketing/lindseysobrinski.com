@@ -395,3 +395,15 @@ footer.sitefoot a{color:var(--accent);text-decoration:none;}
 .tile .tile-h{font-size:1.04rem;margin:0 0 8px;}
 
 .swork-meta{display:block;margin-top:6px;font-size:.82rem;color:#51607a;line-height:1.4}
+
+
+/* === Dec 2026 homepage audit fixes === */
+.grid.two{grid-template-columns:repeat(2,1fr);}
+@media(max-width:680px){.grid.two{grid-template-columns:1fr;}}
+.journey4{list-style:none;margin:26px 0 32px;padding:0;display:grid;grid-template-columns:repeat(4,1fr);gap:12px;counter-reset:j;}
+.journey4 li{background:#fff;border:1px solid var(--line);border-radius:12px;padding:16px 14px 14px;}
+.journey4 li::before{counter-increment:j;content:counter(j);display:inline-flex;align-items:center;justify-content:center;width:24px;height:24px;border-radius:50%;background:var(--accent);color:#fff;font-size:.8rem;font-weight:700;margin-bottom:9px;}
+.journey4 li b{display:block;font-size:.98rem;color:var(--ink);line-height:1.25;margin-bottom:4px;}
+.journey4 li span{display:block;font-size:.84rem;color:var(--muted);line-height:1.4;}
+@media(max-width:600px){.journey4{grid-template-columns:1fr;gap:10px;}}
+@media(max-width:600px){.figure.lanes-fig{display:none;}}
