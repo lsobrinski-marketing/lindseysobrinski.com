@@ -1,7 +1,7 @@
 ---
 title: "How to optimize your product feed for AI shopping agents"
 seo_title: "Optimize your product feed for AI shopping agents"
-date: 2026-12-23 09:00:00 -0600
+date: 2026-12-17 10:00:00 -0600
 category: ecommerce-seo
 hero: /assets/img/blog/optimize-product-feed-for-ai-agents.png
 image: /assets/img/blog/optimize-product-feed-for-ai-agents.png

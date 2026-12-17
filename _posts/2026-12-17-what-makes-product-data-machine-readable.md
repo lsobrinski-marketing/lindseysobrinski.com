@@ -1,7 +1,7 @@
 ---
 title: "What machine-readable product data actually means for AI shopping"
 seo_title: "What machine-readable product data means for AI"
-date: 2026-12-22 09:00:00 -0600
+date: 2026-12-17 09:00:00 -0600
 category: ecommerce-seo
 hero: /assets/img/blog/what-makes-product-data-machine-readable.png
 image: /assets/img/blog/what-makes-product-data-machine-readable.png
