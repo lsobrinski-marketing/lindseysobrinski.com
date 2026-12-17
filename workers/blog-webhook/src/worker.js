@@ -163,8 +163,10 @@ function cleanBody(markdown) {
   // The layout builds its own outline; drop a hand-written TOC section.
   const { head, sections } = h2Sections(md);
   md = [head, ...sections.filter((s) => !/^##\s+Table of contents\s*$/i.test(s.split('\n')[0]))].join('\n');
-  // Vendor credit line at the end.
-  md = md.replace(/\n*\[Made with help from BabyLoveGrowth\]\([^)]*\)\s*$/i, '');
+  // Vendor credit lines ("Made with help from…", "Created with help from…", or
+  // any line that is only a link to babylovegrowth.ai), wherever they appear.
+  md = md.replace(/^[ \t]*\[[^\]\n]*\]\(https?:\/\/(?:www\.)?babylovegrowth\.ai[^)\n]*\)[ \t]*$/gim, '');
+  md = md.replace(/^[ \t]*[^\n]{0,40}with help from BabyLoveGrowth[^\n]{0,40}$/gim, '');
   const out = extractFaq(md);
   return { md: out.md.replace(/\n{3,}/g, '\n\n').trim() + '\n', faq: out.faq };
 }
